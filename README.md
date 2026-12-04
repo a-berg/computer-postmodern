@@ -30,11 +30,7 @@ sha256sum -c SHA256SUMS
 
 ## Estado y próximos pasos
 
-1. Inventariar parámetros y variantes de Computer Modern, empezando por la romana de texto.
-2. Definir muestras y criterios de validación de `opsz`, `GRAD` y `wght` frente a los diseños originales de CM.
-3. Elegir el método para obtener contornos y maestros interpolables.
-4. Crear un prototipo reducido y evaluar tamaño óptico, peso, espaciado y densidad.
-5. Definir la cadena de compilación y validación antes de ampliar la cobertura.
+El [roadmap](ROADMAP.md) organiza el primer [hito: Prototipo variable de romana](https://github.com/a-berg/computer-postmodern/milestone/1) en seis issues, con resultados verificables y dependencias. El punto de partida es inventariar los parámetros originales de CM y definir el repertorio de prueba.
 
 ## Licencias
 
