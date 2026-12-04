@@ -1,0 +1,9 @@
+# Compilaciones y pruebas locales
+/build/
+/dist/
+/proofs/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*~
