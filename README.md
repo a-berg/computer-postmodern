@@ -6,10 +6,12 @@ Proyecto de diseño de una familia tipográfica OpenType variable inspirada en C
 
 - Conservar el carácter tipográfico de Computer Modern y explorar sus parámetros originales de METAFONT.
 - Desarrollar un eje de tamaño óptico (`opsz`) que permita variar el diseño según el cuerpo de composición.
-- Explorar un eje de peso (`wght`) y una densidad de impresión más generosa, tomando como referencias visuales Latin Modern, New Computer Modern Book y MLModern.
-- Evaluar un eje de grado (`GRAD`) para ajustar la oscuridad del texto manteniendo las métricas, si el diseño permite hacerlo.
+- Desarrollar un eje de peso (`wght`) coherente con los diseños y parámetros de Computer Modern.
+- Desarrollar un eje de grado (`GRAD`) para ajustar la oscuridad del texto manteniendo las métricas de avance.
 
-Estos son objetivos de investigación. Todavía no hay fuentes OpenType generadas, maestros compatibles ni proceso de compilación implementado. Los ejes, sus rangos y la cobertura se decidirán con pruebas visuales.
+La prioridad del proyecto son estos tres ejes y su fidelidad a Computer Modern original. Latin Modern, New Computer Modern y MLModern quedan como referencias visuales opcionales. Su uso como material de partida no forma parte del alcance actual; cualquier incorporación futura de archivos, código o contornos requerirá revisar sus licencias en ese momento.
+
+Estos son objetivos de investigación. Todavía no hay fuentes OpenType generadas, maestros compatibles ni proceso de compilación implementado. Los tres ejes son objetivos acordados; sus rangos, maestros y cobertura se decidirán con pruebas visuales y técnicas.
 
 ## Contenido
 
@@ -29,7 +31,7 @@ sha256sum -c SHA256SUMS
 ## Estado y próximos pasos
 
 1. Inventariar parámetros y variantes de Computer Modern, empezando por la romana de texto.
-2. Comparar muestras con Latin Modern, New Computer Modern Book y MLModern.
+2. Definir muestras y criterios de validación de `opsz`, `GRAD` y `wght` frente a los diseños originales de CM.
 3. Elegir el método para obtener contornos y maestros interpolables.
 4. Crear un prototipo reducido y evaluar tamaño óptico, peso, espaciado y densidad.
 5. Definir la cadena de compilación y validación antes de ampliar la cobertura.

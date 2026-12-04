@@ -6,16 +6,18 @@ Computer Postmodern nace de la conversación «Diseño fuentes OpenType» y de l
 
 Referencia de conversación: `chatgpt-conversation://6b0eb825-6438-83ed-a427-6dd1d9614972`.
 
-La preferencia expresada es una textura de texto algo más oscura, próxima a la impresión que el usuario asocia con Computer Modern. New Computer Modern Book y, especialmente, MLModern son referencias visuales para esa dirección. No se presupone que sus fuentes puedan combinarse directamente o interpolarse entre sí.
+La prioridad acordada es desarrollar correctamente los ejes `opsz`, `GRAD` y `wght` siguiendo Computer Modern original. La preferencia por una textura de texto algo más oscura se investigará desde sus parámetros y diseños originales.
 
-## Hipótesis iniciales
+Latin Modern, New Computer Modern y MLModern son referencias visuales opcionales y secundarias. Incorporar sus archivos, código o contornos queda fuera del alcance actual. Si en el futuro se necesita reutilizar ese material, se revisarán entonces las licencias y obligaciones de los archivos concretos.
 
-- `opsz`: recuperar la variación de proporciones, contraste y espaciado de los diseños ópticos originales; no limitarse a escalar el mismo contorno.
-- `wght`: explorar una familia de pesos coherente, con una instancia de lectura de mayor densidad.
-- `GRAD`: investigar por separado si la densidad puede ajustarse sin alterar los avances.
+## Ejes prioritarios y criterios de validación
+
+- `opsz`: recuperar la variación de proporciones, contraste y espaciado de los diseños ópticos originales. Comparar las instancias de referencia con los cuerpos correspondientes de CM y comprobar las transiciones intermedias.
+- `wght`: desarrollar una variación de peso coherente con CM. Revisar la progresión del grosor, las contraformas y el espaciado, permitiendo que las métricas varíen cuando lo requiera el diseño.
+- `GRAD`: ajustar la densidad manteniendo las métricas de avance para cada posición fija de los demás ejes. Comprobar que los ajustes de espaciado no introduzcan cambios de composición en los textos de prueba.
 - Romana e itálica: evaluar maestros y familias por separado antes de decidir cómo se distribuirán.
 
-No se fijan aún rangos numéricos ni una instancia por defecto. Los nombres de ejes son propuestas, no prestaciones implementadas.
+Los tres ejes son objetivos acordados, todavía sin implementar. No se fijan aún rangos numéricos ni una instancia por defecto. Se validarán tanto por separado como combinados, prestando atención a los extremos y a la compatibilidad de interpolación.
 
 ## Primer experimento propuesto
 
