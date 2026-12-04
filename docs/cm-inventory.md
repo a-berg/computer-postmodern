@@ -56,7 +56,7 @@ Los avances no dependen exclusivamente de `u#`. Ejemplos trazables en los origin
 - `cmbase.mf:468–476`: `normal_adjust_fit` modifica `charwd` mediante `2letter_fit#` y los ajustes laterales.
 - `roman.mf` define espacio, cuadratín y kerning a partir de `u#` y `letter_fit#`; `romlig.mf` añade reglas de ligaduras y kerning de f. `cmr5` usa `ligs=1`, frente a `ligs=2` de las otras regulares: el repertorio y las sustituciones no son continuos.
 
-Para `GRAD`, la hipótesis es variar la forma y conservar por separado los avances y el posicionamiento para cada pareja fija `(opsz, wght)`. Habrá que comprobar contraformas, colisiones y márgenes; fijar avances no garantiza por sí solo un espaciado visual satisfactorio. `wght` sí podrá cambiar las métricas cuando lo requiera el diseño.
+Para `GRAD`, el requisito es variar la densidad visual conservando los avances y el posicionamiento para cada pareja fija `(opsz, wght)`: una misma secuencia debe tener idéntica longitud de composición en todos los grados. Habrá que comprobar contraformas, colisiones y márgenes; fijar avances no garantiza por sí solo un espaciado visual satisfactorio. `wght` tendrá avances y espaciado ajustados al diseño de cada peso, siguiendo CM; no se le impone la invariancia de longitud entre grados.
 
 `blacker` es una corrección del dispositivo, aplicada en unidades de píxel al convertir parte de las dimensiones; no es un eje de diseño independiente de la resolución. `fillin` y `o_correction` también intervienen en el resultado. No se adopta `blacker` directamente como implementación de `GRAD`, ni como prueba histórica de cómo debía verse toda impresión de CM.
 

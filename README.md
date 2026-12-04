@@ -6,8 +6,8 @@ Proyecto de diseño de una familia tipográfica OpenType variable inspirada en C
 
 - Conservar el carácter tipográfico de Computer Modern y explorar sus parámetros originales de METAFONT.
 - Desarrollar un eje de tamaño óptico (`opsz`) que permita variar el diseño según el cuerpo de composición.
-- Desarrollar un eje de peso (`wght`) coherente con los diseños y parámetros de Computer Modern.
-- Desarrollar un eje de grado (`GRAD`) para ajustar la oscuridad del texto manteniendo las métricas de avance.
+- Desarrollar un eje de peso (`wght`) coherente con los diseños y parámetros de Computer Modern, ajustando los avances al diseño de cada peso.
+- Desarrollar un eje de grado (`GRAD`) para ajustar la densidad visual del texto conservando exactamente la longitud de composición de una misma secuencia a `opsz`, `wght` y cuerpo fijos, incluido el efecto del kerning.
 
 La prioridad del proyecto son estos tres ejes y su fidelidad a Computer Modern original. Latin Modern, New Computer Modern y MLModern quedan como referencias visuales opcionales. Su uso como material de partida no forma parte del alcance actual; cualquier incorporación futura de archivos, código o contornos requerirá revisar sus licencias en ese momento.
 

@@ -20,8 +20,8 @@ El resultado esperado es una fuente variable de prueba con un repertorio reducid
 ## Criterios del hito
 
 - `opsz` recupera los cambios de diseño de CM según el cuerpo, con transiciones coherentes.
-- `wght` ofrece una progresión de peso que conserva el carácter de CM.
-- `GRAD` ajusta la densidad manteniendo los avances a posiciones fijas de los demás ejes y sin cambios de composición por ajustes de posicionamiento.
+- `wght` ofrece una progresión de peso que conserva el carácter de CM, con avances y espaciado ajustados a cada peso.
+- `GRAD` ajusta la densidad conservando exactamente la longitud de composición de una misma secuencia a `opsz`, `wght` y cuerpo fijos, incluidos el kerning y los demás ajustes de avance; conserva también los saltos de línea en cajas iguales.
 - Los tres ejes se prueban en posiciones intermedias, extremos y combinaciones.
 - Las fuentes editables, instrucciones de compilación y muestras permiten reproducir y revisar el resultado.
 - Las atribuciones y condiciones de los materiales utilizados quedan documentadas antes de distribuir el prototipo.

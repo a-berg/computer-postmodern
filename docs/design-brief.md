@@ -13,11 +13,19 @@ Latin Modern, New Computer Modern y MLModern son referencias visuales opcionales
 ## Ejes prioritarios y criterios de validación
 
 - `opsz`: recuperar la variación de proporciones, contraste y espaciado de los diseños ópticos originales. Comparar las instancias de referencia con los cuerpos correspondientes de CM y comprobar las transiciones intermedias.
-- `wght`: desarrollar una variación de peso coherente con CM. Revisar la progresión del grosor, las contraformas y el espaciado, permitiendo que las métricas varíen cuando lo requiera el diseño.
+- `wght`: desarrollar una variación de peso coherente con CM. Ajustar los avances y el espaciado junto con el grosor y las contraformas de cada peso, siguiendo CM; la familia de pesos no tendrá una restricción de avances constantes.
 - `GRAD`: ajustar la densidad manteniendo las métricas de avance para cada posición fija de los demás ejes. Comprobar que los ajustes de espaciado no introduzcan cambios de composición en los textos de prueba.
 - Romana e itálica: evaluar maestros y familias por separado antes de decidir cómo se distribuirán.
 
 Los tres ejes son objetivos acordados, todavía sin implementar. No se fijan aún rangos numéricos ni una instancia por defecto. Se validarán tanto por separado como combinados, prestando atención a los extremos y a la compatibilidad de interpolación.
+
+## Invariante de composición de GRAD
+
+Para una misma secuencia de caracteres, con `opsz`, `wght`, cuerpo y opciones de composición fijos, **la longitud de composición debe ser idéntica en cualquier posición de `GRAD`**. El grado cambia la densidad visual dentro de esa composición. La longitud incluye el efecto del kerning y del resto de ajustes de avance.
+
+En notación compacta: `L(texto, opsz, wght, GRAD_1) = L(texto, opsz, wght, GRAD_2)`.
+
+La tolerancia numérica de las pruebas solo cubre errores de cálculo; no permite una variación de longitud como decisión de diseño. Se comprobará también la conservación de saltos de línea en cajas iguales. La invariancia se exige entre grados del mismo peso; cada peso tendrá los avances que correspondan a su diseño.
 
 ## Primer experimento propuesto
 
