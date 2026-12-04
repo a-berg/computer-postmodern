@@ -38,4 +38,10 @@ sha256sum -c SHA256SUMS
 
 ## Licencias
 
-Se conservan los avisos incluidos en los archivos originales. Las cabeceras METAFONT consultadas requieren cambiar el nombre del archivo si se modifica su contenido; por eso esta copia se mantiene intacta. La revisión de las condiciones de distribución de cada material y la elección de licencia para las aportaciones nuevas quedan pendientes. Este repositorio no aplica una licencia nueva a los originales.
+Las aportaciones originales de Computer Postmodern, incluidos los diseños, archivos editables, fuentes generadas y documentación propia, se distribuyen bajo la **SIL Open Font License 1.1** (`OFL-1.1`). El texto completo está en [OFL.txt](OFL.txt).
+
+**Computer Postmodern** es un *Reserved Font Name*: las versiones modificadas distribuidas por terceros deben usar otro nombre salvo permiso expreso del titular correspondiente.
+
+El material de terceros en `sources/upstream/`, incluido `mf.zip` y los originales METAFONT de Computer Modern, queda excluido de esta concesión OFL y conserva sus condiciones y avisos originales. Las cabeceras METAFONT requieren cambiar el nombre del archivo si se modifica su contenido; esta copia se mantiene intacta. Véase [la procedencia de los originales](sources/upstream/computer-modern/PROVENANCE.md).
+
+La OFL del proyecto no sustituye las condiciones de materiales ajenos. Antes de distribuir archivos derivados de CM o incorporar material de otras familias, se comprobará que la distribución respete las condiciones aplicables y se conservarán las atribuciones correspondientes.

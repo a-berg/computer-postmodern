@@ -7,4 +7,6 @@
 - `SHA256SUMS` registra el ZIP y todos sus archivos extraídos. No se ha cotejado esta copia con una descarga independiente de CTAN.
 - El README original de METAFONT está en `mf/README`; los avisos originales permanecen en sus respectivos archivos.
 
-El contenido es material de referencia de terceros. La licencia de las aportaciones futuras del proyecto se decidirá por separado tras revisar las condiciones aplicables.
+El contenido es material de referencia de terceros y conserva sus condiciones originales, identificadas por CTAN como [Knuth License](https://ctan.org/license/knuth). Se permite copiar y redistribuir sin modificaciones; la distribución de modificaciones requiere renombrar los archivos o el paquete resultante. Deben consultarse también los avisos de cada archivo.
+
+La OFL 1.1 de las aportaciones originales de Computer Postmodern no se aplica a este material ni lo relicencia. Los futuros archivos derivados deberán respetar las condiciones de sus originales.

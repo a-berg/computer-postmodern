@@ -31,6 +31,6 @@ El paso de METAFONT a contornos y maestros OpenType requiere decidir un método 
 - Maestros, rangos de ejes y relación entre peso y grado.
 - Cobertura inicial de caracteres e idiomas.
 - Alcance futuro de matemáticas OpenType, versalitas, monoespaciada y sans serif.
-- Licencias, nombres definitivos de archivos y atribuciones.
+- Compatibilidad de las condiciones de materiales de terceros con la distribución de futuros derivados, nombres definitivos de archivos y atribuciones. La OFL 1.1 ya está adoptada para las aportaciones originales del proyecto.
 
 La primera fase se centra en validar el diseño de texto. Las matemáticas y el resto de familias quedan como posibles ampliaciones.
