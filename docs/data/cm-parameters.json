@@ -1,0 +1,6524 @@
+{
+  "schema_version": 1,
+  "scope": "16 upright serif CM parameter drivers; originals are read only",
+  "units": {
+    "tex_pt": "1/72.27 inch",
+    "per_1000_design_size": "1000 * dimension / source design size; not a final UPM decision or TFM QUAD",
+    "design_size_ot_pt_equivalent": "Physical equivalent in 1/72-inch points; not an adopted opsz mapping",
+    "settings": "Literal source expressions; dimensionless values and switches are not evaluated"
+  },
+  "fonts": [
+    {
+      "name": "cmr5",
+      "source": "sources/upstream/computer-modern/mf/cmr5.mf",
+      "sha256": "b716396184c018daf2e942490ab217a897e04eecb5efcf92ec450785100c269d",
+      "design_size_tex_pt": 5.0,
+      "design_size_ot_pt_equivalent": 4.98132005,
+      "dimensions": {
+        "u#": {
+          "expression": "12.5/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "25/72",
+          "tex_pt": 0.347222222,
+          "per_1000_design_size": 69.444444
+        },
+        "width_adj#": {
+          "expression": "0pt#",
+          "line": 10,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "2/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "1/18",
+          "tex_pt": 0.055555556,
+          "per_1000_design_size": 11.111111
+        },
+        "letter_fit#": {
+          "expression": "5/36pt#",
+          "line": 13,
+          "tex_pt_fraction": "5/36",
+          "tex_pt": 0.138888889,
+          "per_1000_design_size": 27.777778
+        },
+        "body_height#": {
+          "expression": "135/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "15/4",
+          "tex_pt": 3.75,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "125/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "125/36",
+          "tex_pt": 3.472222222,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "123/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "41/12",
+          "tex_pt": 3.416666667,
+          "per_1000_design_size": 683.333333
+        },
+        "fig_height#": {
+          "expression": "116/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "29/9",
+          "tex_pt": 3.222222222,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "77.5/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "155/72",
+          "tex_pt": 2.152777778,
+          "per_1000_design_size": 430.555556
+        },
+        "math_axis#": {
+          "expression": "45/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "5/4",
+          "tex_pt": 1.25,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "43.5/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "29/24",
+          "tex_pt": 1.208333333,
+          "per_1000_design_size": 241.666667
+        },
+        "comma_depth#": {
+          "expression": "35/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "35/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "6/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 33.333333
+        },
+        "fine#": {
+          "expression": "5/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "5/36",
+          "tex_pt": 0.138888889,
+          "per_1000_design_size": 27.777778
+        },
+        "thin_join#": {
+          "expression": "5/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "5/36",
+          "tex_pt": 0.138888889,
+          "per_1000_design_size": 27.777778
+        },
+        "hair#": {
+          "expression": "7.5/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "5/24",
+          "tex_pt": 0.208333333,
+          "per_1000_design_size": 41.666667
+        },
+        "stem#": {
+          "expression": "16/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 88.888889
+        },
+        "curve#": {
+          "expression": "18/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "1/2",
+          "tex_pt": 0.5,
+          "per_1000_design_size": 100.0
+        },
+        "ess#": {
+          "expression": "12/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "1/3",
+          "tex_pt": 0.333333333,
+          "per_1000_design_size": 66.666667
+        },
+        "flare#": {
+          "expression": "19/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 105.555556
+        },
+        "dot_size#": {
+          "expression": "22/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "11/18",
+          "tex_pt": 0.611111111,
+          "per_1000_design_size": 122.222222
+        },
+        "cap_hair#": {
+          "expression": "8/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 44.444444
+        },
+        "cap_stem#": {
+          "expression": "19/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 105.555556
+        },
+        "cap_curve#": {
+          "expression": "21/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "7/12",
+          "tex_pt": 0.583333333,
+          "per_1000_design_size": 116.666667
+        },
+        "cap_ess#": {
+          "expression": "14/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "7/18",
+          "tex_pt": 0.388888889,
+          "per_1000_design_size": 77.777778
+        },
+        "rule_thickness#": {
+          "expression": ".28pt#",
+          "line": 39,
+          "tex_pt_fraction": "7/25",
+          "tex_pt": 0.28,
+          "per_1000_design_size": 56.0
+        },
+        "dish#": {
+          "expression": ".7/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "7/360",
+          "tex_pt": 0.019444444,
+          "per_1000_design_size": 3.888889
+        },
+        "bracket#": {
+          "expression": "10/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 55.555556
+        },
+        "jut#": {
+          "expression": "15/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "5/12",
+          "tex_pt": 0.416666667,
+          "per_1000_design_size": 83.333333
+        },
+        "cap_jut#": {
+          "expression": "20/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "5/9",
+          "tex_pt": 0.555555556,
+          "per_1000_design_size": 111.111111
+        },
+        "beak_jut#": {
+          "expression": "6/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 33.333333
+        },
+        "beak#": {
+          "expression": "35/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "6/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 33.333333
+        },
+        "notch_cut#": {
+          "expression": "5pt#",
+          "line": 48,
+          "tex_pt_fraction": "5",
+          "tex_pt": 5.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "8/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 44.444444
+        },
+        "slab#": {
+          "expression": "8/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 44.444444
+        },
+        "cap_bar#": {
+          "expression": "8/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 44.444444
+        },
+        "cap_band#": {
+          "expression": "8/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 44.444444
+        },
+        "cap_notch_cut#": {
+          "expression": "5pt#",
+          "line": 53,
+          "tex_pt_fraction": "5",
+          "tex_pt": 5.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "2/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/18",
+          "tex_pt": 0.055555556,
+          "per_1000_design_size": 11.111111
+        },
+        "stem_corr#": {
+          "expression": ".7/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "7/360",
+          "tex_pt": 0.019444444,
+          "per_1000_design_size": 3.888889
+        },
+        "vair_corr#": {
+          "expression": ".5/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/72",
+          "tex_pt": 0.013888889,
+          "per_1000_design_size": 2.777778
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "4/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/9",
+          "tex_pt": 0.111111111,
+          "per_1000_design_size": 22.222222
+        },
+        "apex_o#": {
+          "expression": "4/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/9",
+          "tex_pt": 0.111111111,
+          "per_1000_design_size": 22.222222
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMR\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": "1",
+          "line": 64
+        },
+        "superness": {
+          "expression": "1/sqrt2",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/6",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": "11/30",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "1",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmr6",
+      "source": "sources/upstream/computer-modern/mf/cmr6.mf",
+      "sha256": "31083b424f2a5ad7aba97b3963101f7aebe762890fe3b6779839ae2b53ec7904",
+      "design_size_tex_pt": 6.0,
+      "design_size_ot_pt_equivalent": 5.97758406,
+      "dimensions": {
+        "u#": {
+          "expression": "14/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "7/18",
+          "tex_pt": 0.388888889,
+          "per_1000_design_size": 64.814815
+        },
+        "width_adj#": {
+          "expression": "0pt#",
+          "line": 10,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "2.8/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "7/90",
+          "tex_pt": 0.077777778,
+          "per_1000_design_size": 12.962963
+        },
+        "letter_fit#": {
+          "expression": "3/36pt#",
+          "line": 13,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 13.888889
+        },
+        "body_height#": {
+          "expression": "162/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "9/2",
+          "tex_pt": 4.5,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "150/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "25/6",
+          "tex_pt": 4.166666667,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "147.6/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "41/10",
+          "tex_pt": 4.1,
+          "per_1000_design_size": 683.333333
+        },
+        "fig_height#": {
+          "expression": "139.2/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "58/15",
+          "tex_pt": 3.866666667,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "93/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "31/12",
+          "tex_pt": 2.583333333,
+          "per_1000_design_size": 430.555556
+        },
+        "math_axis#": {
+          "expression": "54/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "3/2",
+          "tex_pt": 1.5,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "52.2/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "29/20",
+          "tex_pt": 1.45,
+          "per_1000_design_size": 241.666667
+        },
+        "comma_depth#": {
+          "expression": "42/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "7/6",
+          "tex_pt": 1.166666667,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "42/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "7/6",
+          "tex_pt": 1.166666667,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "7/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 32.407407
+        },
+        "fine#": {
+          "expression": "6/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 27.777778
+        },
+        "thin_join#": {
+          "expression": "6/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 27.777778
+        },
+        "hair#": {
+          "expression": "8/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 37.037037
+        },
+        "stem#": {
+          "expression": "18/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "1/2",
+          "tex_pt": 0.5,
+          "per_1000_design_size": 83.333333
+        },
+        "curve#": {
+          "expression": "20.5/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "41/72",
+          "tex_pt": 0.569444444,
+          "per_1000_design_size": 94.907407
+        },
+        "ess#": {
+          "expression": "17/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 78.703704
+        },
+        "flare#": {
+          "expression": "21/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "7/12",
+          "tex_pt": 0.583333333,
+          "per_1000_design_size": 97.222222
+        },
+        "dot_size#": {
+          "expression": "26/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "13/18",
+          "tex_pt": 0.722222222,
+          "per_1000_design_size": 120.37037
+        },
+        "cap_hair#": {
+          "expression": "8.5/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "17/72",
+          "tex_pt": 0.236111111,
+          "per_1000_design_size": 39.351852
+        },
+        "cap_stem#": {
+          "expression": "21.5/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "43/72",
+          "tex_pt": 0.597222222,
+          "per_1000_design_size": 99.537037
+        },
+        "cap_curve#": {
+          "expression": "24/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "2/3",
+          "tex_pt": 0.666666667,
+          "per_1000_design_size": 111.111111
+        },
+        "cap_ess#": {
+          "expression": "19/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 87.962963
+        },
+        "rule_thickness#": {
+          "expression": ".31pt#",
+          "line": 39,
+          "tex_pt_fraction": "31/100",
+          "tex_pt": 0.31,
+          "per_1000_design_size": 51.666667
+        },
+        "dish#": {
+          "expression": ".8/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/45",
+          "tex_pt": 0.022222222,
+          "per_1000_design_size": 3.703704
+        },
+        "bracket#": {
+          "expression": "12/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "1/3",
+          "tex_pt": 0.333333333,
+          "per_1000_design_size": 55.555556
+        },
+        "jut#": {
+          "expression": "17/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 78.703704
+        },
+        "cap_jut#": {
+          "expression": "23/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "23/36",
+          "tex_pt": 0.638888889,
+          "per_1000_design_size": 106.481481
+        },
+        "beak_jut#": {
+          "expression": "6.8/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "17/90",
+          "tex_pt": 0.188888889,
+          "per_1000_design_size": 31.481481
+        },
+        "beak#": {
+          "expression": "42/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "7/6",
+          "tex_pt": 1.166666667,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "7/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 32.407407
+        },
+        "notch_cut#": {
+          "expression": "6pt#",
+          "line": 48,
+          "tex_pt_fraction": "6",
+          "tex_pt": 6.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "8.5/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "17/72",
+          "tex_pt": 0.236111111,
+          "per_1000_design_size": 39.351852
+        },
+        "slab#": {
+          "expression": "8.5/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "17/72",
+          "tex_pt": 0.236111111,
+          "per_1000_design_size": 39.351852
+        },
+        "cap_bar#": {
+          "expression": "8.5/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "17/72",
+          "tex_pt": 0.236111111,
+          "per_1000_design_size": 39.351852
+        },
+        "cap_band#": {
+          "expression": "8.5/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "17/72",
+          "tex_pt": 0.236111111,
+          "per_1000_design_size": 39.351852
+        },
+        "cap_notch_cut#": {
+          "expression": "6pt#",
+          "line": 53,
+          "tex_pt_fraction": "6",
+          "tex_pt": 6.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "2.4/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/15",
+          "tex_pt": 0.066666667,
+          "per_1000_design_size": 11.111111
+        },
+        "stem_corr#": {
+          "expression": ".8/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/45",
+          "tex_pt": 0.022222222,
+          "per_1000_design_size": 3.703704
+        },
+        "vair_corr#": {
+          "expression": ".7/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "7/360",
+          "tex_pt": 0.019444444,
+          "per_1000_design_size": 3.240741
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "4.5/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/8",
+          "tex_pt": 0.125,
+          "per_1000_design_size": 20.833333
+        },
+        "apex_o#": {
+          "expression": "4.5/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/8",
+          "tex_pt": 0.125,
+          "per_1000_design_size": 20.833333
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMR\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": ".8",
+          "line": 64
+        },
+        "superness": {
+          "expression": "1/sqrt2",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/6",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": "11/30",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmr7",
+      "source": "sources/upstream/computer-modern/mf/cmr7.mf",
+      "sha256": "3e5682a70d6eeb937a532f5dd013e3fc36f74217aad646a3e0096059572281f9",
+      "design_size_tex_pt": 7.0,
+      "design_size_ot_pt_equivalent": 6.97384807,
+      "dimensions": {
+        "u#": {
+          "expression": "15.5/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "31/72",
+          "tex_pt": 0.430555556,
+          "per_1000_design_size": 61.507937
+        },
+        "width_adj#": {
+          "expression": "0pt#",
+          "line": 10,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "3.5/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "7/72",
+          "tex_pt": 0.097222222,
+          "per_1000_design_size": 13.888889
+        },
+        "letter_fit#": {
+          "expression": "2/36pt#",
+          "line": 13,
+          "tex_pt_fraction": "1/18",
+          "tex_pt": 0.055555556,
+          "per_1000_design_size": 7.936508
+        },
+        "body_height#": {
+          "expression": "189/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "21/4",
+          "tex_pt": 5.25,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "175/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "175/36",
+          "tex_pt": 4.861111111,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "172.2/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "287/60",
+          "tex_pt": 4.783333333,
+          "per_1000_design_size": 683.333333
+        },
+        "fig_height#": {
+          "expression": "162.4/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "203/45",
+          "tex_pt": 4.511111111,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "108.5/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "217/72",
+          "tex_pt": 3.013888889,
+          "per_1000_design_size": 430.555556
+        },
+        "math_axis#": {
+          "expression": "63/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "7/4",
+          "tex_pt": 1.75,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "60.9/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "203/120",
+          "tex_pt": 1.691666667,
+          "per_1000_design_size": 241.666667
+        },
+        "comma_depth#": {
+          "expression": "49/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "49/36",
+          "tex_pt": 1.361111111,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "49/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "49/36",
+          "tex_pt": 1.361111111,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "7/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 27.777778
+        },
+        "fine#": {
+          "expression": "6/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 23.809524
+        },
+        "thin_join#": {
+          "expression": "6/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 23.809524
+        },
+        "hair#": {
+          "expression": "8.5/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "17/72",
+          "tex_pt": 0.236111111,
+          "per_1000_design_size": 33.730159
+        },
+        "stem#": {
+          "expression": "20/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "5/9",
+          "tex_pt": 0.555555556,
+          "per_1000_design_size": 79.365079
+        },
+        "curve#": {
+          "expression": "23/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "23/36",
+          "tex_pt": 0.638888889,
+          "per_1000_design_size": 91.269841
+        },
+        "ess#": {
+          "expression": "21/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "7/12",
+          "tex_pt": 0.583333333,
+          "per_1000_design_size": 83.333333
+        },
+        "flare#": {
+          "expression": "24/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "2/3",
+          "tex_pt": 0.666666667,
+          "per_1000_design_size": 95.238095
+        },
+        "dot_size#": {
+          "expression": "29/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "29/36",
+          "tex_pt": 0.805555556,
+          "per_1000_design_size": 115.079365
+        },
+        "cap_hair#": {
+          "expression": "9/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 35.714286
+        },
+        "cap_stem#": {
+          "expression": "24/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "2/3",
+          "tex_pt": 0.666666667,
+          "per_1000_design_size": 95.238095
+        },
+        "cap_curve#": {
+          "expression": "27/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "3/4",
+          "tex_pt": 0.75,
+          "per_1000_design_size": 107.142857
+        },
+        "cap_ess#": {
+          "expression": "23/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "23/36",
+          "tex_pt": 0.638888889,
+          "per_1000_design_size": 91.269841
+        },
+        "rule_thickness#": {
+          "expression": ".34pt#",
+          "line": 39,
+          "tex_pt_fraction": "17/50",
+          "tex_pt": 0.34,
+          "per_1000_design_size": 48.571429
+        },
+        "dish#": {
+          "expression": ".9/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/40",
+          "tex_pt": 0.025,
+          "per_1000_design_size": 3.571429
+        },
+        "bracket#": {
+          "expression": "14/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "7/18",
+          "tex_pt": 0.388888889,
+          "per_1000_design_size": 55.555556
+        },
+        "jut#": {
+          "expression": "19/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 75.396825
+        },
+        "cap_jut#": {
+          "expression": "26/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "13/18",
+          "tex_pt": 0.722222222,
+          "per_1000_design_size": 103.174603
+        },
+        "beak_jut#": {
+          "expression": "7.6/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "19/90",
+          "tex_pt": 0.211111111,
+          "per_1000_design_size": 30.15873
+        },
+        "beak#": {
+          "expression": "49/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "49/36",
+          "tex_pt": 1.361111111,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "7/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 27.777778
+        },
+        "notch_cut#": {
+          "expression": "7pt#",
+          "line": 48,
+          "tex_pt_fraction": "7",
+          "tex_pt": 7.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "9/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 35.714286
+        },
+        "slab#": {
+          "expression": "9/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 35.714286
+        },
+        "cap_bar#": {
+          "expression": "9/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 35.714286
+        },
+        "cap_band#": {
+          "expression": "9/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 35.714286
+        },
+        "cap_notch_cut#": {
+          "expression": "7pt#",
+          "line": 53,
+          "tex_pt_fraction": "7",
+          "tex_pt": 7.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "2.8/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "7/90",
+          "tex_pt": 0.077777778,
+          "per_1000_design_size": 11.111111
+        },
+        "stem_corr#": {
+          "expression": ".9/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/40",
+          "tex_pt": 0.025,
+          "per_1000_design_size": 3.571429
+        },
+        "vair_corr#": {
+          "expression": ".9/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/40",
+          "tex_pt": 0.025,
+          "per_1000_design_size": 3.571429
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "5/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "5/36",
+          "tex_pt": 0.138888889,
+          "per_1000_design_size": 19.84127
+        },
+        "apex_o#": {
+          "expression": "5/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "5/36",
+          "tex_pt": 0.138888889,
+          "per_1000_design_size": 19.84127
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMR\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": ".6",
+          "line": 64
+        },
+        "superness": {
+          "expression": "1/sqrt2",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/6",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": "11/30",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmr8",
+      "source": "sources/upstream/computer-modern/mf/cmr8.mf",
+      "sha256": "d57df0a5a25aac27b9cd9bc92a781c1ca9b54d766d600e294fbe74efa2812c56",
+      "design_size_tex_pt": 8.0,
+      "design_size_ot_pt_equivalent": 7.97011208,
+      "dimensions": {
+        "u#": {
+          "expression": "17/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 59.027778
+        },
+        "width_adj#": {
+          "expression": "0pt#",
+          "line": 10,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "4.1/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "41/360",
+          "tex_pt": 0.113888889,
+          "per_1000_design_size": 14.236111
+        },
+        "letter_fit#": {
+          "expression": "0pt#",
+          "line": 13,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "body_height#": {
+          "expression": "216/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "6",
+          "tex_pt": 6.0,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "200/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "50/9",
+          "tex_pt": 5.555555556,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "196.8/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "82/15",
+          "tex_pt": 5.466666667,
+          "per_1000_design_size": 683.333333
+        },
+        "fig_height#": {
+          "expression": "185.6/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "232/45",
+          "tex_pt": 5.155555556,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "124/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "31/9",
+          "tex_pt": 3.444444444,
+          "per_1000_design_size": 430.555556
+        },
+        "math_axis#": {
+          "expression": "72/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "2",
+          "tex_pt": 2.0,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "69.6/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "29/15",
+          "tex_pt": 1.933333333,
+          "per_1000_design_size": 241.666667
+        },
+        "comma_depth#": {
+          "expression": "56/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "14/9",
+          "tex_pt": 1.555555556,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "56/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "14/9",
+          "tex_pt": 1.555555556,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "8/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 27.777778
+        },
+        "fine#": {
+          "expression": "7/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 24.305556
+        },
+        "thin_join#": {
+          "expression": "7/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 24.305556
+        },
+        "hair#": {
+          "expression": "9/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 31.25
+        },
+        "stem#": {
+          "expression": "22/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "11/18",
+          "tex_pt": 0.611111111,
+          "per_1000_design_size": 76.388889
+        },
+        "curve#": {
+          "expression": "25.5/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "17/24",
+          "tex_pt": 0.708333333,
+          "per_1000_design_size": 88.541667
+        },
+        "ess#": {
+          "expression": "23/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "23/36",
+          "tex_pt": 0.638888889,
+          "per_1000_design_size": 79.861111
+        },
+        "flare#": {
+          "expression": "27/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "3/4",
+          "tex_pt": 0.75,
+          "per_1000_design_size": 93.75
+        },
+        "dot_size#": {
+          "expression": "32/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "8/9",
+          "tex_pt": 0.888888889,
+          "per_1000_design_size": 111.111111
+        },
+        "cap_hair#": {
+          "expression": "9.5/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "19/72",
+          "tex_pt": 0.263888889,
+          "per_1000_design_size": 32.986111
+        },
+        "cap_stem#": {
+          "expression": "26.5/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "53/72",
+          "tex_pt": 0.736111111,
+          "per_1000_design_size": 92.013889
+        },
+        "cap_curve#": {
+          "expression": "30/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "5/6",
+          "tex_pt": 0.833333333,
+          "per_1000_design_size": 104.166667
+        },
+        "cap_ess#": {
+          "expression": "27/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "3/4",
+          "tex_pt": 0.75,
+          "per_1000_design_size": 93.75
+        },
+        "rule_thickness#": {
+          "expression": ".36pt#",
+          "line": 39,
+          "tex_pt_fraction": "9/25",
+          "tex_pt": 0.36,
+          "per_1000_design_size": 45.0
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 3.472222
+        },
+        "bracket#": {
+          "expression": "16/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 55.555556
+        },
+        "jut#": {
+          "expression": "22/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "11/18",
+          "tex_pt": 0.611111111,
+          "per_1000_design_size": 76.388889
+        },
+        "cap_jut#": {
+          "expression": "29/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "29/36",
+          "tex_pt": 0.805555556,
+          "per_1000_design_size": 100.694444
+        },
+        "beak_jut#": {
+          "expression": "8.4/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "7/30",
+          "tex_pt": 0.233333333,
+          "per_1000_design_size": 29.166667
+        },
+        "beak#": {
+          "expression": "56/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "14/9",
+          "tex_pt": 1.555555556,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "8/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 27.777778
+        },
+        "notch_cut#": {
+          "expression": "8pt#",
+          "line": 48,
+          "tex_pt_fraction": "8",
+          "tex_pt": 8.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "9.5/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "19/72",
+          "tex_pt": 0.263888889,
+          "per_1000_design_size": 32.986111
+        },
+        "slab#": {
+          "expression": "9.5/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "19/72",
+          "tex_pt": 0.263888889,
+          "per_1000_design_size": 32.986111
+        },
+        "cap_bar#": {
+          "expression": "9.5/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "19/72",
+          "tex_pt": 0.263888889,
+          "per_1000_design_size": 32.986111
+        },
+        "cap_band#": {
+          "expression": "9.5/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "19/72",
+          "tex_pt": 0.263888889,
+          "per_1000_design_size": 32.986111
+        },
+        "cap_notch_cut#": {
+          "expression": "8pt#",
+          "line": 53,
+          "tex_pt_fraction": "8",
+          "tex_pt": 8.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "3.2/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "4/45",
+          "tex_pt": 0.088888889,
+          "per_1000_design_size": 11.111111
+        },
+        "stem_corr#": {
+          "expression": "1/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 3.472222
+        },
+        "vair_corr#": {
+          "expression": "1/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 3.472222
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "6/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 20.833333
+        },
+        "apex_o#": {
+          "expression": "6/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 20.833333
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMR\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": ".4",
+          "line": 64
+        },
+        "superness": {
+          "expression": "1/sqrt2",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/6",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": "11/30",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmr9",
+      "source": "sources/upstream/computer-modern/mf/cmr9.mf",
+      "sha256": "0a828d665c27ddac4eb687ce0e3646a75b7672e8287c98fe5efd5bd9363c138b",
+      "design_size_tex_pt": 9.0,
+      "design_size_ot_pt_equivalent": 8.96637609,
+      "dimensions": {
+        "u#": {
+          "expression": "18.5/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "37/72",
+          "tex_pt": 0.513888889,
+          "per_1000_design_size": 57.098765
+        },
+        "width_adj#": {
+          "expression": "0pt#",
+          "line": 10,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "4.6/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "23/180",
+          "tex_pt": 0.127777778,
+          "per_1000_design_size": 14.197531
+        },
+        "letter_fit#": {
+          "expression": "0pt#",
+          "line": 13,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "body_height#": {
+          "expression": "243/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "27/4",
+          "tex_pt": 6.75,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "225/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "25/4",
+          "tex_pt": 6.25,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "221.4/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "123/20",
+          "tex_pt": 6.15,
+          "per_1000_design_size": 683.333333
+        },
+        "fig_height#": {
+          "expression": "208.8/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "29/5",
+          "tex_pt": 5.8,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "139.5/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "31/8",
+          "tex_pt": 3.875,
+          "per_1000_design_size": 430.555556
+        },
+        "math_axis#": {
+          "expression": "81/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "9/4",
+          "tex_pt": 2.25,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "78.3/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "87/40",
+          "tex_pt": 2.175,
+          "per_1000_design_size": 241.666667
+        },
+        "comma_depth#": {
+          "expression": "63/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "7/4",
+          "tex_pt": 1.75,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "63/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "7/4",
+          "tex_pt": 1.75,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "8/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 24.691358
+        },
+        "fine#": {
+          "expression": "7/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 21.604938
+        },
+        "thin_join#": {
+          "expression": "7/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 21.604938
+        },
+        "hair#": {
+          "expression": "9/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 27.777778
+        },
+        "stem#": {
+          "expression": "24/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "2/3",
+          "tex_pt": 0.666666667,
+          "per_1000_design_size": 74.074074
+        },
+        "curve#": {
+          "expression": "28/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "7/9",
+          "tex_pt": 0.777777778,
+          "per_1000_design_size": 86.419753
+        },
+        "ess#": {
+          "expression": "25/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "25/36",
+          "tex_pt": 0.694444444,
+          "per_1000_design_size": 77.160494
+        },
+        "flare#": {
+          "expression": "30/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "5/6",
+          "tex_pt": 0.833333333,
+          "per_1000_design_size": 92.592593
+        },
+        "dot_size#": {
+          "expression": "35/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 108.024691
+        },
+        "cap_hair#": {
+          "expression": "10/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 30.864198
+        },
+        "cap_stem#": {
+          "expression": "29/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "29/36",
+          "tex_pt": 0.805555556,
+          "per_1000_design_size": 89.506173
+        },
+        "cap_curve#": {
+          "expression": "33/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "11/12",
+          "tex_pt": 0.916666667,
+          "per_1000_design_size": 101.851852
+        },
+        "cap_ess#": {
+          "expression": "31/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "31/36",
+          "tex_pt": 0.861111111,
+          "per_1000_design_size": 95.679012
+        },
+        "rule_thickness#": {
+          "expression": ".38pt#",
+          "line": 39,
+          "tex_pt_fraction": "19/50",
+          "tex_pt": 0.38,
+          "per_1000_design_size": 42.222222
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 3.08642
+        },
+        "bracket#": {
+          "expression": "18/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "1/2",
+          "tex_pt": 0.5,
+          "per_1000_design_size": 55.555556
+        },
+        "jut#": {
+          "expression": "25/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "25/36",
+          "tex_pt": 0.694444444,
+          "per_1000_design_size": 77.160494
+        },
+        "cap_jut#": {
+          "expression": "33/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "11/12",
+          "tex_pt": 0.916666667,
+          "per_1000_design_size": 101.851852
+        },
+        "beak_jut#": {
+          "expression": "9.2/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "23/90",
+          "tex_pt": 0.255555556,
+          "per_1000_design_size": 28.395062
+        },
+        "beak#": {
+          "expression": "63/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "7/4",
+          "tex_pt": 1.75,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "8/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 24.691358
+        },
+        "notch_cut#": {
+          "expression": "9pt#",
+          "line": 48,
+          "tex_pt_fraction": "9",
+          "tex_pt": 9.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "10/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 30.864198
+        },
+        "slab#": {
+          "expression": "10/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 30.864198
+        },
+        "cap_bar#": {
+          "expression": "10/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 30.864198
+        },
+        "cap_band#": {
+          "expression": "10/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 30.864198
+        },
+        "cap_notch_cut#": {
+          "expression": "9pt#",
+          "line": 53,
+          "tex_pt_fraction": "9",
+          "tex_pt": 9.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "3.6/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/10",
+          "tex_pt": 0.1,
+          "per_1000_design_size": 11.111111
+        },
+        "stem_corr#": {
+          "expression": "1/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 3.08642
+        },
+        "vair_corr#": {
+          "expression": "1/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 3.08642
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "7/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 21.604938
+        },
+        "apex_o#": {
+          "expression": "7/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 21.604938
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMR\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": ".2",
+          "line": 64
+        },
+        "superness": {
+          "expression": "1/sqrt2",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/6",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": "11/30",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmr10",
+      "source": "sources/upstream/computer-modern/mf/cmr10.mf",
+      "sha256": "32efefa5813c6d5a256ab3824a90f0a7a79688e872926db87e4510ef0f3ee382",
+      "design_size_tex_pt": 10.0,
+      "design_size_ot_pt_equivalent": 9.9626401,
+      "dimensions": {
+        "u#": {
+          "expression": "20/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "5/9",
+          "tex_pt": 0.555555556,
+          "per_1000_design_size": 55.555556
+        },
+        "width_adj#": {
+          "expression": "0pt#",
+          "line": 10,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "5/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "5/36",
+          "tex_pt": 0.138888889,
+          "per_1000_design_size": 13.888889
+        },
+        "letter_fit#": {
+          "expression": "0pt#",
+          "line": 13,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "body_height#": {
+          "expression": "270/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "15/2",
+          "tex_pt": 7.5,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "250/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "125/18",
+          "tex_pt": 6.944444444,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "246/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "41/6",
+          "tex_pt": 6.833333333,
+          "per_1000_design_size": 683.333333
+        },
+        "fig_height#": {
+          "expression": "232/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "58/9",
+          "tex_pt": 6.444444444,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "155/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "155/36",
+          "tex_pt": 4.305555556,
+          "per_1000_design_size": 430.555556
+        },
+        "math_axis#": {
+          "expression": "90/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "5/2",
+          "tex_pt": 2.5,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "87/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "29/12",
+          "tex_pt": 2.416666667,
+          "per_1000_design_size": 241.666667
+        },
+        "comma_depth#": {
+          "expression": "70/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "35/18",
+          "tex_pt": 1.944444444,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "70/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "35/18",
+          "tex_pt": 1.944444444,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "8/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 22.222222
+        },
+        "fine#": {
+          "expression": "7/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 19.444444
+        },
+        "thin_join#": {
+          "expression": "7/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 19.444444
+        },
+        "hair#": {
+          "expression": "9/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 25.0
+        },
+        "stem#": {
+          "expression": "25/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "25/36",
+          "tex_pt": 0.694444444,
+          "per_1000_design_size": 69.444444
+        },
+        "curve#": {
+          "expression": "30/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "5/6",
+          "tex_pt": 0.833333333,
+          "per_1000_design_size": 83.333333
+        },
+        "ess#": {
+          "expression": "27/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "3/4",
+          "tex_pt": 0.75,
+          "per_1000_design_size": 75.0
+        },
+        "flare#": {
+          "expression": "33/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "11/12",
+          "tex_pt": 0.916666667,
+          "per_1000_design_size": 91.666667
+        },
+        "dot_size#": {
+          "expression": "38/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "19/18",
+          "tex_pt": 1.055555556,
+          "per_1000_design_size": 105.555556
+        },
+        "cap_hair#": {
+          "expression": "11/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 30.555556
+        },
+        "cap_stem#": {
+          "expression": "32/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "8/9",
+          "tex_pt": 0.888888889,
+          "per_1000_design_size": 88.888889
+        },
+        "cap_curve#": {
+          "expression": "37/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "37/36",
+          "tex_pt": 1.027777778,
+          "per_1000_design_size": 102.777778
+        },
+        "cap_ess#": {
+          "expression": "35/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 97.222222
+        },
+        "rule_thickness#": {
+          "expression": ".4pt#",
+          "line": 39,
+          "tex_pt_fraction": "2/5",
+          "tex_pt": 0.4,
+          "per_1000_design_size": 40.0
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 2.777778
+        },
+        "bracket#": {
+          "expression": "20/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "5/9",
+          "tex_pt": 0.555555556,
+          "per_1000_design_size": 55.555556
+        },
+        "jut#": {
+          "expression": "28/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "7/9",
+          "tex_pt": 0.777777778,
+          "per_1000_design_size": 77.777778
+        },
+        "cap_jut#": {
+          "expression": "37/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "37/36",
+          "tex_pt": 1.027777778,
+          "per_1000_design_size": 102.777778
+        },
+        "beak_jut#": {
+          "expression": "10/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 27.777778
+        },
+        "beak#": {
+          "expression": "70/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "35/18",
+          "tex_pt": 1.944444444,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "8/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 22.222222
+        },
+        "notch_cut#": {
+          "expression": "10pt#",
+          "line": 48,
+          "tex_pt_fraction": "10",
+          "tex_pt": 10.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "11/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 30.555556
+        },
+        "slab#": {
+          "expression": "11/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 30.555556
+        },
+        "cap_bar#": {
+          "expression": "11/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 30.555556
+        },
+        "cap_band#": {
+          "expression": "11/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 30.555556
+        },
+        "cap_notch_cut#": {
+          "expression": "10pt#",
+          "line": 53,
+          "tex_pt_fraction": "10",
+          "tex_pt": 10.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "4/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/9",
+          "tex_pt": 0.111111111,
+          "per_1000_design_size": 11.111111
+        },
+        "stem_corr#": {
+          "expression": "1/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 2.777778
+        },
+        "vair_corr#": {
+          "expression": "1/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 2.777778
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "8/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 22.222222
+        },
+        "apex_o#": {
+          "expression": "8/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 22.222222
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMR\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": "0",
+          "line": 64
+        },
+        "superness": {
+          "expression": "1/sqrt2",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/6",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": "11/30",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmr12",
+      "source": "sources/upstream/computer-modern/mf/cmr12.mf",
+      "sha256": "626a5b3658c79842c21a17a7138c10cd7a0cb4d7f62de6e671871942f6fb0db6",
+      "design_size_tex_pt": 12.0,
+      "design_size_ot_pt_equivalent": 11.95516812,
+      "dimensions": {
+        "u#": {
+          "expression": "23.5/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "47/72",
+          "tex_pt": 0.652777778,
+          "per_1000_design_size": 54.398148
+        },
+        "width_adj#": {
+          "expression": "0pt#",
+          "line": 10,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "5.8/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "29/180",
+          "tex_pt": 0.161111111,
+          "per_1000_design_size": 13.425926
+        },
+        "letter_fit#": {
+          "expression": "0pt#",
+          "line": 13,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "body_height#": {
+          "expression": "324/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "9",
+          "tex_pt": 9.0,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "300/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "25/3",
+          "tex_pt": 8.333333333,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "295.2/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "41/5",
+          "tex_pt": 8.2,
+          "per_1000_design_size": 683.333333
+        },
+        "fig_height#": {
+          "expression": "278.4/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "116/15",
+          "tex_pt": 7.733333333,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "186/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "31/6",
+          "tex_pt": 5.166666667,
+          "per_1000_design_size": 430.555556
+        },
+        "math_axis#": {
+          "expression": "108/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "3",
+          "tex_pt": 3.0,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "104.4/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "29/10",
+          "tex_pt": 2.9,
+          "per_1000_design_size": 241.666667
+        },
+        "comma_depth#": {
+          "expression": "84/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "7/3",
+          "tex_pt": 2.333333333,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "84/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "7/3",
+          "tex_pt": 2.333333333,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "8/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 18.518519
+        },
+        "fine#": {
+          "expression": "7/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 16.203704
+        },
+        "thin_join#": {
+          "expression": "7.5/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "5/24",
+          "tex_pt": 0.208333333,
+          "per_1000_design_size": 17.361111
+        },
+        "hair#": {
+          "expression": "9.5/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "19/72",
+          "tex_pt": 0.263888889,
+          "per_1000_design_size": 21.990741
+        },
+        "stem#": {
+          "expression": "28/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "7/9",
+          "tex_pt": 0.777777778,
+          "per_1000_design_size": 64.814815
+        },
+        "curve#": {
+          "expression": "33/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "11/12",
+          "tex_pt": 0.916666667,
+          "per_1000_design_size": 76.388889
+        },
+        "ess#": {
+          "expression": "30/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "5/6",
+          "tex_pt": 0.833333333,
+          "per_1000_design_size": 69.444444
+        },
+        "flare#": {
+          "expression": "36/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "1",
+          "tex_pt": 1.0,
+          "per_1000_design_size": 83.333333
+        },
+        "dot_size#": {
+          "expression": "42/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "7/6",
+          "tex_pt": 1.166666667,
+          "per_1000_design_size": 97.222222
+        },
+        "cap_hair#": {
+          "expression": "11.5/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "23/72",
+          "tex_pt": 0.319444444,
+          "per_1000_design_size": 26.62037
+        },
+        "cap_stem#": {
+          "expression": "35/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 81.018519
+        },
+        "cap_curve#": {
+          "expression": "40/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "10/9",
+          "tex_pt": 1.111111111,
+          "per_1000_design_size": 92.592593
+        },
+        "cap_ess#": {
+          "expression": "38/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "19/18",
+          "tex_pt": 1.055555556,
+          "per_1000_design_size": 87.962963
+        },
+        "rule_thickness#": {
+          "expression": ".44pt#",
+          "line": 39,
+          "tex_pt_fraction": "11/25",
+          "tex_pt": 0.44,
+          "per_1000_design_size": 36.666667
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 2.314815
+        },
+        "bracket#": {
+          "expression": "24/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "2/3",
+          "tex_pt": 0.666666667,
+          "per_1000_design_size": 55.555556
+        },
+        "jut#": {
+          "expression": "33/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "11/12",
+          "tex_pt": 0.916666667,
+          "per_1000_design_size": 76.388889
+        },
+        "cap_jut#": {
+          "expression": "41/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "41/36",
+          "tex_pt": 1.138888889,
+          "per_1000_design_size": 94.907407
+        },
+        "beak_jut#": {
+          "expression": "11.4/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "19/60",
+          "tex_pt": 0.316666667,
+          "per_1000_design_size": 26.388889
+        },
+        "beak#": {
+          "expression": "84/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "7/3",
+          "tex_pt": 2.333333333,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "8.5/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "17/72",
+          "tex_pt": 0.236111111,
+          "per_1000_design_size": 19.675926
+        },
+        "notch_cut#": {
+          "expression": "12pt#",
+          "line": 48,
+          "tex_pt_fraction": "12",
+          "tex_pt": 12.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "12.5/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "25/72",
+          "tex_pt": 0.347222222,
+          "per_1000_design_size": 28.935185
+        },
+        "slab#": {
+          "expression": "12.5/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "25/72",
+          "tex_pt": 0.347222222,
+          "per_1000_design_size": 28.935185
+        },
+        "cap_bar#": {
+          "expression": "12.5/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "25/72",
+          "tex_pt": 0.347222222,
+          "per_1000_design_size": 28.935185
+        },
+        "cap_band#": {
+          "expression": "12.5/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "25/72",
+          "tex_pt": 0.347222222,
+          "per_1000_design_size": 28.935185
+        },
+        "cap_notch_cut#": {
+          "expression": "12pt#",
+          "line": 53,
+          "tex_pt_fraction": "12",
+          "tex_pt": 12.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "4.8/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "2/15",
+          "tex_pt": 0.133333333,
+          "per_1000_design_size": 11.111111
+        },
+        "stem_corr#": {
+          "expression": "1/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 2.314815
+        },
+        "vair_corr#": {
+          "expression": "1/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 2.314815
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "9/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 20.833333
+        },
+        "apex_o#": {
+          "expression": "9/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 20.833333
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMR\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": "-0.2",
+          "line": 64
+        },
+        "superness": {
+          "expression": "1/sqrt2",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/6",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": "11/30",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmr17",
+      "source": "sources/upstream/computer-modern/mf/cmr17.mf",
+      "sha256": "fa7dae1ef382a362719657be6fc58017fafd0b98d2c1b081c0ef22808aac0638",
+      "design_size_tex_pt": 17.28,
+      "design_size_ot_pt_equivalent": 17.215442092,
+      "dimensions": {
+        "u#": {
+          "expression": "32.5/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "65/72",
+          "tex_pt": 0.902777778,
+          "per_1000_design_size": 52.244084
+        },
+        "width_adj#": {
+          "expression": "0pt#",
+          "line": 10,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "8/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 12.860082
+        },
+        "letter_fit#": {
+          "expression": "-0.1pt#",
+          "line": 13,
+          "tex_pt_fraction": "-1/10",
+          "tex_pt": -0.1,
+          "per_1000_design_size": -5.787037
+        },
+        "body_height#": {
+          "expression": "466/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "233/18",
+          "tex_pt": 12.944444444,
+          "per_1000_design_size": 749.099794
+        },
+        "asc_height#": {
+          "expression": "432/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "12",
+          "tex_pt": 12.0,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "425/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "425/36",
+          "tex_pt": 11.805555556,
+          "per_1000_design_size": 683.191872
+        },
+        "fig_height#": {
+          "expression": "401/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "401/36",
+          "tex_pt": 11.138888889,
+          "per_1000_design_size": 644.611626
+        },
+        "x_height#": {
+          "expression": "267.8/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "1339/180",
+          "tex_pt": 7.438888889,
+          "per_1000_design_size": 430.491255
+        },
+        "math_axis#": {
+          "expression": "155.5/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "311/72",
+          "tex_pt": 4.319444444,
+          "per_1000_design_size": 249.96785
+        },
+        "bar_height#": {
+          "expression": "150/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "25/6",
+          "tex_pt": 4.166666667,
+          "per_1000_design_size": 241.126543
+        },
+        "comma_depth#": {
+          "expression": "121/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "121/36",
+          "tex_pt": 3.361111111,
+          "per_1000_design_size": 194.508745
+        },
+        "desc_depth#": {
+          "expression": "121/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "121/36",
+          "tex_pt": 3.361111111,
+          "per_1000_design_size": 194.508745
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "8/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 12.860082
+        },
+        "fine#": {
+          "expression": "7/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 11.252572
+        },
+        "thin_join#": {
+          "expression": "9/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 14.467593
+        },
+        "hair#": {
+          "expression": "11/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 17.682613
+        },
+        "stem#": {
+          "expression": "33/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "11/12",
+          "tex_pt": 0.916666667,
+          "per_1000_design_size": 53.04784
+        },
+        "curve#": {
+          "expression": "40/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "10/9",
+          "tex_pt": 1.111111111,
+          "per_1000_design_size": 64.300412
+        },
+        "ess#": {
+          "expression": "35/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 56.26286
+        },
+        "flare#": {
+          "expression": "45/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "5/4",
+          "tex_pt": 1.25,
+          "per_1000_design_size": 72.337963
+        },
+        "dot_size#": {
+          "expression": "51/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "17/12",
+          "tex_pt": 1.416666667,
+          "per_1000_design_size": 81.983025
+        },
+        "cap_hair#": {
+          "expression": "13/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 20.897634
+        },
+        "cap_stem#": {
+          "expression": "41/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "41/36",
+          "tex_pt": 1.138888889,
+          "per_1000_design_size": 65.907922
+        },
+        "cap_curve#": {
+          "expression": "47/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "47/36",
+          "tex_pt": 1.305555556,
+          "per_1000_design_size": 75.552984
+        },
+        "cap_ess#": {
+          "expression": "43/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "43/36",
+          "tex_pt": 1.194444444,
+          "per_1000_design_size": 69.122942
+        },
+        "rule_thickness#": {
+          "expression": ".6pt#",
+          "line": 39,
+          "tex_pt_fraction": "3/5",
+          "tex_pt": 0.6,
+          "per_1000_design_size": 34.722222
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 1.60751
+        },
+        "bracket#": {
+          "expression": "34/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "17/18",
+          "tex_pt": 0.944444444,
+          "per_1000_design_size": 54.65535
+        },
+        "jut#": {
+          "expression": "42/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "7/6",
+          "tex_pt": 1.166666667,
+          "per_1000_design_size": 67.515432
+        },
+        "cap_jut#": {
+          "expression": "50/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "25/18",
+          "tex_pt": 1.388888889,
+          "per_1000_design_size": 80.375514
+        },
+        "beak_jut#": {
+          "expression": "15/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "5/12",
+          "tex_pt": 0.416666667,
+          "per_1000_design_size": 24.112654
+        },
+        "beak#": {
+          "expression": "121/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "121/36",
+          "tex_pt": 3.361111111,
+          "per_1000_design_size": 194.508745
+        },
+        "vair#": {
+          "expression": "10/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 16.075103
+        },
+        "notch_cut#": {
+          "expression": "17pt#",
+          "line": 48,
+          "tex_pt_fraction": "17",
+          "tex_pt": 17.0,
+          "per_1000_design_size": 983.796296
+        },
+        "bar#": {
+          "expression": "16/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 25.720165
+        },
+        "slab#": {
+          "expression": "16/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 25.720165
+        },
+        "cap_bar#": {
+          "expression": "16/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 25.720165
+        },
+        "cap_band#": {
+          "expression": "16/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 25.720165
+        },
+        "cap_notch_cut#": {
+          "expression": "17pt#",
+          "line": 53,
+          "tex_pt_fraction": "17",
+          "tex_pt": 17.0,
+          "per_1000_design_size": 983.796296
+        },
+        "serif_drop#": {
+          "expression": "7/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 11.252572
+        },
+        "stem_corr#": {
+          "expression": "1/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 1.60751
+        },
+        "vair_corr#": {
+          "expression": "1/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 1.60751
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "10/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 16.075103
+        },
+        "apex_o#": {
+          "expression": "10/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 16.075103
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMR\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": "-0.4",
+          "line": 64
+        },
+        "superness": {
+          "expression": "1/sqrt2",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/6",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": "11/30",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmb10",
+      "source": "sources/upstream/computer-modern/mf/cmb10.mf",
+      "sha256": "dcd5b756cb144afd1bf86a0091a296359418f501109bfb8ffcdf513d31965a51",
+      "design_size_tex_pt": 10.0,
+      "design_size_ot_pt_equivalent": 9.9626401,
+      "dimensions": {
+        "u#": {
+          "expression": "20/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "5/9",
+          "tex_pt": 0.555555556,
+          "per_1000_design_size": 55.555556
+        },
+        "width_adj#": {
+          "expression": "10/36pt#",
+          "line": 10,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 27.777778
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "6/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 16.666667
+        },
+        "letter_fit#": {
+          "expression": "0pt#",
+          "line": 13,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "body_height#": {
+          "expression": "270/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "15/2",
+          "tex_pt": 7.5,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "250/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "125/18",
+          "tex_pt": 6.944444444,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "247/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "247/36",
+          "tex_pt": 6.861111111,
+          "per_1000_design_size": 686.111111
+        },
+        "fig_height#": {
+          "expression": "232/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "58/9",
+          "tex_pt": 6.444444444,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "160/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "40/9",
+          "tex_pt": 4.444444444,
+          "per_1000_design_size": 444.444444
+        },
+        "math_axis#": {
+          "expression": "90/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "5/2",
+          "tex_pt": 2.5,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "85/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "85/36",
+          "tex_pt": 2.361111111,
+          "per_1000_design_size": 236.111111
+        },
+        "comma_depth#": {
+          "expression": "70/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "35/18",
+          "tex_pt": 1.944444444,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "70/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "35/18",
+          "tex_pt": 1.944444444,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "13/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 36.111111
+        },
+        "fine#": {
+          "expression": "10/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 27.777778
+        },
+        "thin_join#": {
+          "expression": "10/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 27.777778
+        },
+        "hair#": {
+          "expression": "17/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "stem#": {
+          "expression": "41/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "41/36",
+          "tex_pt": 1.138888889,
+          "per_1000_design_size": 113.888889
+        },
+        "curve#": {
+          "expression": "46/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "23/18",
+          "tex_pt": 1.277777778,
+          "per_1000_design_size": 127.777778
+        },
+        "ess#": {
+          "expression": "38/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "19/18",
+          "tex_pt": 1.055555556,
+          "per_1000_design_size": 105.555556
+        },
+        "flare#": {
+          "expression": "45/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "5/4",
+          "tex_pt": 1.25,
+          "per_1000_design_size": 125.0
+        },
+        "dot_size#": {
+          "expression": "56/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "14/9",
+          "tex_pt": 1.555555556,
+          "per_1000_design_size": 155.555556
+        },
+        "cap_hair#": {
+          "expression": "19/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 52.777778
+        },
+        "cap_stem#": {
+          "expression": "51/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "17/12",
+          "tex_pt": 1.416666667,
+          "per_1000_design_size": 141.666667
+        },
+        "cap_curve#": {
+          "expression": "55/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "55/36",
+          "tex_pt": 1.527777778,
+          "per_1000_design_size": 152.777778
+        },
+        "cap_ess#": {
+          "expression": "53/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "53/36",
+          "tex_pt": 1.472222222,
+          "per_1000_design_size": 147.222222
+        },
+        "rule_thickness#": {
+          "expression": ".6pt#",
+          "line": 39,
+          "tex_pt_fraction": "3/5",
+          "tex_pt": 0.6,
+          "per_1000_design_size": 60.0
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 2.777778
+        },
+        "bracket#": {
+          "expression": "10/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 27.777778
+        },
+        "jut#": {
+          "expression": "25/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "25/36",
+          "tex_pt": 0.694444444,
+          "per_1000_design_size": 69.444444
+        },
+        "cap_jut#": {
+          "expression": "34/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "17/18",
+          "tex_pt": 0.944444444,
+          "per_1000_design_size": 94.444444
+        },
+        "beak_jut#": {
+          "expression": "11/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 30.555556
+        },
+        "beak#": {
+          "expression": "70/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "35/18",
+          "tex_pt": 1.944444444,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "13/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 36.111111
+        },
+        "notch_cut#": {
+          "expression": "10pt#",
+          "line": 48,
+          "tex_pt_fraction": "10",
+          "tex_pt": 10.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "17/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "slab#": {
+          "expression": "17/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "cap_bar#": {
+          "expression": "17/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "cap_band#": {
+          "expression": "17/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "cap_notch_cut#": {
+          "expression": "10pt#",
+          "line": 53,
+          "tex_pt_fraction": "10",
+          "tex_pt": 10.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "3/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 8.333333
+        },
+        "stem_corr#": {
+          "expression": "2/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/18",
+          "tex_pt": 0.055555556,
+          "per_1000_design_size": 5.555556
+        },
+        "vair_corr#": {
+          "expression": "1.5/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/24",
+          "tex_pt": 0.041666667,
+          "per_1000_design_size": 4.166667
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "4/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/9",
+          "tex_pt": 0.111111111,
+          "per_1000_design_size": 11.111111
+        },
+        "apex_o#": {
+          "expression": "3/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 8.333333
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMB\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": ".5",
+          "line": 64
+        },
+        "superness": {
+          "expression": "8/11",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/8",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": ".4",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmbx5",
+      "source": "sources/upstream/computer-modern/mf/cmbx5.mf",
+      "sha256": "be0ab2ee5efa33f39da4e3f1b71a44a29b17858fb5db7586c869c38e2412708a",
+      "design_size_tex_pt": 5.0,
+      "design_size_ot_pt_equivalent": 4.98132005,
+      "dimensions": {
+        "u#": {
+          "expression": "14.5/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "29/72",
+          "tex_pt": 0.402777778,
+          "per_1000_design_size": 80.555556
+        },
+        "width_adj#": {
+          "expression": "7/36pt#",
+          "line": 10,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 38.888889
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "3/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 16.666667
+        },
+        "letter_fit#": {
+          "expression": "3/36pt#",
+          "line": 13,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 16.666667
+        },
+        "body_height#": {
+          "expression": "135/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "15/4",
+          "tex_pt": 3.75,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "125/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "125/36",
+          "tex_pt": 3.472222222,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "123.5/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "247/72",
+          "tex_pt": 3.430555556,
+          "per_1000_design_size": 686.111111
+        },
+        "fig_height#": {
+          "expression": "116/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "29/9",
+          "tex_pt": 3.222222222,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "80/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "20/9",
+          "tex_pt": 2.222222222,
+          "per_1000_design_size": 444.444444
+        },
+        "math_axis#": {
+          "expression": "45/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "5/4",
+          "tex_pt": 1.25,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "40/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "10/9",
+          "tex_pt": 1.111111111,
+          "per_1000_design_size": 222.222222
+        },
+        "comma_depth#": {
+          "expression": "35/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "35/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "9/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 50.0
+        },
+        "fine#": {
+          "expression": "8/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 44.444444
+        },
+        "thin_join#": {
+          "expression": "8/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 44.444444
+        },
+        "hair#": {
+          "expression": "15/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "5/12",
+          "tex_pt": 0.416666667,
+          "per_1000_design_size": 83.333333
+        },
+        "stem#": {
+          "expression": "24/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "2/3",
+          "tex_pt": 0.666666667,
+          "per_1000_design_size": 133.333333
+        },
+        "curve#": {
+          "expression": "27/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "3/4",
+          "tex_pt": 0.75,
+          "per_1000_design_size": 150.0
+        },
+        "ess#": {
+          "expression": "19/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 105.555556
+        },
+        "flare#": {
+          "expression": "27/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "3/4",
+          "tex_pt": 0.75,
+          "per_1000_design_size": 150.0
+        },
+        "dot_size#": {
+          "expression": "31/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "31/36",
+          "tex_pt": 0.861111111,
+          "per_1000_design_size": 172.222222
+        },
+        "cap_hair#": {
+          "expression": "17/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 94.444444
+        },
+        "cap_stem#": {
+          "expression": "28/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "7/9",
+          "tex_pt": 0.777777778,
+          "per_1000_design_size": 155.555556
+        },
+        "cap_curve#": {
+          "expression": "31/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "31/36",
+          "tex_pt": 0.861111111,
+          "per_1000_design_size": 172.222222
+        },
+        "cap_ess#": {
+          "expression": "24/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "2/3",
+          "tex_pt": 0.666666667,
+          "per_1000_design_size": 133.333333
+        },
+        "rule_thickness#": {
+          "expression": ".43pt#",
+          "line": 39,
+          "tex_pt_fraction": "43/100",
+          "tex_pt": 0.43,
+          "per_1000_design_size": 86.0
+        },
+        "dish#": {
+          "expression": ".7/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "7/360",
+          "tex_pt": 0.019444444,
+          "per_1000_design_size": 3.888889
+        },
+        "bracket#": {
+          "expression": "5/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "5/36",
+          "tex_pt": 0.138888889,
+          "per_1000_design_size": 27.777778
+        },
+        "jut#": {
+          "expression": "13/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 72.222222
+        },
+        "cap_jut#": {
+          "expression": "19/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 105.555556
+        },
+        "beak_jut#": {
+          "expression": "7/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 38.888889
+        },
+        "beak#": {
+          "expression": "25/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "25/36",
+          "tex_pt": 0.694444444,
+          "per_1000_design_size": 138.888889
+        },
+        "vair#": {
+          "expression": "10/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 55.555556
+        },
+        "notch_cut#": {
+          "expression": "5pt#",
+          "line": 48,
+          "tex_pt_fraction": "5",
+          "tex_pt": 5.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "12/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "1/3",
+          "tex_pt": 0.333333333,
+          "per_1000_design_size": 66.666667
+        },
+        "slab#": {
+          "expression": "12/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "1/3",
+          "tex_pt": 0.333333333,
+          "per_1000_design_size": 66.666667
+        },
+        "cap_bar#": {
+          "expression": "12/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "1/3",
+          "tex_pt": 0.333333333,
+          "per_1000_design_size": 66.666667
+        },
+        "cap_band#": {
+          "expression": "12/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "1/3",
+          "tex_pt": 0.333333333,
+          "per_1000_design_size": 66.666667
+        },
+        "cap_notch_cut#": {
+          "expression": "5pt#",
+          "line": 53,
+          "tex_pt_fraction": "5",
+          "tex_pt": 5.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "1.5/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/24",
+          "tex_pt": 0.041666667,
+          "per_1000_design_size": 8.333333
+        },
+        "stem_corr#": {
+          "expression": "1.5/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/24",
+          "tex_pt": 0.041666667,
+          "per_1000_design_size": 8.333333
+        },
+        "vair_corr#": {
+          "expression": "1/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 5.555556
+        },
+        "apex_corr#": {
+          "expression": "9/36pt#",
+          "line": 57,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 50.0
+        },
+        "o#": {
+          "expression": "3/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 16.666667
+        },
+        "apex_o#": {
+          "expression": "3/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 16.666667
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMBX\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": "1.5",
+          "line": 64
+        },
+        "superness": {
+          "expression": "8/11",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/8",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": ".4",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmbx6",
+      "source": "sources/upstream/computer-modern/mf/cmbx6.mf",
+      "sha256": "38410a9d33e1b670141b0e30f53ed7f57a0503724f923991e5bb57d7a3a200b8",
+      "design_size_tex_pt": 6.0,
+      "design_size_ot_pt_equivalent": 5.97758406,
+      "dimensions": {
+        "u#": {
+          "expression": "16.2/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "9/20",
+          "tex_pt": 0.45,
+          "per_1000_design_size": 75.0
+        },
+        "width_adj#": {
+          "expression": "7.8/36pt#",
+          "line": 10,
+          "tex_pt_fraction": "13/60",
+          "tex_pt": 0.216666667,
+          "per_1000_design_size": 36.111111
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "3.8/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "19/180",
+          "tex_pt": 0.105555556,
+          "per_1000_design_size": 17.592593
+        },
+        "letter_fit#": {
+          "expression": "2/36pt#",
+          "line": 13,
+          "tex_pt_fraction": "1/18",
+          "tex_pt": 0.055555556,
+          "per_1000_design_size": 9.259259
+        },
+        "body_height#": {
+          "expression": "162/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "9/2",
+          "tex_pt": 4.5,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "150/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "25/6",
+          "tex_pt": 4.166666667,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "148.2/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "247/60",
+          "tex_pt": 4.116666667,
+          "per_1000_design_size": 686.111111
+        },
+        "fig_height#": {
+          "expression": "139.2/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "58/15",
+          "tex_pt": 3.866666667,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "96/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "8/3",
+          "tex_pt": 2.666666667,
+          "per_1000_design_size": 444.444444
+        },
+        "math_axis#": {
+          "expression": "54/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "3/2",
+          "tex_pt": 1.5,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "49/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "49/36",
+          "tex_pt": 1.361111111,
+          "per_1000_design_size": 226.851852
+        },
+        "comma_depth#": {
+          "expression": "42/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "7/6",
+          "tex_pt": 1.166666667,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "42/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "7/6",
+          "tex_pt": 1.166666667,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "10/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 46.296296
+        },
+        "fine#": {
+          "expression": "9/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 41.666667
+        },
+        "thin_join#": {
+          "expression": "9/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 41.666667
+        },
+        "hair#": {
+          "expression": "15.4/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "77/180",
+          "tex_pt": 0.427777778,
+          "per_1000_design_size": 71.296296
+        },
+        "stem#": {
+          "expression": "28/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "7/9",
+          "tex_pt": 0.777777778,
+          "per_1000_design_size": 129.62963
+        },
+        "curve#": {
+          "expression": "31/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "31/36",
+          "tex_pt": 0.861111111,
+          "per_1000_design_size": 143.518519
+        },
+        "ess#": {
+          "expression": "25/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "25/36",
+          "tex_pt": 0.694444444,
+          "per_1000_design_size": 115.740741
+        },
+        "flare#": {
+          "expression": "31/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "31/36",
+          "tex_pt": 0.861111111,
+          "per_1000_design_size": 143.518519
+        },
+        "dot_size#": {
+          "expression": "36/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "1",
+          "tex_pt": 1.0,
+          "per_1000_design_size": 166.666667
+        },
+        "cap_hair#": {
+          "expression": "18/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "1/2",
+          "tex_pt": 0.5,
+          "per_1000_design_size": 83.333333
+        },
+        "cap_stem#": {
+          "expression": "33/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "11/12",
+          "tex_pt": 0.916666667,
+          "per_1000_design_size": 152.777778
+        },
+        "cap_curve#": {
+          "expression": "36/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "1",
+          "tex_pt": 1.0,
+          "per_1000_design_size": 166.666667
+        },
+        "cap_ess#": {
+          "expression": "31/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "31/36",
+          "tex_pt": 0.861111111,
+          "per_1000_design_size": 143.518519
+        },
+        "rule_thickness#": {
+          "expression": ".47pt#",
+          "line": 39,
+          "tex_pt_fraction": "47/100",
+          "tex_pt": 0.47,
+          "per_1000_design_size": 78.333333
+        },
+        "dish#": {
+          "expression": ".8/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/45",
+          "tex_pt": 0.022222222,
+          "per_1000_design_size": 3.703704
+        },
+        "bracket#": {
+          "expression": "6/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "1/6",
+          "tex_pt": 0.166666667,
+          "per_1000_design_size": 27.777778
+        },
+        "jut#": {
+          "expression": "15/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "5/12",
+          "tex_pt": 0.416666667,
+          "per_1000_design_size": 69.444444
+        },
+        "cap_jut#": {
+          "expression": "23/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "23/36",
+          "tex_pt": 0.638888889,
+          "per_1000_design_size": 106.481481
+        },
+        "beak_jut#": {
+          "expression": "7.8/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "13/60",
+          "tex_pt": 0.216666667,
+          "per_1000_design_size": 36.111111
+        },
+        "beak#": {
+          "expression": "36/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "1",
+          "tex_pt": 1.0,
+          "per_1000_design_size": 166.666667
+        },
+        "vair#": {
+          "expression": "11/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 50.925926
+        },
+        "notch_cut#": {
+          "expression": "6pt#",
+          "line": 48,
+          "tex_pt_fraction": "6",
+          "tex_pt": 6.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "13/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 60.185185
+        },
+        "slab#": {
+          "expression": "13/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 60.185185
+        },
+        "cap_bar#": {
+          "expression": "13/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 60.185185
+        },
+        "cap_band#": {
+          "expression": "13/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 60.185185
+        },
+        "cap_notch_cut#": {
+          "expression": "6pt#",
+          "line": 53,
+          "tex_pt_fraction": "6",
+          "tex_pt": 6.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "1.8/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/20",
+          "tex_pt": 0.05,
+          "per_1000_design_size": 8.333333
+        },
+        "stem_corr#": {
+          "expression": "1.6/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "2/45",
+          "tex_pt": 0.044444444,
+          "per_1000_design_size": 7.407407
+        },
+        "vair_corr#": {
+          "expression": "1.1/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "11/360",
+          "tex_pt": 0.030555556,
+          "per_1000_design_size": 5.092593
+        },
+        "apex_corr#": {
+          "expression": "5/36pt#",
+          "line": 57,
+          "tex_pt_fraction": "5/36",
+          "tex_pt": 0.138888889,
+          "per_1000_design_size": 23.148148
+        },
+        "o#": {
+          "expression": "3/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 13.888889
+        },
+        "apex_o#": {
+          "expression": "3/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 13.888889
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMBX\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": "1.3",
+          "line": 64
+        },
+        "superness": {
+          "expression": "8/11",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/8",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": ".4",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmbx7",
+      "source": "sources/upstream/computer-modern/mf/cmbx7.mf",
+      "sha256": "47d21109d0d96b683ffad551c1fc3790b0acac861c670926f87b888826e0c3af",
+      "design_size_tex_pt": 7.0,
+      "design_size_ot_pt_equivalent": 6.97384807,
+      "dimensions": {
+        "u#": {
+          "expression": "17.9/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "179/360",
+          "tex_pt": 0.497222222,
+          "per_1000_design_size": 71.031746
+        },
+        "width_adj#": {
+          "expression": "8.6/36pt#",
+          "line": 10,
+          "tex_pt_fraction": "43/180",
+          "tex_pt": 0.238888889,
+          "per_1000_design_size": 34.126984
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "4.6/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "23/180",
+          "tex_pt": 0.127777778,
+          "per_1000_design_size": 18.253968
+        },
+        "letter_fit#": {
+          "expression": "1/36pt#",
+          "line": 13,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 3.968254
+        },
+        "body_height#": {
+          "expression": "189/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "21/4",
+          "tex_pt": 5.25,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "175/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "175/36",
+          "tex_pt": 4.861111111,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "172.9/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "1729/360",
+          "tex_pt": 4.802777778,
+          "per_1000_design_size": 686.111111
+        },
+        "fig_height#": {
+          "expression": "162.4/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "203/45",
+          "tex_pt": 4.511111111,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "112/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "28/9",
+          "tex_pt": 3.111111111,
+          "per_1000_design_size": 444.444444
+        },
+        "math_axis#": {
+          "expression": "63/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "7/4",
+          "tex_pt": 1.75,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "58/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "29/18",
+          "tex_pt": 1.611111111,
+          "per_1000_design_size": 230.15873
+        },
+        "comma_depth#": {
+          "expression": "49/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "49/36",
+          "tex_pt": 1.361111111,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "49/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "49/36",
+          "tex_pt": 1.361111111,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "11/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 43.650794
+        },
+        "fine#": {
+          "expression": "9/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 35.714286
+        },
+        "thin_join#": {
+          "expression": "9/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 35.714286
+        },
+        "hair#": {
+          "expression": "15.8/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "79/180",
+          "tex_pt": 0.438888889,
+          "per_1000_design_size": 62.698413
+        },
+        "stem#": {
+          "expression": "32/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "8/9",
+          "tex_pt": 0.888888889,
+          "per_1000_design_size": 126.984127
+        },
+        "curve#": {
+          "expression": "35/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 138.888889
+        },
+        "ess#": {
+          "expression": "29/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "29/36",
+          "tex_pt": 0.805555556,
+          "per_1000_design_size": 115.079365
+        },
+        "flare#": {
+          "expression": "35/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 138.888889
+        },
+        "dot_size#": {
+          "expression": "41/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "41/36",
+          "tex_pt": 1.138888889,
+          "per_1000_design_size": 162.698413
+        },
+        "cap_hair#": {
+          "expression": "18/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "1/2",
+          "tex_pt": 0.5,
+          "per_1000_design_size": 71.428571
+        },
+        "cap_stem#": {
+          "expression": "38/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "19/18",
+          "tex_pt": 1.055555556,
+          "per_1000_design_size": 150.793651
+        },
+        "cap_curve#": {
+          "expression": "41/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "41/36",
+          "tex_pt": 1.138888889,
+          "per_1000_design_size": 162.698413
+        },
+        "cap_ess#": {
+          "expression": "37/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "37/36",
+          "tex_pt": 1.027777778,
+          "per_1000_design_size": 146.825397
+        },
+        "rule_thickness#": {
+          "expression": ".51pt#",
+          "line": 39,
+          "tex_pt_fraction": "51/100",
+          "tex_pt": 0.51,
+          "per_1000_design_size": 72.857143
+        },
+        "dish#": {
+          "expression": ".9/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/40",
+          "tex_pt": 0.025,
+          "per_1000_design_size": 3.571429
+        },
+        "bracket#": {
+          "expression": "7/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 27.777778
+        },
+        "jut#": {
+          "expression": "17/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 67.460317
+        },
+        "cap_jut#": {
+          "expression": "27/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "3/4",
+          "tex_pt": 0.75,
+          "per_1000_design_size": 107.142857
+        },
+        "beak_jut#": {
+          "expression": "8.6/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "43/180",
+          "tex_pt": 0.238888889,
+          "per_1000_design_size": 34.126984
+        },
+        "beak#": {
+          "expression": "46/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "23/18",
+          "tex_pt": 1.277777778,
+          "per_1000_design_size": 182.539683
+        },
+        "vair#": {
+          "expression": "11.5/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "23/72",
+          "tex_pt": 0.319444444,
+          "per_1000_design_size": 45.634921
+        },
+        "notch_cut#": {
+          "expression": "7pt#",
+          "line": 48,
+          "tex_pt_fraction": "7",
+          "tex_pt": 7.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "14/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "7/18",
+          "tex_pt": 0.388888889,
+          "per_1000_design_size": 55.555556
+        },
+        "slab#": {
+          "expression": "14/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "7/18",
+          "tex_pt": 0.388888889,
+          "per_1000_design_size": 55.555556
+        },
+        "cap_bar#": {
+          "expression": "14/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "7/18",
+          "tex_pt": 0.388888889,
+          "per_1000_design_size": 55.555556
+        },
+        "cap_band#": {
+          "expression": "14/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "7/18",
+          "tex_pt": 0.388888889,
+          "per_1000_design_size": 55.555556
+        },
+        "cap_notch_cut#": {
+          "expression": "7pt#",
+          "line": 53,
+          "tex_pt_fraction": "7",
+          "tex_pt": 7.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "2.1/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "7/120",
+          "tex_pt": 0.058333333,
+          "per_1000_design_size": 8.333333
+        },
+        "stem_corr#": {
+          "expression": "1.7/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "17/360",
+          "tex_pt": 0.047222222,
+          "per_1000_design_size": 6.746032
+        },
+        "vair_corr#": {
+          "expression": "1.2/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/30",
+          "tex_pt": 0.033333333,
+          "per_1000_design_size": 4.761905
+        },
+        "apex_corr#": {
+          "expression": "2/36pt#",
+          "line": 57,
+          "tex_pt_fraction": "1/18",
+          "tex_pt": 0.055555556,
+          "per_1000_design_size": 7.936508
+        },
+        "o#": {
+          "expression": "3/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 11.904762
+        },
+        "apex_o#": {
+          "expression": "3/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 11.904762
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMBX\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": "1.1",
+          "line": 64
+        },
+        "superness": {
+          "expression": "8/11",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/8",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": ".4",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmbx8",
+      "source": "sources/upstream/computer-modern/mf/cmbx8.mf",
+      "sha256": "9c328b17101948a00fefb52b80cde76452c9549cacf125de2d4c80aaf11ba163",
+      "design_size_tex_pt": 8.0,
+      "design_size_ot_pt_equivalent": 7.97011208,
+      "dimensions": {
+        "u#": {
+          "expression": "19.6/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "49/90",
+          "tex_pt": 0.544444444,
+          "per_1000_design_size": 68.055556
+        },
+        "width_adj#": {
+          "expression": "9.4/36pt#",
+          "line": 10,
+          "tex_pt_fraction": "47/180",
+          "tex_pt": 0.261111111,
+          "per_1000_design_size": 32.638889
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "5.4/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "3/20",
+          "tex_pt": 0.15,
+          "per_1000_design_size": 18.75
+        },
+        "letter_fit#": {
+          "expression": "0pt#",
+          "line": 13,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "body_height#": {
+          "expression": "216/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "6",
+          "tex_pt": 6.0,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "200/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "50/9",
+          "tex_pt": 5.555555556,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "197.6/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "247/45",
+          "tex_pt": 5.488888889,
+          "per_1000_design_size": 686.111111
+        },
+        "fig_height#": {
+          "expression": "185.6/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "232/45",
+          "tex_pt": 5.155555556,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "128/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "32/9",
+          "tex_pt": 3.555555556,
+          "per_1000_design_size": 444.444444
+        },
+        "math_axis#": {
+          "expression": "72/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "2",
+          "tex_pt": 2.0,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "67/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "67/36",
+          "tex_pt": 1.861111111,
+          "per_1000_design_size": 232.638889
+        },
+        "comma_depth#": {
+          "expression": "56/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "14/9",
+          "tex_pt": 1.555555556,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "56/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "14/9",
+          "tex_pt": 1.555555556,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "12/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "1/3",
+          "tex_pt": 0.333333333,
+          "per_1000_design_size": 41.666667
+        },
+        "fine#": {
+          "expression": "10/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 34.722222
+        },
+        "thin_join#": {
+          "expression": "10/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 34.722222
+        },
+        "hair#": {
+          "expression": "16.2/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "9/20",
+          "tex_pt": 0.45,
+          "per_1000_design_size": 56.25
+        },
+        "stem#": {
+          "expression": "35/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 121.527778
+        },
+        "curve#": {
+          "expression": "39/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "13/12",
+          "tex_pt": 1.083333333,
+          "per_1000_design_size": 135.416667
+        },
+        "ess#": {
+          "expression": "32/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "8/9",
+          "tex_pt": 0.888888889,
+          "per_1000_design_size": 111.111111
+        },
+        "flare#": {
+          "expression": "39/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "13/12",
+          "tex_pt": 1.083333333,
+          "per_1000_design_size": 135.416667
+        },
+        "dot_size#": {
+          "expression": "46/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "23/18",
+          "tex_pt": 1.277777778,
+          "per_1000_design_size": 159.722222
+        },
+        "cap_hair#": {
+          "expression": "19/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 65.972222
+        },
+        "cap_stem#": {
+          "expression": "43/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "43/36",
+          "tex_pt": 1.194444444,
+          "per_1000_design_size": 149.305556
+        },
+        "cap_curve#": {
+          "expression": "46/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "23/18",
+          "tex_pt": 1.277777778,
+          "per_1000_design_size": 159.722222
+        },
+        "cap_ess#": {
+          "expression": "43/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "43/36",
+          "tex_pt": 1.194444444,
+          "per_1000_design_size": 149.305556
+        },
+        "rule_thickness#": {
+          "expression": ".54pt#",
+          "line": 39,
+          "tex_pt_fraction": "27/50",
+          "tex_pt": 0.54,
+          "per_1000_design_size": 67.5
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 3.472222
+        },
+        "bracket#": {
+          "expression": "8/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 27.777778
+        },
+        "jut#": {
+          "expression": "19/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 65.972222
+        },
+        "cap_jut#": {
+          "expression": "31/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "31/36",
+          "tex_pt": 0.861111111,
+          "per_1000_design_size": 107.638889
+        },
+        "beak_jut#": {
+          "expression": "9.4/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "47/180",
+          "tex_pt": 0.261111111,
+          "per_1000_design_size": 32.638889
+        },
+        "beak#": {
+          "expression": "55/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "55/36",
+          "tex_pt": 1.527777778,
+          "per_1000_design_size": 190.972222
+        },
+        "vair#": {
+          "expression": "12/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "1/3",
+          "tex_pt": 0.333333333,
+          "per_1000_design_size": 41.666667
+        },
+        "notch_cut#": {
+          "expression": "8pt#",
+          "line": 48,
+          "tex_pt_fraction": "8",
+          "tex_pt": 8.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "15/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "5/12",
+          "tex_pt": 0.416666667,
+          "per_1000_design_size": 52.083333
+        },
+        "slab#": {
+          "expression": "15/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "5/12",
+          "tex_pt": 0.416666667,
+          "per_1000_design_size": 52.083333
+        },
+        "cap_bar#": {
+          "expression": "15/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "5/12",
+          "tex_pt": 0.416666667,
+          "per_1000_design_size": 52.083333
+        },
+        "cap_band#": {
+          "expression": "15/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "5/12",
+          "tex_pt": 0.416666667,
+          "per_1000_design_size": 52.083333
+        },
+        "cap_notch_cut#": {
+          "expression": "8pt#",
+          "line": 53,
+          "tex_pt_fraction": "8",
+          "tex_pt": 8.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "2.4/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/15",
+          "tex_pt": 0.066666667,
+          "per_1000_design_size": 8.333333
+        },
+        "stem_corr#": {
+          "expression": "1.8/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/20",
+          "tex_pt": 0.05,
+          "per_1000_design_size": 6.25
+        },
+        "vair_corr#": {
+          "expression": "1.3/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "13/360",
+          "tex_pt": 0.036111111,
+          "per_1000_design_size": 4.513889
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "4/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/9",
+          "tex_pt": 0.111111111,
+          "per_1000_design_size": 13.888889
+        },
+        "apex_o#": {
+          "expression": "3/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 10.416667
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMBX\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": ".9",
+          "line": 64
+        },
+        "superness": {
+          "expression": "8/11",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/8",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": ".4",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmbx9",
+      "source": "sources/upstream/computer-modern/mf/cmbx9.mf",
+      "sha256": "0f4df68a466764bfeaae5601ebb7875420d0f438aa3d7037259d23278532b197",
+      "design_size_tex_pt": 9.0,
+      "design_size_ot_pt_equivalent": 8.96637609,
+      "dimensions": {
+        "u#": {
+          "expression": "21.3/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "71/120",
+          "tex_pt": 0.591666667,
+          "per_1000_design_size": 65.740741
+        },
+        "width_adj#": {
+          "expression": "10.2/36pt#",
+          "line": 10,
+          "tex_pt_fraction": "17/60",
+          "tex_pt": 0.283333333,
+          "per_1000_design_size": 31.481481
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "6.2/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "31/180",
+          "tex_pt": 0.172222222,
+          "per_1000_design_size": 19.135802
+        },
+        "letter_fit#": {
+          "expression": "0pt#",
+          "line": 13,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "body_height#": {
+          "expression": "243/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "27/4",
+          "tex_pt": 6.75,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "225/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "25/4",
+          "tex_pt": 6.25,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "222.3/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "247/40",
+          "tex_pt": 6.175,
+          "per_1000_design_size": 686.111111
+        },
+        "fig_height#": {
+          "expression": "208.8/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "29/5",
+          "tex_pt": 5.8,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "144/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "4",
+          "tex_pt": 4.0,
+          "per_1000_design_size": 444.444444
+        },
+        "math_axis#": {
+          "expression": "81/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "9/4",
+          "tex_pt": 2.25,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "76/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "19/9",
+          "tex_pt": 2.111111111,
+          "per_1000_design_size": 234.567901
+        },
+        "comma_depth#": {
+          "expression": "63/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "7/4",
+          "tex_pt": 1.75,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "63/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "7/4",
+          "tex_pt": 1.75,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "13/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 40.123457
+        },
+        "fine#": {
+          "expression": "10/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 30.864198
+        },
+        "thin_join#": {
+          "expression": "10/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 30.864198
+        },
+        "hair#": {
+          "expression": "16.6/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "83/180",
+          "tex_pt": 0.461111111,
+          "per_1000_design_size": 51.234568
+        },
+        "stem#": {
+          "expression": "38/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "19/18",
+          "tex_pt": 1.055555556,
+          "per_1000_design_size": 117.283951
+        },
+        "curve#": {
+          "expression": "43/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "43/36",
+          "tex_pt": 1.194444444,
+          "per_1000_design_size": 132.716049
+        },
+        "ess#": {
+          "expression": "35/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 108.024691
+        },
+        "flare#": {
+          "expression": "42/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "7/6",
+          "tex_pt": 1.166666667,
+          "per_1000_design_size": 129.62963
+        },
+        "dot_size#": {
+          "expression": "51/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "17/12",
+          "tex_pt": 1.416666667,
+          "per_1000_design_size": 157.407407
+        },
+        "cap_hair#": {
+          "expression": "19/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 58.641975
+        },
+        "cap_stem#": {
+          "expression": "47/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "47/36",
+          "tex_pt": 1.305555556,
+          "per_1000_design_size": 145.061728
+        },
+        "cap_curve#": {
+          "expression": "51/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "17/12",
+          "tex_pt": 1.416666667,
+          "per_1000_design_size": 157.407407
+        },
+        "cap_ess#": {
+          "expression": "48/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "4/3",
+          "tex_pt": 1.333333333,
+          "per_1000_design_size": 148.148148
+        },
+        "rule_thickness#": {
+          "expression": ".57pt#",
+          "line": 39,
+          "tex_pt_fraction": "57/100",
+          "tex_pt": 0.57,
+          "per_1000_design_size": 63.333333
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 3.08642
+        },
+        "bracket#": {
+          "expression": "9/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "1/4",
+          "tex_pt": 0.25,
+          "per_1000_design_size": 27.777778
+        },
+        "jut#": {
+          "expression": "22/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "11/18",
+          "tex_pt": 0.611111111,
+          "per_1000_design_size": 67.901235
+        },
+        "cap_jut#": {
+          "expression": "35/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "35/36",
+          "tex_pt": 0.972222222,
+          "per_1000_design_size": 108.024691
+        },
+        "beak_jut#": {
+          "expression": "10.2/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "17/60",
+          "tex_pt": 0.283333333,
+          "per_1000_design_size": 31.481481
+        },
+        "beak#": {
+          "expression": "63/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "7/4",
+          "tex_pt": 1.75,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "12.5/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "25/72",
+          "tex_pt": 0.347222222,
+          "per_1000_design_size": 38.580247
+        },
+        "notch_cut#": {
+          "expression": "9pt#",
+          "line": 48,
+          "tex_pt_fraction": "9",
+          "tex_pt": 9.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "16/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 49.382716
+        },
+        "slab#": {
+          "expression": "16/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 49.382716
+        },
+        "cap_bar#": {
+          "expression": "16/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 49.382716
+        },
+        "cap_band#": {
+          "expression": "16/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "4/9",
+          "tex_pt": 0.444444444,
+          "per_1000_design_size": 49.382716
+        },
+        "cap_notch_cut#": {
+          "expression": "9pt#",
+          "line": 53,
+          "tex_pt_fraction": "9",
+          "tex_pt": 9.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "2.7/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "3/40",
+          "tex_pt": 0.075,
+          "per_1000_design_size": 8.333333
+        },
+        "stem_corr#": {
+          "expression": "1.9/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "19/360",
+          "tex_pt": 0.052777778,
+          "per_1000_design_size": 5.864198
+        },
+        "vair_corr#": {
+          "expression": "1.4/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "7/180",
+          "tex_pt": 0.038888889,
+          "per_1000_design_size": 4.320988
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "4/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/9",
+          "tex_pt": 0.111111111,
+          "per_1000_design_size": 12.345679
+        },
+        "apex_o#": {
+          "expression": "3/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 9.259259
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMBX\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": ".7",
+          "line": 64
+        },
+        "superness": {
+          "expression": "8/11",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/8",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": ".4",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmbx10",
+      "source": "sources/upstream/computer-modern/mf/cmbx10.mf",
+      "sha256": "181840cd5af3c9f914d52876ab86f8848e5732dfe4125f23b66b37acf576e7d9",
+      "design_size_tex_pt": 10.0,
+      "design_size_ot_pt_equivalent": 9.9626401,
+      "dimensions": {
+        "u#": {
+          "expression": "23/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "23/36",
+          "tex_pt": 0.638888889,
+          "per_1000_design_size": 63.888889
+        },
+        "width_adj#": {
+          "expression": "11/36pt#",
+          "line": 10,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 30.555556
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "7/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "7/36",
+          "tex_pt": 0.194444444,
+          "per_1000_design_size": 19.444444
+        },
+        "letter_fit#": {
+          "expression": "0pt#",
+          "line": 13,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "body_height#": {
+          "expression": "270/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "15/2",
+          "tex_pt": 7.5,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "250/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "125/18",
+          "tex_pt": 6.944444444,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "247/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "247/36",
+          "tex_pt": 6.861111111,
+          "per_1000_design_size": 686.111111
+        },
+        "fig_height#": {
+          "expression": "232/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "58/9",
+          "tex_pt": 6.444444444,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "160/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "40/9",
+          "tex_pt": 4.444444444,
+          "per_1000_design_size": 444.444444
+        },
+        "math_axis#": {
+          "expression": "90/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "5/2",
+          "tex_pt": 2.5,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "85/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "85/36",
+          "tex_pt": 2.361111111,
+          "per_1000_design_size": 236.111111
+        },
+        "comma_depth#": {
+          "expression": "70/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "35/18",
+          "tex_pt": 1.944444444,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "70/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "35/18",
+          "tex_pt": 1.944444444,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "13/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 36.111111
+        },
+        "fine#": {
+          "expression": "10/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 27.777778
+        },
+        "thin_join#": {
+          "expression": "10/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 27.777778
+        },
+        "hair#": {
+          "expression": "17/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "stem#": {
+          "expression": "41/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "41/36",
+          "tex_pt": 1.138888889,
+          "per_1000_design_size": 113.888889
+        },
+        "curve#": {
+          "expression": "46/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "23/18",
+          "tex_pt": 1.277777778,
+          "per_1000_design_size": 127.777778
+        },
+        "ess#": {
+          "expression": "38/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "19/18",
+          "tex_pt": 1.055555556,
+          "per_1000_design_size": 105.555556
+        },
+        "flare#": {
+          "expression": "45/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "5/4",
+          "tex_pt": 1.25,
+          "per_1000_design_size": 125.0
+        },
+        "dot_size#": {
+          "expression": "56/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "14/9",
+          "tex_pt": 1.555555556,
+          "per_1000_design_size": 155.555556
+        },
+        "cap_hair#": {
+          "expression": "19/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "19/36",
+          "tex_pt": 0.527777778,
+          "per_1000_design_size": 52.777778
+        },
+        "cap_stem#": {
+          "expression": "51/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "17/12",
+          "tex_pt": 1.416666667,
+          "per_1000_design_size": 141.666667
+        },
+        "cap_curve#": {
+          "expression": "55/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "55/36",
+          "tex_pt": 1.527777778,
+          "per_1000_design_size": 152.777778
+        },
+        "cap_ess#": {
+          "expression": "53/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "53/36",
+          "tex_pt": 1.472222222,
+          "per_1000_design_size": 147.222222
+        },
+        "rule_thickness#": {
+          "expression": ".6pt#",
+          "line": 39,
+          "tex_pt_fraction": "3/5",
+          "tex_pt": 0.6,
+          "per_1000_design_size": 60.0
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 2.777778
+        },
+        "bracket#": {
+          "expression": "10/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 27.777778
+        },
+        "jut#": {
+          "expression": "25/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "25/36",
+          "tex_pt": 0.694444444,
+          "per_1000_design_size": 69.444444
+        },
+        "cap_jut#": {
+          "expression": "39/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "13/12",
+          "tex_pt": 1.083333333,
+          "per_1000_design_size": 108.333333
+        },
+        "beak_jut#": {
+          "expression": "11/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "11/36",
+          "tex_pt": 0.305555556,
+          "per_1000_design_size": 30.555556
+        },
+        "beak#": {
+          "expression": "70/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "35/18",
+          "tex_pt": 1.944444444,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "13/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 36.111111
+        },
+        "notch_cut#": {
+          "expression": "10pt#",
+          "line": 48,
+          "tex_pt_fraction": "10",
+          "tex_pt": 10.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "17/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "slab#": {
+          "expression": "17/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "cap_bar#": {
+          "expression": "17/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "cap_band#": {
+          "expression": "17/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "17/36",
+          "tex_pt": 0.472222222,
+          "per_1000_design_size": 47.222222
+        },
+        "cap_notch_cut#": {
+          "expression": "10pt#",
+          "line": 53,
+          "tex_pt_fraction": "10",
+          "tex_pt": 10.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "3/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 8.333333
+        },
+        "stem_corr#": {
+          "expression": "2/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/18",
+          "tex_pt": 0.055555556,
+          "per_1000_design_size": 5.555556
+        },
+        "vair_corr#": {
+          "expression": "1.5/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/24",
+          "tex_pt": 0.041666667,
+          "per_1000_design_size": 4.166667
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "4/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "1/9",
+          "tex_pt": 0.111111111,
+          "per_1000_design_size": 11.111111
+        },
+        "apex_o#": {
+          "expression": "3/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/12",
+          "tex_pt": 0.083333333,
+          "per_1000_design_size": 8.333333
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMBX\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": ".5",
+          "line": 64
+        },
+        "superness": {
+          "expression": "8/11",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/8",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": ".4",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    },
+    {
+      "name": "cmbx12",
+      "source": "sources/upstream/computer-modern/mf/cmbx12.mf",
+      "sha256": "9fcdf3920d04e295c503edeb949154f7975288fad577ee100fbbad99b7b3f041",
+      "design_size_tex_pt": 12.0,
+      "design_size_ot_pt_equivalent": 11.95516812,
+      "dimensions": {
+        "u#": {
+          "expression": "27/36pt#",
+          "line": 9,
+          "tex_pt_fraction": "3/4",
+          "tex_pt": 0.75,
+          "per_1000_design_size": 62.5
+        },
+        "width_adj#": {
+          "expression": "13/36pt#",
+          "line": 10,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 30.092593
+        },
+        "serif_fit#": {
+          "expression": "0pt#",
+          "line": 11,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "cap_serif_fit#": {
+          "expression": "8/36pt#",
+          "line": 12,
+          "tex_pt_fraction": "2/9",
+          "tex_pt": 0.222222222,
+          "per_1000_design_size": 18.518519
+        },
+        "letter_fit#": {
+          "expression": "0pt#",
+          "line": 13,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "body_height#": {
+          "expression": "324/36pt#",
+          "line": 15,
+          "tex_pt_fraction": "9",
+          "tex_pt": 9.0,
+          "per_1000_design_size": 750.0
+        },
+        "asc_height#": {
+          "expression": "300/36pt#",
+          "line": 16,
+          "tex_pt_fraction": "25/3",
+          "tex_pt": 8.333333333,
+          "per_1000_design_size": 694.444444
+        },
+        "cap_height#": {
+          "expression": "296.4/36pt#",
+          "line": 17,
+          "tex_pt_fraction": "247/30",
+          "tex_pt": 8.233333333,
+          "per_1000_design_size": 686.111111
+        },
+        "fig_height#": {
+          "expression": "278.4/36pt#",
+          "line": 18,
+          "tex_pt_fraction": "116/15",
+          "tex_pt": 7.733333333,
+          "per_1000_design_size": 644.444444
+        },
+        "x_height#": {
+          "expression": "192/36pt#",
+          "line": 19,
+          "tex_pt_fraction": "16/3",
+          "tex_pt": 5.333333333,
+          "per_1000_design_size": 444.444444
+        },
+        "math_axis#": {
+          "expression": "108/36pt#",
+          "line": 20,
+          "tex_pt_fraction": "3",
+          "tex_pt": 3.0,
+          "per_1000_design_size": 250.0
+        },
+        "bar_height#": {
+          "expression": "102/36pt#",
+          "line": 21,
+          "tex_pt_fraction": "17/6",
+          "tex_pt": 2.833333333,
+          "per_1000_design_size": 236.111111
+        },
+        "comma_depth#": {
+          "expression": "84/36pt#",
+          "line": 22,
+          "tex_pt_fraction": "7/3",
+          "tex_pt": 2.333333333,
+          "per_1000_design_size": 194.444444
+        },
+        "desc_depth#": {
+          "expression": "84/36pt#",
+          "line": 23,
+          "tex_pt_fraction": "7/3",
+          "tex_pt": 2.333333333,
+          "per_1000_design_size": 194.444444
+        },
+        "crisp#": {
+          "expression": "0pt#",
+          "line": 25,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "tiny#": {
+          "expression": "13/36pt#",
+          "line": 26,
+          "tex_pt_fraction": "13/36",
+          "tex_pt": 0.361111111,
+          "per_1000_design_size": 30.092593
+        },
+        "fine#": {
+          "expression": "10/36pt#",
+          "line": 27,
+          "tex_pt_fraction": "5/18",
+          "tex_pt": 0.277777778,
+          "per_1000_design_size": 23.148148
+        },
+        "thin_join#": {
+          "expression": "10.5/36pt#",
+          "line": 28,
+          "tex_pt_fraction": "7/24",
+          "tex_pt": 0.291666667,
+          "per_1000_design_size": 24.305556
+        },
+        "hair#": {
+          "expression": "18.3/36pt#",
+          "line": 29,
+          "tex_pt_fraction": "61/120",
+          "tex_pt": 0.508333333,
+          "per_1000_design_size": 42.361111
+        },
+        "stem#": {
+          "expression": "47/36pt#",
+          "line": 30,
+          "tex_pt_fraction": "47/36",
+          "tex_pt": 1.305555556,
+          "per_1000_design_size": 108.796296
+        },
+        "curve#": {
+          "expression": "52/36pt#",
+          "line": 31,
+          "tex_pt_fraction": "13/9",
+          "tex_pt": 1.444444444,
+          "per_1000_design_size": 120.37037
+        },
+        "ess#": {
+          "expression": "44/36pt#",
+          "line": 32,
+          "tex_pt_fraction": "11/9",
+          "tex_pt": 1.222222222,
+          "per_1000_design_size": 101.851852
+        },
+        "flare#": {
+          "expression": "51/36pt#",
+          "line": 33,
+          "tex_pt_fraction": "17/12",
+          "tex_pt": 1.416666667,
+          "per_1000_design_size": 118.055556
+        },
+        "dot_size#": {
+          "expression": "62/36pt#",
+          "line": 34,
+          "tex_pt_fraction": "31/18",
+          "tex_pt": 1.722222222,
+          "per_1000_design_size": 143.518519
+        },
+        "cap_hair#": {
+          "expression": "20/36pt#",
+          "line": 35,
+          "tex_pt_fraction": "5/9",
+          "tex_pt": 0.555555556,
+          "per_1000_design_size": 46.296296
+        },
+        "cap_stem#": {
+          "expression": "57/36pt#",
+          "line": 36,
+          "tex_pt_fraction": "19/12",
+          "tex_pt": 1.583333333,
+          "per_1000_design_size": 131.944444
+        },
+        "cap_curve#": {
+          "expression": "61/36pt#",
+          "line": 37,
+          "tex_pt_fraction": "61/36",
+          "tex_pt": 1.694444444,
+          "per_1000_design_size": 141.203704
+        },
+        "cap_ess#": {
+          "expression": "59/36pt#",
+          "line": 38,
+          "tex_pt_fraction": "59/36",
+          "tex_pt": 1.638888889,
+          "per_1000_design_size": 136.574074
+        },
+        "rule_thickness#": {
+          "expression": ".66pt#",
+          "line": 39,
+          "tex_pt_fraction": "33/50",
+          "tex_pt": 0.66,
+          "per_1000_design_size": 55.0
+        },
+        "dish#": {
+          "expression": "1/36pt#",
+          "line": 41,
+          "tex_pt_fraction": "1/36",
+          "tex_pt": 0.027777778,
+          "per_1000_design_size": 2.314815
+        },
+        "bracket#": {
+          "expression": "12/36pt#",
+          "line": 42,
+          "tex_pt_fraction": "1/3",
+          "tex_pt": 0.333333333,
+          "per_1000_design_size": 27.777778
+        },
+        "jut#": {
+          "expression": "30/36pt#",
+          "line": 43,
+          "tex_pt_fraction": "5/6",
+          "tex_pt": 0.833333333,
+          "per_1000_design_size": 69.444444
+        },
+        "cap_jut#": {
+          "expression": "46/36pt#",
+          "line": 44,
+          "tex_pt_fraction": "23/18",
+          "tex_pt": 1.277777778,
+          "per_1000_design_size": 106.481481
+        },
+        "beak_jut#": {
+          "expression": "12.4/36pt#",
+          "line": 45,
+          "tex_pt_fraction": "31/90",
+          "tex_pt": 0.344444444,
+          "per_1000_design_size": 28.703704
+        },
+        "beak#": {
+          "expression": "84/36pt#",
+          "line": 46,
+          "tex_pt_fraction": "7/3",
+          "tex_pt": 2.333333333,
+          "per_1000_design_size": 194.444444
+        },
+        "vair#": {
+          "expression": "14.3/36pt#",
+          "line": 47,
+          "tex_pt_fraction": "143/360",
+          "tex_pt": 0.397222222,
+          "per_1000_design_size": 33.101852
+        },
+        "notch_cut#": {
+          "expression": "12pt#",
+          "line": 48,
+          "tex_pt_fraction": "12",
+          "tex_pt": 12.0,
+          "per_1000_design_size": 1000.0
+        },
+        "bar#": {
+          "expression": "18.5/36pt#",
+          "line": 49,
+          "tex_pt_fraction": "37/72",
+          "tex_pt": 0.513888889,
+          "per_1000_design_size": 42.824074
+        },
+        "slab#": {
+          "expression": "18.5/36pt#",
+          "line": 50,
+          "tex_pt_fraction": "37/72",
+          "tex_pt": 0.513888889,
+          "per_1000_design_size": 42.824074
+        },
+        "cap_bar#": {
+          "expression": "18.5/36pt#",
+          "line": 51,
+          "tex_pt_fraction": "37/72",
+          "tex_pt": 0.513888889,
+          "per_1000_design_size": 42.824074
+        },
+        "cap_band#": {
+          "expression": "18.5/36pt#",
+          "line": 52,
+          "tex_pt_fraction": "37/72",
+          "tex_pt": 0.513888889,
+          "per_1000_design_size": 42.824074
+        },
+        "cap_notch_cut#": {
+          "expression": "12pt#",
+          "line": 53,
+          "tex_pt_fraction": "12",
+          "tex_pt": 12.0,
+          "per_1000_design_size": 1000.0
+        },
+        "serif_drop#": {
+          "expression": "3.6/36pt#",
+          "line": 54,
+          "tex_pt_fraction": "1/10",
+          "tex_pt": 0.1,
+          "per_1000_design_size": 8.333333
+        },
+        "stem_corr#": {
+          "expression": "2/36pt#",
+          "line": 55,
+          "tex_pt_fraction": "1/18",
+          "tex_pt": 0.055555556,
+          "per_1000_design_size": 4.62963
+        },
+        "vair_corr#": {
+          "expression": "1.5/36pt#",
+          "line": 56,
+          "tex_pt_fraction": "1/24",
+          "tex_pt": 0.041666667,
+          "per_1000_design_size": 3.472222
+        },
+        "apex_corr#": {
+          "expression": "0pt#",
+          "line": 57,
+          "tex_pt_fraction": "0",
+          "tex_pt": 0.0,
+          "per_1000_design_size": 0.0
+        },
+        "o#": {
+          "expression": "5/36pt#",
+          "line": 59,
+          "tex_pt_fraction": "5/36",
+          "tex_pt": 0.138888889,
+          "per_1000_design_size": 11.574074
+        },
+        "apex_o#": {
+          "expression": "4/36pt#",
+          "line": 60,
+          "tex_pt_fraction": "1/9",
+          "tex_pt": 0.111111111,
+          "per_1000_design_size": 9.259259
+        }
+      },
+      "settings": {
+        "font_identifier": {
+          "expression": "\"CMBX\"",
+          "line": 7
+        },
+        "slant": {
+          "expression": "0",
+          "line": 62
+        },
+        "fudge": {
+          "expression": "1",
+          "line": 63
+        },
+        "math_spread": {
+          "expression": ".4",
+          "line": 64
+        },
+        "superness": {
+          "expression": "8/11",
+          "line": 65
+        },
+        "superpull": {
+          "expression": "1/8",
+          "line": 66
+        },
+        "beak_darkness": {
+          "expression": ".4",
+          "line": 67
+        },
+        "ligs": {
+          "expression": "2",
+          "line": 68
+        },
+        "square_dots": {
+          "expression": "false",
+          "line": 70
+        },
+        "hefty": {
+          "expression": "false",
+          "line": 71
+        },
+        "serifs": {
+          "expression": "true",
+          "line": 72
+        },
+        "monospace": {
+          "expression": "false",
+          "line": 73
+        },
+        "variant_g": {
+          "expression": "false",
+          "line": 74
+        },
+        "low_asterisk": {
+          "expression": "false",
+          "line": 75
+        },
+        "math_fitting": {
+          "expression": "false",
+          "line": 76
+        }
+      }
+    }
+  ]
+}

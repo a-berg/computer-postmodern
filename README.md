@@ -20,6 +20,9 @@ Estos son objetivos de investigación. Todavía no hay fuentes OpenType generada
 - `sources/upstream/computer-modern/SHA256SUMS`: sumas de comprobación del archivo y los originales.
 - `sources/upstream/computer-modern/PROVENANCE.md`: procedencia y notas sobre el material recibido.
 - `docs/design-brief.md`: intención de diseño y primeros pasos.
+- `docs/cm-inventory.md`: inventario de parámetros originales, referencias seleccionadas y mediciones reproducibles.
+- `docs/prototype-tests.md`: repertorio reducido y criterios de prueba del prototipo.
+- `scripts/inventory_cm.py` y `scripts/measure_cm.py`: extracción de parámetros y comprobación con METAFONT.
 
 Para comprobar la integridad del material original:
 
@@ -30,7 +33,7 @@ sha256sum -c SHA256SUMS
 
 ## Estado y próximos pasos
 
-El [roadmap](ROADMAP.md) organiza el primer [hito: Prototipo variable de romana](https://github.com/a-berg/computer-postmodern/milestone/1) en seis issues, con resultados verificables y dependencias. El punto de partida es inventariar los parámetros originales de CM y definir el repertorio de prueba.
+El [roadmap](ROADMAP.md) organiza el primer [hito: Prototipo variable de romana](https://github.com/a-berg/computer-postmodern/milestone/1) en seis issues, con resultados verificables y dependencias. El [inventario inicial de CM](docs/cm-inventory.md) ya está documentado: 16 diseños, sus parámetros y métricas de referencia comprobadas con METAFONT. Está preparado un [repertorio de 45 caracteres y un plan de pruebas](docs/prototype-tests.md); faltan las primeras muestras visuales comparables y el experimento de contornos interpolables.
 
 ## Licencias
 

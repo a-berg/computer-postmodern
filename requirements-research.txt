@@ -1,0 +1,2 @@
+# Only needed for scripts/measure_cm.py; METAFONT is a separate system tool.
+fonttools==4.62.1
