@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>copyright</key>
+    <string>Experimental contours derived from Computer Modern by D. E. Knuth; original notices and renaming conditions retained. Not a released OFL font.</string>
+    <key>familyName</key>
+    <string>Computer Postmodern Research</string>
+    <key>styleName</key>
+    <string>cmr5</string>
+    <key>unitsPerEm</key>
+    <integer>1000</integer>
+  </dict>
+</plist>

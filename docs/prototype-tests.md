@@ -79,7 +79,8 @@ El cierre del hito de integración exige revisión visual con el usuario. La pre
 - Primera hoja de comparación óptica a cuerpo fijo generada desde los ocho originales y revisada visualmente.
 - Referencias, matriz y criterios de aceptación definidos.
 - Métricas de los originales medidas en el inventario.
-- Pendientes: muestras al cuerpo de lectura, comparación con nuestros futuros contornos, método de contornos, rangos y ejecución de las pruebas sobre una fuente variable.
+- [Prueba de contornos realizada](contour-experiment.md): comparación de cinco glifos en cuatro diseños y reconstrucción compatible de la o.
+- Pendientes: extender los contornos compatibles al repertorio, muestras al cuerpo de lectura, rangos y ejecución de las pruebas sobre una fuente variable.
 
 ## Referencias de los ejes
 

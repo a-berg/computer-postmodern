@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="opsz" name="OpticalSize" minimum="5" maximum="17.28" default="10"/>
+  </axes>
+  <sources>
+    <source filename="cpmprobe-cmr5-compatible-o.ufo" name="cmr5">
+      <location>
+        <dimension name="OpticalSize" xvalue="5"/>
+      </location>
+    </source>
+    <source filename="cpmprobe-cmr10-compatible-o.ufo" name="cmr10">
+      <location>
+        <dimension name="OpticalSize" xvalue="10"/>
+      </location>
+    </source>
+    <source filename="cpmprobe-cmr17-compatible-o.ufo" name="cmr17">
+      <location>
+        <dimension name="OpticalSize" xvalue="17.28"/>
+      </location>
+    </source>
+  </sources>
+  <lib>
+    <dict>
+      <key>org.computerpostmodern.research</key>
+      <string>Nominal optical coordinates for the o-only experiment; not the final opsz mapping or axis range.</string>
+    </dict>
+  </lib>
+</designspace>

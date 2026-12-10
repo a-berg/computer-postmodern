@@ -1,0 +1,2 @@
+# Preserve the unmodified public-domain upstream macro, including its EOF.
+sources/upstream/metapost/mfplain.mp whitespace=-blank-at-eof

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>org.computerpostmodern.research</key>
+    <dict>
+      <key>sha256</key>
+      <string>b716396184c018daf2e942490ab217a897e04eecb5efcf92ec450785100c269d</string>
+      <key>source</key>
+      <string>sources/upstream/computer-modern/mf/cmr5.mf</string>
+      <key>status</key>
+      <string>Experimental; no final axis mapping</string>
+    </dict>
+  </dict>
+</plist>

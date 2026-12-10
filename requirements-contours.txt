@@ -1,0 +1,8 @@
+-r requirements-research.txt
+# Experimental contour operations and editable UFO masters.
+# Use alongside requirements-research.txt; LuaTeX, MF and Potrace are system tools.
+skia-pathops==0.9.0
+ufoLib2==0.18.1
+numpy==2.4.6
+pycairo==1.28.0
+Pillow==12.3.0

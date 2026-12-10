@@ -22,6 +22,7 @@ Estos son objetivos de investigación. Todavía no hay fuentes OpenType generada
 - `docs/design-brief.md`: intención de diseño y primeros pasos.
 - `docs/cm-inventory.md`: inventario de parámetros originales, referencias seleccionadas y mediciones reproducibles.
 - `docs/prototype-tests.md`: repertorio reducido y criterios de prueba del prototipo.
+- `docs/contour-experiment.md`: comparación de métodos de contorno y prueba de una o compatible en UFO 3.
 - `scripts/inventory_cm.py` y `scripts/measure_cm.py`: extracción de parámetros y comprobación con METAFONT.
 - `scripts/build_optical_specimen.py`: generación de especímenes ópticos con texto y cuerpo configurables.
 
@@ -34,7 +35,7 @@ sha256sum -c SHA256SUMS
 
 ## Estado y próximos pasos
 
-El [roadmap](ROADMAP.md) organiza el primer [hito: Prototipo variable de romana](https://github.com/a-berg/computer-postmodern/milestone/1) en seis issues, con resultados verificables y dependencias. El [inventario inicial de CM](docs/cm-inventory.md) ya está documentado: 16 diseños, sus parámetros y métricas de referencia comprobadas con METAFONT. Está preparado un [repertorio de 46 caracteres y un plan de pruebas](docs/prototype-tests.md), junto con la [primera hoja óptica de CM a 32 pt](specimens/reference/optical-sizes-32pt.pdf). Siguen pendientes las muestras al cuerpo de lectura y el experimento de contornos interpolables.
+El [roadmap](ROADMAP.md) organiza el primer [hito: Prototipo variable de romana](https://github.com/a-berg/computer-postmodern/milestone/1) en seis issues, con resultados verificables y dependencias. El [inventario inicial de CM](docs/cm-inventory.md) ya está documentado: 16 diseños, sus parámetros y métricas de referencia comprobadas con METAFONT. Está preparado un [repertorio de 46 caracteres y un plan de pruebas](docs/prototype-tests.md), junto con la [primera hoja óptica de CM a 32 pt](specimens/reference/optical-sizes-32pt.pdf). La [prueba de contornos](docs/contour-experiment.md) ya compara dos métodos y reconstruye una `o` compatible en cuatro diseños. Siguen pendientes extender los maestros al resto del repertorio y las muestras al cuerpo de lectura.
 
 ## Licencias
 
