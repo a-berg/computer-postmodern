@@ -1,0 +1,72 @@
+{
+  "text": "Hamburgerfontsiv",
+  "output_size_tex_pt": 32,
+  "base_dpi": 1200,
+  "blacker": 0,
+  "fillin": 0,
+  "o_correction": 1,
+  "method": "Original MF -> GF -> PK -> PDF Type 3; no outline conversion",
+  "fonts": [
+    {
+      "driver": "cmr5",
+      "jobname": "cpmref-cmr5",
+      "design_size_tex_pt": 5.0,
+      "driver_sha256": "b716396184c018daf2e942490ab217a897e04eecb5efcf92ec450785100c269d",
+      "pk": "cpmref-cmr5.7680pk"
+    },
+    {
+      "driver": "cmr6",
+      "jobname": "cpmref-cmr6",
+      "design_size_tex_pt": 6.0,
+      "driver_sha256": "31083b424f2a5ad7aba97b3963101f7aebe762890fe3b6779839ae2b53ec7904",
+      "pk": "cpmref-cmr6.6400pk"
+    },
+    {
+      "driver": "cmr7",
+      "jobname": "cpmref-cmr7",
+      "design_size_tex_pt": 7.0,
+      "driver_sha256": "3e5682a70d6eeb937a532f5dd013e3fc36f74217aad646a3e0096059572281f9",
+      "pk": "cpmref-cmr7.5486pk"
+    },
+    {
+      "driver": "cmr8",
+      "jobname": "cpmref-cmr8",
+      "design_size_tex_pt": 8.0,
+      "driver_sha256": "d57df0a5a25aac27b9cd9bc92a781c1ca9b54d766d600e294fbe74efa2812c56",
+      "pk": "cpmref-cmr8.4800pk"
+    },
+    {
+      "driver": "cmr9",
+      "jobname": "cpmref-cmr9",
+      "design_size_tex_pt": 9.0,
+      "driver_sha256": "0a828d665c27ddac4eb687ce0e3646a75b7672e8287c98fe5efd5bd9363c138b",
+      "pk": "cpmref-cmr9.4267pk"
+    },
+    {
+      "driver": "cmr10",
+      "jobname": "cpmref-cmr10",
+      "design_size_tex_pt": 10.0,
+      "driver_sha256": "32efefa5813c6d5a256ab3824a90f0a7a79688e872926db87e4510ef0f3ee382",
+      "pk": "cpmref-cmr10.3840pk"
+    },
+    {
+      "driver": "cmr12",
+      "jobname": "cpmref-cmr12",
+      "design_size_tex_pt": 12.0,
+      "driver_sha256": "626a5b3658c79842c21a17a7138c10cd7a0cb4d7f62de6e671871942f6fb0db6",
+      "pk": "cpmref-cmr12.3200pk"
+    },
+    {
+      "driver": "cmr17",
+      "jobname": "cpmref-cmr17",
+      "design_size_tex_pt": 17.28,
+      "driver_sha256": "fa7dae1ef382a362719657be6fc58017fafd0b98d2c1b081c0ef22808aac0638",
+      "pk": "cpmref-cmr17.2222pk"
+    }
+  ],
+  "tools": {
+    "mf": "Metafont 2.71828182 (TeX Live 2026)",
+    "pdftex": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)"
+  },
+  "pdf_sha256": "31ea99dc0ceffbc6e00e1db5997678d9e53acbc6957afbc56e0811d4a414362a"
+}

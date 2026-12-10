@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "Initial test inputs; no variable-font specimens rendered yet",
-  "unicode_characters": "HIOAVWTYaefgilmnoprstuvxy0123456789 .,:;!?()-",
+  "unicode_characters": "HIOAVWTYabefgilmnoprstuvxy0123456789 .,:;!?()-",
   "codepoints": [
     "U+0048",
     "U+0049",
@@ -12,6 +12,7 @@
     "U+0054",
     "U+0059",
     "U+0061",
+    "U+0062",
     "U+0065",
     "U+0066",
     "U+0067",
@@ -77,6 +78,7 @@
     "terminals": "f r s t u ff fi fl ffi ffl",
     "figures": "0123456789 000 111 888 999 10.25 17.28",
     "punctuation": "a.a a,a a:a a;a a!a a?a (non) a-a",
-    "texture": "minimum non roman. HIO AVA To.\nnon roman minimum; non roman minimum.\naereos, gramos, mayor, menor: 0123456789."
+    "texture": "minimum non roman. HIO AVA To.\nnon roman minimum; non roman minimum.\naereos, gramos, mayor, menor: 0123456789.",
+    "optical_word": "Hamburgerfontsiv"
   }
 }

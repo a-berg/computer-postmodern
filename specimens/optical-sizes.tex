@@ -1,0 +1,35 @@
+% Plain pdfTeX. Generated font/config files are supplied by build_optical_specimen.py.
+\pdfoutput=1
+\pdfpkresolution=1200
+\pdfpagewidth=210mm \pdfpageheight=297mm
+\hsize=170mm \vsize=257mm
+\hoffset=-1in \advance\hoffset by20mm
+\voffset=-1in \advance\voffset by20mm
+\nopagenumbers
+\parindent=0pt
+\font\heading=cmssbx10 at16pt
+\font\label=cmtt10 at9pt
+\font\note=cmr10 at10pt
+\input specimen-config.tex
+\pdfinfo{/Title (Computer Modern - optical sizes at equal output size)}
+\def\specimen#1#2#3{%
+  \vbox{%
+    \hbox{\label #1\quad design #2 pt TeX\quad output \SpecimenBody\space pt TeX}%
+    \kern5pt
+    \setbox0=\hbox{#3\SpecimenText}%
+    \ifdim\wd0>\hsize
+      \errmessage{Sample exceeds page width; shorten text or reduce size}%
+    \fi
+    \box0}%
+  \vskip13pt}
+{\heading Computer Modern: optical sizes}\par
+\vskip8pt
+{\note Same output size, different original optical designs.}\par
+\vskip5pt
+{\note Original METAFONT sources; neutral device corrections.}\par
+\vskip20pt
+\SpecimenRows
+\vskip5pt
+{\note Each row uses its original design scaled to \SpecimenBody\space pt TeX.}\par
+{\note cmr17 has a declared design size of 17.28 pt TeX.}\par
+\bye

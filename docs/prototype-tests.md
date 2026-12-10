@@ -1,16 +1,16 @@
 # Repertorio y pruebas del prototipo
 
-Preparación de la [issue #2](https://github.com/a-berg/computer-postmodern/issues/2), a partir del [inventario de CM](cm-inventory.md). Este documento define las entradas y criterios del experimento; las pruebas de la fuente variable y sus muestras visuales todavía no se han ejecutado. La issue seguirá abierta hasta disponer de las primeras muestras comparables.
+Preparación de la [issue #2](https://github.com/a-berg/computer-postmodern/issues/2), a partir del [inventario de CM](cm-inventory.md). Este documento define las entradas y criterios del experimento; las pruebas de la fuente variable y sus muestras visuales todavía no se han ejecutado. La issue sigue abierta: ya hay una hoja de los originales a igual cuerpo, y faltan las muestras al cuerpo de lectura y la comparación con nuestros futuros contornos.
 
 ## Repertorio inicial
 
-El archivo [specimens/prototype.json](../specimens/prototype.json) define los caracteres y textos reproducibles. Incluye mayúsculas `HIOAVWTY`, minúsculas `aefgilmnoprstuvxy`, las diez cifras, espacio y los signos `.,:;!?()-`. La fuente necesitará además un glifo `.notdef`.
+El archivo [specimens/prototype.json](../specimens/prototype.json) define los caracteres y textos reproducibles. Incluye mayúsculas `HIOAVWTY`, minúsculas `abefgilmnoprstuvxy`, las diez cifras, espacio y los signos `.,:;!?()-`. La fuente necesitará además un glifo `.notdef`.
 
 | Selección | Motivo |
 | --- | --- |
 | H, I, l, i, n, m | Astas, remates, puntos y ritmo de espaciado. |
 | O, o, e, a | Curvas, overshoot, aperturas y casos donde el grosor puede alterar el avance. |
-| g, p, y | Descendentes, ojos, enlaces y equilibrio vertical. |
+| b, g, p, y | Ascendentes, descendentes, ojos, enlaces y equilibrio vertical. |
 | A, V, W, T, Y, v, x | Diagonales, vértices, cruces y pares de espaciado. |
 | f, r, s, t, u | Terminales, barras, hombros y cambios locales de grosor. |
 | 0–9 y puntuación | Figuras, puntos, comas, signos altos y paréntesis. |
@@ -18,6 +18,23 @@ El archivo [specimens/prototype.json](../specimens/prototype.json) define los ca
 Son entradas Unicode del futuro prototipo, no una copia del mapa de caracteres TeX. El espacio se construirá con el avance de espacio definido por el controlador; no se asumirá que el slot 32 de CM contiene el glifo Unicode esperado. Tampoco se inferirá el mapa completo de caracteres desde su posición en los originales.
 
 Se posponen acentos, ligaduras como glifos, símbolos matemáticos y el resto del alfabeto. Las secuencias `ff`, `fi`, `fl`, `ffi` y `ffl` pueden aparecer como controles de colisión, con sustituciones de ligaduras desactivadas. `cmr5` no ofrece el mismo conjunto de ligaduras f que los otros diseños: las comparaciones de este hito deben controlar esa diferencia.
+
+## Espécimen inicial a igual cuerpo
+
+La hoja [optical-sizes-32pt.pdf](../specimens/reference/optical-sizes-32pt.pdf) muestra `cmr5`, `cmr6`, `cmr7`, `cmr8`, `cmr9`, `cmr10`, `cmr12` y `cmr17`, todos a **32 pt TeX**, usando «Hamburgerfontsiv». El repertorio reducido incorpora ahora la `b`: **46 caracteres**. Es una comparación de diseños ópticos a igual tamaño de salida; aún no compara CM con una fuente variable propia ni sustituye las pruebas al cuerpo de lectura.
+
+La plantilla [optical-sizes.tex](../specimens/optical-sizes.tex) es plain TeX: usa `\nopagenumbers` y `\bye`, sin `\begin{document}` ni `\end{document}`. El script genera la configuración y las fuentes auxiliares necesarias. No se ejecuta la plantilla por separado.
+
+```sh
+python3 scripts/build_optical_specimen.py
+python3 scripts/build_optical_specimen.py --text 'HHOOnnoo 0123456789' --size 24
+```
+
+La salida por defecto es `build/specimens/optical-sizes.pdf`, con un JSON de trazabilidad. `--output` permite elegir otra ruta. La hoja A4 admite cuerpos hasta 48 pt y rechaza textos que excedan su anchura; para secuencias largas, reducir cuerpo o longitud. El texto acepta letras latinas sin acentos, cifras, espacios y la puntuación básica indicada en `--help`; no acepta comandos TeX. Una secuencia alternativa puede estar cubierta por CM original aunque aún no forme parte del repertorio reducido.
+
+Requiere Python 3, METAFONT (`mf`), `gftopk` y `pdftex` del entorno TeX. No requiere instalar paquetes Python adicionales. Se compilan los ocho originales con correcciones neutras (`blacker=0`, `fillin=0`, `o_correction=1`) a 1200 ppp de salida. Los resultados GF se convierten en PK, y pdfTeX los incrusta como Type 3 con nombres auxiliares propios; las etiquetas y títulos pueden usar las fuentes del sistema TeX. Se verifica la carga de los originales y de cada PK para impedir que el espécimen se sustituya silenciosamente por versiones Type 1 instaladas.
+
+El [JSON de la hoja de referencia](../specimens/reference/optical-sizes-32pt.json) conserva texto, cuerpo, tamaños originales, hashes, resolución y versiones. Son bitmaps de referencia de alta resolución; no son los contornos de la futura fuente OpenType. Se mantienen los originales METAFONT intactos. Las ligaduras y el kerning de esta hoja son los propios de cada diseño CM, algo que debe controlarse al usar secuencias alternativas con ligaduras.
 
 ## Muestras a preparar
 
@@ -58,10 +75,11 @@ El cierre del hito de integración exige revisión visual con el usuario. La pre
 
 ## Estado de esta preparación
 
-- Repertorio y textos definidos en un archivo de datos.
+- Repertorio de 46 caracteres y textos definidos en un archivo de datos.
+- Primera hoja de comparación óptica a cuerpo fijo generada desde los ocho originales y revisada visualmente.
 - Referencias, matriz y criterios de aceptación definidos.
 - Métricas de los originales medidas en el inventario.
-- Pendientes: método de contornos, primeras muestras visuales comparables, rangos y ejecución de las pruebas sobre una fuente variable.
+- Pendientes: muestras al cuerpo de lectura, comparación con nuestros futuros contornos, método de contornos, rangos y ejecución de las pruebas sobre una fuente variable.
 
 ## Referencias de los ejes
 
