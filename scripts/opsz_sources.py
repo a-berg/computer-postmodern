@@ -18,9 +18,10 @@ NAMES = {c: UV2AGL[ord(c)] for c in CHARS}
 ENV = dict(os.environ, MFINPUTS=str(ROOT / SOURCE) + os.pathsep, max_print_line="10000")
 
 
-def source(size, ppem):
+def source(size, ppem, driver=None):
     OUT.mkdir(exist_ok=True, parents=True)
-    name = f"cmr{int(size)}"
+    driver = driver or ROOT / SOURCE / f"cmr{int(size)}.mf"
+    name = driver.stem
     job = f"cpmsrc-{name}-{ppem}"
     selected = " or ".join(f"(charcode={ord(c)})" for c in INK)
     mode = (
@@ -34,11 +35,12 @@ def source(size, ppem):
     run(
         ["mf", "-halt-on-error", "-interaction=nonstopmode", f"-jobname={job}", mode],
         OUT,
-        ENV,
+        dict(ENV, MFINPUTS=str(driver.parent) + os.pathsep + ENV["MFINPUTS"]),
     )
     log = (OUT / f"{job}.log").read_text().replace("\n", "")
     for file in (name, "roman", "romanl", "romanu", "cmbase"):
-        if str(ROOT / SOURCE / f"{file}.mf") not in log:
+        expected = driver if file == name else ROOT / SOURCE / f"{file}.mf"
+        if str(expected) not in log:
             raise RuntimeError(f"Unexpected MF source for {file}")
     tfm = TFM(str(OUT / f"{job}.tfm"))
     frames = read_gf(next(OUT.glob(f"{job}.*gf")))

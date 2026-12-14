@@ -11,7 +11,7 @@ Proyecto de diseño de una familia tipográfica OpenType variable inspirada en C
 
 La prioridad del proyecto son estos tres ejes y su fidelidad a Computer Modern original. Latin Modern, New Computer Modern y MLModern quedan como referencias visuales opcionales. Su uso como material de partida no forma parte del alcance actual; cualquier incorporación futura de archivos, código o contornos requerirá revisar sus licencias en ese momento.
 
-El [prototipo óptico](experiments/opsz/README.md) compila una romana OpenType variable de 46 caracteres con ocho maestros, espaciado y kerning originales de CM. Los ejes de peso y grado se abordarán en la issue #5.
+El [prototipo óptico](experiments/opsz/README.md) compila una romana OpenType variable de 46 caracteres con ocho maestros, espaciado y kerning originales de CM. El [ensayo de peso y grado](experiments/weight/README.md) combina los tres ejes y comprueba la composición a grado variable.
 
 ## Contenido
 

@@ -1,0 +1,2882 @@
+[
+  {
+    "size": 5,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 42560,
+    "ink": 4427568.02,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 42560,
+    "ink": 4560062.8,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 42560,
+    "ink": 4692698.07,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 42663,
+    "ink": 4877942.25,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 42663,
+    "ink": 5009339.0,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 42663,
+    "ink": 5140885.9,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 42768,
+    "ink": 5321786.11,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 42768,
+    "ink": 5452256.0,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 42768,
+    "ink": 5582886.54,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 42870,
+    "ink": 5759099.65,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 42870,
+    "ink": 5888813.96,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 42870,
+    "ink": 6018699.98,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 42972,
+    "ink": 6189882.84,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 42972,
+    "ink": 6319012.72,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 42972,
+    "ink": 6448326.18,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 40380,
+    "ink": 4244189.17,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 40380,
+    "ink": 4374581.78,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 40380,
+    "ink": 4505112.46,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 40483,
+    "ink": 4690787.17,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 40483,
+    "ink": 4820083.81,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 40483,
+    "ink": 4949528.25,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 40587,
+    "ink": 5130787.24,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 40587,
+    "ink": 5259157.13,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 40587,
+    "ink": 5387685.71,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 40690,
+    "ink": 5564189.28,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 40690,
+    "ink": 5691801.98,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 40690,
+    "ink": 5819584.85,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 40793,
+    "ink": 5990993.21,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 40793,
+    "ink": 6118018.1,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 5.5,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 40793,
+    "ink": 6245225.43,
+    "lines": [
+      20,
+      9,
+      6
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 38202,
+    "ink": 4063017.47,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 38202,
+    "ink": 4191380.52,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 38202,
+    "ink": 4319879.19,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 38304,
+    "ink": 4505772.2,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 38304,
+    "ink": 4633032.34,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 38304,
+    "ink": 4760438.06,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 38409,
+    "ink": 4941897.29,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 38409,
+    "ink": 5068229.3,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 38409,
+    "ink": 5194717.71,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 38513,
+    "ink": 5371392.79,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 38513,
+    "ink": 5496971.51,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 38513,
+    "ink": 5622718.44,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 38615,
+    "ink": 5794258.49,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 38615,
+    "ink": 5919258.85,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 38615,
+    "ink": 6044440.02,
+    "lines": [
+      17,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 36903,
+    "ink": 3910455.14,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 36903,
+    "ink": 4037411.9,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 36903,
+    "ink": 4164503.47,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 37009,
+    "ink": 4351839.28,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 37009,
+    "ink": 4477695.1,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 37009,
+    "ink": 4603695.88,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 37117,
+    "ink": 4786477.4,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 37117,
+    "ink": 4911410.99,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 37117,
+    "ink": 5036500.5,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 37222,
+    "ink": 5214369.6,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 37222,
+    "ink": 5338559.82,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 37222,
+    "ink": 5462917.43,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 37329,
+    "ink": 5635515.8,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 37329,
+    "ink": 5759141.22,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 6.5,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 37329,
+    "ink": 5882946.42,
+    "lines": [
+      16,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 35599,
+    "ink": 3759846.2,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 35599,
+    "ink": 3885452.92,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 35599,
+    "ink": 4011194.15,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 35709,
+    "ink": 4199882.66,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 35709,
+    "ink": 4324384.49,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 35709,
+    "ink": 4449030.46,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 35819,
+    "ink": 4633064.06,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 35819,
+    "ink": 4756649.74,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 35819,
+    "ink": 4880390.26,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 35928,
+    "ink": 5059390.29,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 35928,
+    "ink": 5182248.74,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 35928,
+    "ink": 5305273.31,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 36038,
+    "ink": 5478861.4,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 36038,
+    "ink": 5601181.42,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 36038,
+    "ink": 5723679.59,
+    "lines": [
+      15,
+      8,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 34403,
+    "ink": 3673110.68,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 34403,
+    "ink": 3797823.0,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 34403,
+    "ink": 3922669.04,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 34516,
+    "ink": 4111857.36,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 34516,
+    "ink": 4235449.13,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 34516,
+    "ink": 4359184.64,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 34626,
+    "ink": 4543683.75,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 34626,
+    "ink": 4666343.35,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 34626,
+    "ink": 4789157.26,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 34739,
+    "ink": 4968590.08,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 34739,
+    "ink": 5090505.73,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 34739,
+    "ink": 5212587.02,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 34851,
+    "ink": 5386576.33,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 34851,
+    "ink": 5507936.14,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 7.5,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 34851,
+    "ink": 5629473.91,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 33200,
+    "ink": 3586572.12,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 33200,
+    "ink": 3710420.56,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 33200,
+    "ink": 3834401.99,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 33315,
+    "ink": 4024026.0,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 33315,
+    "ink": 4146735.39,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 33315,
+    "ink": 4269587.83,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 33430,
+    "ink": 4454492.47,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 33430,
+    "ink": 4576255.36,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 33430,
+    "ink": 4698172.08,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 33544,
+    "ink": 4877971.6,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 33544,
+    "ink": 4998980.47,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 33544,
+    "ink": 5120154.66,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 33659,
+    "ink": 5294463.4,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 33659,
+    "ink": 5414910.82,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 33659,
+    "ink": 5535535.72,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 32669,
+    "ink": 3504076.82,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 32669,
+    "ink": 3627528.54,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 32669,
+    "ink": 3751112.53,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 32784,
+    "ink": 3941096.55,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 32784,
+    "ink": 4063427.35,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 32784,
+    "ink": 4185900.64,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 32899,
+    "ink": 4371087.07,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 32899,
+    "ink": 4492494.13,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 32899,
+    "ink": 4614054.82,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 33014,
+    "ink": 4794048.05,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 33014,
+    "ink": 4914728.77,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 33014,
+    "ink": 5035574.78,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 33129,
+    "ink": 5209979.88,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 33129,
+    "ink": 5330131.57,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 8.5,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 33129,
+    "ink": 5450460.63,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 32135,
+    "ink": 3421904.91,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 32135,
+    "ink": 3544994.86,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 32135,
+    "ink": 3668216.41,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 32250,
+    "ink": 3858519.21,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 32250,
+    "ink": 3980500.85,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 32250,
+    "ink": 4102624.52,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 32366,
+    "ink": 4288057.2,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 32366,
+    "ink": 4409137.73,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 32366,
+    "ink": 4530371.33,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 32481,
+    "ink": 4710518.95,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 32481,
+    "ink": 4830905.48,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 32481,
+    "ink": 4951456.96,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 32595,
+    "ink": 5125904.21,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 32595,
+    "ink": 5245804.03,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 32595,
+    "ink": 5365881.14,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 31698,
+    "ink": 3356301.28,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 31698,
+    "ink": 3478966.55,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 31698,
+    "ink": 3601762.71,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 31815,
+    "ink": 3798380.2,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 31815,
+    "ink": 3919974.38,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 31815,
+    "ink": 4041710.16,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 31929,
+    "ink": 4233306.37,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 31929,
+    "ink": 4354034.18,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 31929,
+    "ink": 4474914.85,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 32043,
+    "ink": 4661079.88,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 32043,
+    "ink": 4781146.12,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 32043,
+    "ink": 4901377.11,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 32158,
+    "ink": 5081700.71,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 32158,
+    "ink": 5201310.16,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 9.5,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 32158,
+    "ink": 5321096.72,
+    "lines": [
+      15,
+      7,
+      5
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 31267,
+    "ink": 3290828.01,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 31267,
+    "ink": 3413092.09,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 31267,
+    "ink": 3535486.67,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 31381,
+    "ink": 3738315.85,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 31381,
+    "ink": 3859542.91,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 31381,
+    "ink": 3980911.43,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 31498,
+    "ink": 4178584.76,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 31498,
+    "ink": 4298984.3,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 31498,
+    "ink": 4419536.66,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 31612,
+    "ink": 4611634.82,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 31612,
+    "ink": 4731416.24,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 31612,
+    "ink": 4851362.38,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 31726,
+    "ink": 5037465.99,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 31726,
+    "ink": 5156838.76,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 10,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 31726,
+    "ink": 5276388.52,
+    "lines": [
+      15,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 30926,
+    "ink": 3142363.99,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 30926,
+    "ink": 3263996.79,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 30926,
+    "ink": 3385758.21,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 31037,
+    "ink": 3585182.79,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 31037,
+    "ink": 3705725.92,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 31037,
+    "ink": 3826409.56,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 31146,
+    "ink": 4020628.4,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 31146,
+    "ink": 4140290.91,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 31146,
+    "ink": 4260106.17,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 31259,
+    "ink": 4448701.03,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 31259,
+    "ink": 4567691.84,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 31259,
+    "ink": 4686848.1,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 31367,
+    "ink": 4869400.4,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 31367,
+    "ink": 4987928.51,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 11.0,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 31367,
+    "ink": 5106635.25,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 30591,
+    "ink": 2994687.39,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 30591,
+    "ink": 3115715.21,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 30591,
+    "ink": 3236869.82,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 30697,
+    "ink": 3432937.64,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 30697,
+    "ink": 3552822.0,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 30697,
+    "ink": 3672845.89,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 30805,
+    "ink": 3863661.48,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 30805,
+    "ink": 3982617.45,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 30805,
+    "ink": 4101726.1,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 30911,
+    "ink": 4286859.0,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 30911,
+    "ink": 4405101.54,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 30911,
+    "ink": 4523510.25,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 31015,
+    "ink": 4702530.04,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 31015,
+    "ink": 4820274.15,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 12,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 31015,
+    "ink": 4938198.38,
+    "lines": [
+      13,
+      7,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 29983,
+    "ink": 2823880.19,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 29983,
+    "ink": 2943866.21,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 29983,
+    "ink": 3063977.46,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 30084,
+    "ink": 3260763.15,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 30084,
+    "ink": 3379610.84,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 30084,
+    "ink": 3498596.58,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 30184,
+    "ink": 3690224.78,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 30184,
+    "ink": 3808144.77,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 30184,
+    "ink": 3926215.72,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 30283,
+    "ink": 4112265.39,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 30283,
+    "ink": 4229468.08,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 30283,
+    "ink": 4346835.17,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 30384,
+    "ink": 4526884.75,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 30384,
+    "ink": 4643580.66,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 13.64,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 30384,
+    "ink": 4760454.79,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 29613,
+    "ink": 2720279.82,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 29613,
+    "ink": 2839648.21,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 29613,
+    "ink": 2959140.67,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 29709,
+    "ink": 3156317.1,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 29709,
+    "ink": 3274549.58,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 29709,
+    "ink": 3392918.92,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 29804,
+    "ink": 3584999.69,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 29804,
+    "ink": 3702305.46,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 29804,
+    "ink": 3819761.09,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 29902,
+    "ink": 4006327.66,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 29902,
+    "ink": 4122915.81,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 29902,
+    "ink": 4239667.18,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 29997,
+    "ink": 4420300.93,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 29997,
+    "ink": 4536380.61,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 14.64,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 29997,
+    "ink": 4652637.22,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 400,
+    "grade": 0,
+    "word_advance": 28638,
+    "ink": 2448783.71,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 400,
+    "grade": 12.5,
+    "word_advance": 28638,
+    "ink": 2566585.11,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 400,
+    "grade": 25,
+    "word_advance": 28638,
+    "ink": 2684507.52,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 475,
+    "grade": 0,
+    "word_advance": 28724,
+    "ink": 2882544.65,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 475,
+    "grade": 12.5,
+    "word_advance": 28724,
+    "ink": 2999214.02,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 475,
+    "grade": 25,
+    "word_advance": 28724,
+    "ink": 3116017.04,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 550,
+    "grade": 0,
+    "word_advance": 28812,
+    "ink": 3309135.51,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 550,
+    "grade": 12.5,
+    "word_advance": 28812,
+    "ink": 3424883.29,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 550,
+    "grade": 25,
+    "word_advance": 28812,
+    "ink": 3540777.75,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 625,
+    "grade": 0,
+    "word_advance": 28898,
+    "ink": 3728556.28,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 625,
+    "grade": 12.5,
+    "word_advance": 28898,
+    "ink": 3843592.92,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 625,
+    "grade": 25,
+    "word_advance": 28898,
+    "ink": 3958789.56,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 700,
+    "grade": 0,
+    "word_advance": 28983,
+    "ink": 4140806.98,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 700,
+    "grade": 12.5,
+    "word_advance": 28983,
+    "ink": 4255342.85,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  },
+  {
+    "size": 17.28,
+    "weight": 700,
+    "grade": 25,
+    "word_advance": 28983,
+    "ink": 4370052.55,
+    "lines": [
+      13,
+      6,
+      4
+    ]
+  }
+]

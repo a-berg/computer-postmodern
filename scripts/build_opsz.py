@@ -36,11 +36,11 @@ def compile_master(master):
     fb.setupHorizontalHeader(ascent=3400, descent=-1000)
     fb.setupNameTable(
         {
-            "familyName": FAMILY,
+            "familyName": master.info.familyName,
             "styleName": "Regular",
             "copyright": NOTICE,
-            "psName": "ComputerPostmodernOpticalTest-Regular",
-            "fullName": FAMILY + " Regular",
+            "psName": master.info.familyName.replace(" ", "") + "-Regular",
+            "fullName": master.info.familyName + " Regular",
         }
     )
     fb.setupOS2(
@@ -52,6 +52,35 @@ def compile_master(master):
         fb.font, "feature kern { " + " ".join(rules) + " } kern;"
     )
     return fb.font
+
+
+def make_master(size, i, drawings, widths, kern, pairs):
+    master = Font()
+    master.info.unitsPerEm = UPM
+    master.info.familyName = FAMILY
+    master.info.styleName = f"Roman {size}"
+    master.info.copyright = NOTICE
+    missing = master.newGlyph(".notdef")
+    missing.width = UPM // 2
+    pen = missing.getPen()
+    for rect in (
+        ((200, 0), (200, 2600), (1800, 2600), (1800, 0)),
+        ((360, 160), (1640, 160), (1640, 2440), (360, 2440)),
+    ):
+        pen.moveTo(rect[0])
+        for point in rect[1:]:
+            pen.lineTo(point)
+        pen.closePath()
+    for c in CHARS:
+        g = master.newGlyph(NAMES[c])
+        g.width = round(widths[c])
+        g.unicode = ord(c)
+        if c in INK:
+            scale = UPM / 1000
+            drawings[c][i].replay(TransformPen(g.getPen(), (scale, 0, 0, scale, 0, 0)))
+    for a, b in pairs:
+        master.kerning[NAMES[a], NAMES[b]] = round(kern[a + b])
+    return master
 
 
 def main():
@@ -68,33 +97,7 @@ def main():
         labelNames={"en": "Optical Size"},
     )
     for i, size in enumerate(SIZES):
-        master = Font()
-        master.info.unitsPerEm = UPM
-        master.info.familyName = FAMILY
-        master.info.styleName = f"Roman {size}"
-        master.info.copyright = NOTICE
-        missing = master.newGlyph(".notdef")
-        missing.width = UPM // 2
-        pen = missing.getPen()
-        for rect in (
-            ((200, 0), (200, 2600), (1800, 2600), (1800, 0)),
-            ((360, 160), (1640, 160), (1640, 2440), (360, 2440)),
-        ):
-            pen.moveTo(rect[0])
-            for point in rect[1:]:
-                pen.lineTo(point)
-            pen.closePath()
-        for c in CHARS:
-            g = master.newGlyph(NAMES[c])
-            g.width = round(widths[size][c])
-            g.unicode = ord(c)
-            if c in INK:
-                scale = UPM / 1000
-                drawings[c][i].replay(
-                    TransformPen(g.getPen(), (scale, 0, 0, scale, 0, 0))
-                )
-        for a, b in pairs:
-            master.kerning[NAMES[a], NAMES[b]] = round(kern[size][a + b])
+        master = make_master(size, i, drawings, widths[size], kern[size], pairs)
         path = OUT / f"CPM-{size}.ufo"
         master.save(path, overwrite=True)
         location = {"OpticalSize": coordinate(size)}

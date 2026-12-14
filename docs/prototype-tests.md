@@ -80,7 +80,7 @@ El cierre del hito de integración exige revisión visual con el usuario. La pre
 - Referencias, matriz y criterios de aceptación definidos.
 - Métricas de los originales medidas en el inventario.
 - [Prueba de contornos realizada](contour-experiment.md): comparación de cinco glifos en cuatro diseños y reconstrucción compatible de la o.
-- Comprobado el repertorio sobre la romana variable de un eje. Quedan peso, grado e integración.
+- Comprobado el repertorio sobre la romana variable de un eje. El [ensayo de peso y grado](../experiments/weight/README.md) amplía las pruebas a tres ejes. Queda la revisión de integración.
 
 ## Referencias de los ejes
 

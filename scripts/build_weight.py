@@ -1,0 +1,133 @@
+"""Generate CM-derived weight masters and constant-advance grade variants."""
+
+import json
+
+import numpy as np
+from build_opsz import compile_master, coordinate, make_master
+from fontTools.designspaceLib import DesignSpaceDocument
+from fontTools.varLib import build
+from opsz_fit import compatible, norm
+from opsz_sources import INK, NAMES, ROOT, SIZES, SOURCE, source, trace
+from ufoLib2 import Font
+from weight_fit import landmarks
+
+OUT = ROOT / "build/weight"
+TARGET = OUT / "ComputerPostmodern-Test.ttf"
+FAMILY = "Computer Postmodern Test"
+WEIGHTS = (400, 700)
+GRADES = (0, 25)
+PARAMS = {
+    f["name"]: f["dimensions"]
+    for f in json.loads((ROOT / "docs/data/cm-parameters.json").read_text())["fonts"]
+}
+
+
+def driver(size, weight):
+    regular = ROOT / SOURCE / f"cmr{int(size)}.mf"
+    if weight == 400:
+        return regular
+    if size == 10:
+        return ROOT / SOURCE / "cmb10.mf"
+    # Transfer the unextended bold difference in em units to each optical design.
+    path = OUT / f"cpmheavy{int(size)}.mf"
+    changes = []
+    for key, dim in PARAMS["cmb10"].items():
+        delta = (
+            dim["per_1000_design_size"] - PARAMS["cmr10"][key]["per_1000_design_size"]
+        )
+        if delta:
+            value = PARAMS[regular.stem][key]["tex_pt"] + delta * size / 1000
+            changes.append(f"{key}:={max(0, value):.7f}pt#;")
+    text = regular.read_text().split("generate roman")[0]
+    path.write_text(
+        "% Renamed experimental derivative of "
+        + regular.name
+        + " by D. E. Knuth.\n"
+        + text.replace("THIS IS THE OFFICIAL", "BASED ON THE OFFICIAL")
+        + "\n".join(changes)
+        + "\ngenerate roman\n"
+    )
+    return path
+
+
+def grade(master, amount):
+    # TrueType outer rings are clockwise. Move points along the left normal
+    # of a short, smoothed control polygon chord, including inside counters.
+    for c in INK:
+        for ring in master[NAMES[c]]:
+            p = np.array([(pt.x, pt.y) for pt in ring.points])
+            distances = np.r_[0, norm(np.diff(np.vstack([p, p[0]]), axis=0)).cumsum()]
+
+            def at(offset, p=p, distances=distances):
+                return np.stack(
+                    [
+                        np.interp(
+                            (distances[:-1] + offset) % distances[-1],
+                            distances,
+                            np.r_[v, v[0]],
+                        )
+                        for v in p.T
+                    ],
+                    axis=1,
+                )
+
+            dx, dy = (at(65) - at(-65)).T
+            shift = np.stack([-dy, dx], axis=1) * (amount * 0.32 / 130)
+            for pt, (x, y) in zip(ring.points, p + shift):
+                pt.x, pt.y = float(x), float(y)
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    keys = [(s, w) for w in WEIGHTS for s in SIZES]
+    widths, kerns, paths = {}, {}, {}
+    for key in keys:
+        size, weight = key
+        frames, widths[key], kerns[key] = source(size, 2048, driver(size, weight))
+        paths[key] = {
+            c: trace(frames[c], 2048, OUT, f"{size}-{weight}-{NAMES[c]}") for c in INK
+        }
+    drawings = {
+        c: compatible([paths[k][c] for k in keys], c, align=landmarks) for c in INK
+    }
+    pairs = sorted({pair for d in kerns.values() for pair, val in d.items() if val})
+    ds = DesignSpaceDocument()
+    for name, tag, lo, default, hi in [
+        ("OpticalSize", "opsz", coordinate(5), coordinate(10), coordinate(17.28)),
+        ("Weight", "wght", 400, 400, 700),
+        ("Grade", "GRAD", 0, 0, 25),
+    ]:
+        ds.addAxisDescriptor(
+            name=name, tag=tag, minimum=lo, default=default, maximum=hi
+        )
+    for i, (size, weight) in enumerate(keys):
+        master = make_master(
+            size, i, drawings, widths[size, weight], kerns[size, weight], pairs
+        )
+        master.info.familyName = FAMILY
+        for g in GRADES:
+            name = f"Roman {size} {weight} G{g}"
+            master.info.styleName = name
+            if g:
+                grade(master, g)
+            path = OUT / (name.replace(" ", "-") + ".ufo")
+            master.save(path, overwrite=True)
+            loc = {"OpticalSize": coordinate(size), "Weight": weight, "Grade": g}
+            ds.addSourceDescriptor(
+                name=name,
+                path=str(path),
+                location=loc,
+                font=compile_master(Font.open(path)),
+            )
+            if size == 10:
+                ds.addInstanceDescriptor(
+                    familyName=FAMILY, styleName=name, location=loc
+                )
+    ds.write(OUT / "CPM.designspace")
+    vf, _, _ = build(ds)
+    vf.save(TARGET)
+    print(TARGET)
+
+
+if __name__ == "__main__":
+    main()

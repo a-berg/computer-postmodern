@@ -3,6 +3,7 @@
 import itertools
 
 import numpy as np
+from fontTools.pens.basePen import decomposeQuadraticSegment
 from fontTools.pens.recordingPen import RecordingPen
 from fontTools.pens.reverseContourPen import ReverseContourPen
 
@@ -28,8 +29,10 @@ def samples(contour):
                 + t**3 * c
             )
         elif op == "qCurveTo":
-            a, b = np.array(args)
-            points.extend((1 - t) ** 2 * points[-1] + 2 * t * (1 - t) * a + t * t * b)
+            for a, b in decomposeQuadraticSegment(args):
+                points.extend(
+                    (1 - t) ** 2 * points[-1] + 2 * t * (1 - t) * a + t * t * b
+                )
         elif op != "closePath":
             raise ValueError(op)
     p = np.array(points + points[:1])
@@ -42,7 +45,7 @@ def unit(x):
     return x / np.maximum(norm(x)[..., None], 1e-10)
 
 
-def match(rings):
+def match(rings, align=None):
     # Circular cross-correlation gives a common phase even for open bowls.
     xy = (rings - rings.min(axis=1, keepdims=True)) / np.ptp(
         rings, axis=1, keepdims=True
@@ -51,6 +54,8 @@ def match(rings):
     ft = np.fft.rfft(np.concatenate((xy, tangent * 0.16), axis=2), axis=1)
     shifts = np.fft.irfft((ft * ft[5].conj()).sum(axis=2), axis=1).argmax(axis=1)
     p = np.array([np.roll(r, -s, axis=0) for r, s in zip(rings, shifts)])
+    if align is not None:
+        return align(p)
     # Match the entire cyclic sequence of corners. Independent nearest
     # peaks can mistake opposite ends of a short serif for one another.
     incoming = unit(p - np.roll(p, 5, axis=1))
@@ -87,8 +92,8 @@ def match(rings):
     return p, anchors + [anchors[0] + N]
 
 
-def fit(contours, tolerance=0.55):
-    p, anchors = match(np.array([samples(r) for r in contours]))
+def fit(contours, tolerance=0.55, align=None):
+    p, anchors = match(np.array([samples(r) for r in contours]), align)
     pens = [RecordingPen() for _ in contours]
     writers = [ReverseContourPen(pen) for pen in pens]
     rows = np.arange(len(p))
@@ -127,14 +132,14 @@ def fit(contours, tolerance=0.55):
     return pens
 
 
-def compatible(paths, char):
+def compatible(paths, char, align=None):
     def ordered(path):
-        rings = [r for r in path.contours if r.area > 2]
+        rings = [r for r in path.contours if r.area > (40 if char == "y" else 2)]
         return sorted(rings, key=lambda r: r.bounds[1] if char == ":" else -r.area)
 
     contours = [ordered(path) for path in paths]
     output = [RecordingPen() for _ in paths]
     for group in zip(*contours, strict=True):
-        for pen, recording in zip(output, fit(group)):
+        for pen, recording in zip(output, fit(group, align=align)):
             recording.replay(pen)
     return output
