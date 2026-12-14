@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "Initial test inputs; no variable-font specimens rendered yet",
+  "status": "Optical specimens rendered in experiments/opsz",
   "unicode_characters": "HIOAVWTYabefgilmnoprstuvxy0123456789 .,:;!?()-",
   "codepoints": [
     "U+0048",

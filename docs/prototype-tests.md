@@ -1,6 +1,6 @@
 # Repertorio y pruebas del prototipo
 
-Preparación de la [issue #2](https://github.com/a-berg/computer-postmodern/issues/2), a partir del [inventario de CM](cm-inventory.md). Este documento define las entradas y criterios del experimento; las pruebas de la fuente variable y sus muestras visuales todavía no se han ejecutado. La issue sigue abierta: ya hay una hoja de los originales a igual cuerpo, y faltan las muestras al cuerpo de lectura y la comparación con nuestros futuros contornos.
+Preparación de la [issue #2](https://github.com/a-berg/computer-postmodern/issues/2), a partir del [inventario de CM](cm-inventory.md). El [informe de opsz](../experiments/opsz/README.md) recoge las pruebas ópticas ejecutadas y las muestras a tamaño de lectura.
 
 ## Repertorio inicial
 
@@ -80,7 +80,7 @@ El cierre del hito de integración exige revisión visual con el usuario. La pre
 - Referencias, matriz y criterios de aceptación definidos.
 - Métricas de los originales medidas en el inventario.
 - [Prueba de contornos realizada](contour-experiment.md): comparación de cinco glifos en cuatro diseños y reconstrucción compatible de la o.
-- Pendientes: extender los contornos compatibles al repertorio, muestras al cuerpo de lectura, rangos y ejecución de las pruebas sobre una fuente variable.
+- Comprobado el repertorio sobre la romana variable de un eje. Quedan peso, grado e integración.
 
 ## Referencias de los ejes
 

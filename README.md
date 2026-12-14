@@ -11,7 +11,7 @@ Proyecto de diseño de una familia tipográfica OpenType variable inspirada en C
 
 La prioridad del proyecto son estos tres ejes y su fidelidad a Computer Modern original. Latin Modern, New Computer Modern y MLModern quedan como referencias visuales opcionales. Su uso como material de partida no forma parte del alcance actual; cualquier incorporación futura de archivos, código o contornos requerirá revisar sus licencias en ese momento.
 
-Estos son objetivos de investigación. Todavía no hay fuentes OpenType generadas, maestros compatibles ni proceso de compilación implementado. Los tres ejes son objetivos acordados; sus rangos, maestros y cobertura se decidirán con pruebas visuales y técnicas.
+El [prototipo óptico](experiments/opsz/README.md) compila una romana OpenType variable de 46 caracteres con ocho maestros, espaciado y kerning originales de CM. Los ejes de peso y grado se abordarán en la issue #5.
 
 ## Contenido
 
@@ -35,7 +35,7 @@ sha256sum -c SHA256SUMS
 
 ## Estado y próximos pasos
 
-El [roadmap](ROADMAP.md) organiza el primer [hito: Prototipo variable de romana](https://github.com/a-berg/computer-postmodern/milestone/1) en seis issues, con resultados verificables y dependencias. El [inventario inicial de CM](docs/cm-inventory.md) ya está documentado: 16 diseños, sus parámetros y métricas de referencia comprobadas con METAFONT. Está preparado un [repertorio de 46 caracteres y un plan de pruebas](docs/prototype-tests.md), junto con la [primera hoja óptica de CM a 32 pt](specimens/reference/optical-sizes-32pt.pdf). La [prueba de contornos](docs/contour-experiment.md) ya compara dos métodos y reconstruye una `o` compatible en cuatro diseños. Siguen pendientes extender los maestros al resto del repertorio y las muestras al cuerpo de lectura.
+El [roadmap](ROADMAP.md) organiza el primer [hito: Prototipo variable de romana](https://github.com/a-berg/computer-postmodern/milestone/1) en seis issues, con resultados verificables y dependencias. El [inventario inicial de CM](docs/cm-inventory.md) ya está documentado: 16 diseños, sus parámetros y métricas de referencia comprobadas con METAFONT. Está preparado un [repertorio de 46 caracteres y un plan de pruebas](docs/prototype-tests.md), junto con la [primera hoja óptica de CM a 32 pt](specimens/reference/optical-sizes-32pt.pdf). La [prueba de contornos](docs/contour-experiment.md) ya compara dos métodos y reconstruye una `o` compatible en cuatro diseños. La [prueba del eje óptico](experiments/opsz/README.md) amplía la reconstrucción al repertorio completo del prototipo y recoge las muestras a tamaño de lectura.
 
 ## Licencias
 

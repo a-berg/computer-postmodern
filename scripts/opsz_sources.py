@@ -1,0 +1,62 @@
+"""Rebuild the Roman reference set from original MF drivers."""
+
+import json
+import os
+
+from cm_contours import read_gf, trace
+from experiment_contours import run
+from fontTools.agl import UV2AGL
+from fontTools.tfmLib import TFM
+from inventory_cm import ROOT, SOURCE
+from optical_o import SIZES, UPM
+
+OUT = ROOT / "build/opsz"
+SPEC = json.loads((ROOT / "specimens/prototype.json").read_text())
+CHARS = SPEC["unicode_characters"]
+INK = CHARS.replace(" ", "")
+NAMES = {c: UV2AGL[ord(c)] for c in CHARS}
+ENV = dict(os.environ, MFINPUTS=str(ROOT / SOURCE) + os.pathsep, max_print_line="10000")
+
+
+def source(size, ppem):
+    OUT.mkdir(exist_ok=True, parents=True)
+    name = f"cmr{int(size)}"
+    job = f"cpmsrc-{name}-{ppem}"
+    selected = " or ".join(f"(charcode={ord(c)})" for c in INK)
+    mode = (
+        r"\mode_def cpm = proofing:=0; fontmaking:=1; tracingtitles:=0; "
+        "pixels_per_inch:=1000; blacker:=0; fillin:=0; o_correction:=1; enddef; "
+        "mode:=cpm; let origship=shipit; def shipit=if "
+        + selected
+        + ": origship; fi enddef; "
+        f"mag:=(72.27/{size:g})*({ppem}/1000); input {name}"
+    )
+    run(
+        ["mf", "-halt-on-error", "-interaction=nonstopmode", f"-jobname={job}", mode],
+        OUT,
+        ENV,
+    )
+    log = (OUT / f"{job}.log").read_text().replace("\n", "")
+    for file in (name, "roman", "romanl", "romanu", "cmbase"):
+        if str(ROOT / SOURCE / f"{file}.mf") not in log:
+            raise RuntimeError(f"Unexpected MF source for {file}")
+    tfm = TFM(str(OUT / f"{job}.tfm"))
+    frames = read_gf(next(OUT.glob(f"{job}.*gf")))
+    widths = {c: tfm.chars[ord(c)]["width"] * UPM for c in INK}
+    widths[" "] = tfm.fontdimens["SPACE"] * UPM
+    kern = {
+        a + b: tfm.kerning.get(ord(a), {}).get(ord(b), 0) * UPM
+        for a in INK
+        for b in INK
+    }
+    return {c: frames[ord(c)] for c in INK}, widths, kern
+
+
+def originals():
+    paths, widths, kern = {}, {}, {}
+    for size in SIZES:
+        frames, widths[size], kern[size] = source(size, 2048)
+        paths[size] = {
+            c: trace(frames[c], 2048, OUT, f"{size}-{NAMES[c]}") for c in INK
+        }
+    return paths, widths, kern
