@@ -1,5 +1,6 @@
 """Generate CM-derived weight masters and constant-advance grade variants."""
 
+import argparse
 import json
 
 import numpy as np
@@ -77,7 +78,7 @@ def grade(master, amount):
                 pt.x, pt.y = float(x), float(y)
 
 
-def main():
+def generate_sources():
     OUT.mkdir(parents=True, exist_ok=True)
     keys = [(s, w) for w in WEIGHTS for s in SIZES]
     widths, kerns, paths = {}, {}, {}
@@ -117,14 +118,47 @@ def main():
                 name=name,
                 path=str(path),
                 location=loc,
-                font=compile_master(Font.open(path)),
             )
             if size == 10:
                 ds.addInstanceDescriptor(
-                    familyName=FAMILY, styleName=name, location=loc
+                    familyName=FAMILY,
+                    styleName=("Regular" if weight == 400 else "Bold")
+                    + (" Grade 25" if g else ""),
+                    location=loc,
                 )
     ds.write(OUT / "CPM.designspace")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--from-ufo",
+        action="store_true",
+        help="Compile existing masters without regenerating them",
+    )
+    if not parser.parse_args().from_ufo:
+        generate_sources()
+    ds = DesignSpaceDocument.fromfile(OUT / "CPM.designspace")
+    for item in ds.sources:
+        item.font = compile_master(Font.open(item.path))
     vf, _, _ = build(ds)
+    # Stable revision date for the first integrated prototype (OpenType epoch).
+    vf.recalcTimestamp = False
+    vf["head"].created = vf["head"].modified = 3880137600
+    vf["head"].fontRevision = 0.1
+    vf["OS/2"].fsType = 0
+    names = vf["name"]
+    for key, value in {
+        0: "Copyright 2026 Adrián Berges. Derived from Computer Modern by D. E. Knuth.",
+        3: "0.100;ComputerPostmodernTest-Regular",
+        5: "Version 0.100",
+        13: "Original contributions under SIL Open Font License 1.1. Reserved Font Name: Computer Postmodern. See OFL.txt and provenance.",
+        14: "https://openfontlicense.org/",
+        vf["fvar"].axes[0].axisNameID: "Optical Size",
+    }.items():
+        names.removeNames(nameID=key)
+        names.setName(value, key, 3, 1, 0x409)
+
     vf.save(TARGET)
     print(TARGET)
 
