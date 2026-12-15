@@ -78,10 +78,11 @@ def serif_check(path, c):
     return 20 <= peaks.sum() <= 28 if c == "H" else 12 <= peaks.sum() <= 16
 
 
-def main():
-    PROOF.mkdir(exist_ok=True)
-    vf = TTFont(TARGET)
-    font = hb.Font(hb.Face(TARGET.read_bytes()))
+def main(grades=(0, 12.5, 25), directory=OUT, target=TARGET):
+    proof = directory / "proofs"
+    proof.mkdir(exist_ok=True)
+    vf = TTFont(target)
+    font = hb.Font(hb.Face(target.read_bytes()))
     idx = [a.axisTag for a in vf["fvar"].axes].index("GRAD")
     for table in ("HVAR", "GDEF"):
         if any(
@@ -96,7 +97,8 @@ def main():
             ):
                 raise ValueError("Grade changes phantom points")
     masters = [
-        s.path for s in DesignSpaceDocument.fromfile(OUT / "CPM.designspace").sources
+        s.path
+        for s in DesignSpaceDocument.fromfile(directory / "CPM.designspace").sources
     ]
     if len(masters) != 32 or interpolatable.test(
         [Font.open(m) for m in masters], names=list(map(str, masters))
@@ -109,7 +111,7 @@ def main():
         previous = {}
         for w in (400, 475, 550, 625, 700):
             last = None
-            for g in (0, 12.5, 25):
+            for g in grades:
                 loc = {"opsz": coordinate(s), "wght": w, "GRAD": g}
                 font.set_variations(loc)
                 data = measure(font)
@@ -144,8 +146,8 @@ def main():
                     }
                 )
     print(len(problems), problems[:12])
-    (OUT / "issues.json").write_text(json.dumps(problems))
-    (PROOF / "results.json").write_text(json.dumps(report, indent=2) + "\n")
+    (directory / "issues.json").write_text(json.dumps(problems))
+    (proof / "results.json").write_text(json.dumps(report, indent=2) + "\n")
     if problems:
         raise ValueError("Review issues.json")
 

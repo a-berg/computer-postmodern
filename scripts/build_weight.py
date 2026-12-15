@@ -51,10 +51,12 @@ def driver(size, weight):
     return path
 
 
-def grade(master, amount):
+def grade(master, amount, radius=65):
     # TrueType outer rings are clockwise. Move points along the left normal
     # of a short, smoothed control polygon chord, including inside counters.
     for c in INK:
+        # Limit smoothing across the straight crossbar and slab-like terminals.
+        reach = min(radius, 130) if c in "HIT" else radius
         for ring in master[NAMES[c]]:
             p = np.array([(pt.x, pt.y) for pt in ring.points])
             distances = np.r_[0, norm(np.diff(np.vstack([p, p[0]]), axis=0)).cumsum()]
@@ -72,8 +74,8 @@ def grade(master, amount):
                     axis=1,
                 )
 
-            dx, dy = (at(65) - at(-65)).T
-            shift = np.stack([-dy, dx], axis=1) * (amount * 0.32 / 130)
+            dx, dy = (at(reach) - at(-reach)).T
+            shift = np.stack([-dy, dx], axis=1) * (amount * 0.32 / (2 * reach))
             for pt, (x, y) in zip(ring.points, p + shift):
                 pt.x, pt.y = float(x), float(y)
 
@@ -138,7 +140,11 @@ def main():
     )
     if not parser.parse_args().from_ufo:
         generate_sources()
-    ds = DesignSpaceDocument.fromfile(OUT / "CPM.designspace")
+    compile_designspace(OUT, TARGET)
+
+
+def compile_designspace(directory, target):
+    ds = DesignSpaceDocument.fromfile(directory / "CPM.designspace")
     for item in ds.sources:
         item.font = compile_master(Font.open(item.path))
     vf, _, _ = build(ds)
@@ -159,8 +165,8 @@ def main():
         names.removeNames(nameID=key)
         names.setName(value, key, 3, 1, 0x409)
 
-    vf.save(TARGET)
-    print(TARGET)
+    vf.save(target)
+    print(target)
 
 
 if __name__ == "__main__":
