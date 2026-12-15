@@ -1,6 +1,38 @@
 # Computer Postmodern roadmap
 
-## Milestone 1 · Variable Roman prototype
+The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 aims to support multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
+
+## Next up · 0.2
+
+Start with [#7 · Fix f collisions and add standard ligatures](https://github.com/a-berg/computer-postmodern/issues/7). The [existing proofs](experiments/grade175/README.md) identify a reproducible failure in ff at 17.28 TeX pt, weight 700 and grade 175. Compare all five f sequences with ligatures enabled and disabled. Preserve total advance across grades for each fixed feature configuration.
+
+The 0.2 review should show English and Spanish paragraphs at small, text and display sizes. Alphabet completion can proceed alongside the ligature work. Add Spanish marks and punctuation before the paragraph review. Use short original texts to avoid fallback and licensing ambiguity.
+
+## Milestones toward 1.0
+
+| Target | Review goal | Issues |
+| --- | --- | --- |
+| [0.2 · Roman text](https://github.com/a-berg/computer-postmodern/milestone/2) | Set real English and Spanish paragraphs. Resolve f collisions, complete the core Roman repertoire and validate layout across the three axes. | [#7](https://github.com/a-berg/computer-postmodern/issues/7) · [#8](https://github.com/a-berg/computer-postmodern/issues/8) · [#9](https://github.com/a-berg/computer-postmodern/issues/9) · [#10](https://github.com/a-berg/computer-postmodern/issues/10) |
+| [0.3 · True small caps and text features](https://github.com/a-berg/computer-postmodern/milestone/3) | Draw dedicated small caps, extend figure and punctuation features and review mixed-case typography. | [#11](https://github.com/a-berg/computer-postmodern/issues/11) · [#12](https://github.com/a-berg/computer-postmodern/issues/12) |
+| [0.4 · Italic and family integration](https://github.com/a-berg/computer-postmodern/milestone/4) | Build a true italic, evaluate a separate oblique and verify matching text features across styles. | [#13](https://github.com/a-berg/computer-postmodern/issues/13) · [#14](https://github.com/a-berg/computer-postmodern/issues/14) |
+| [0.5 · Multilingual text](https://github.com/a-berg/computer-postmodern/milestone/5) | Define supported languages and scripts, extend the family and verify shaping with native readers. | [#15](https://github.com/a-berg/computer-postmodern/issues/15) · [#16](https://github.com/a-berg/computer-postmodern/issues/16) · [#17](https://github.com/a-berg/computer-postmodern/issues/17) |
+| [0.6 · OpenType mathematics](https://github.com/a-berg/computer-postmodern/milestone/6) | Deliver a companion math font and validate mathematical layout alongside the text family. Start feasibility work during 0.2. | [#18](https://github.com/a-berg/computer-postmodern/issues/18) · [#19](https://github.com/a-berg/computer-postmodern/issues/19) · [#20](https://github.com/a-berg/computer-postmodern/issues/20) |
+| [1.0 · Rendering and release](https://github.com/a-berg/computer-postmodern/milestone/7) | Validate hinting, portability, text and mathematics, prepare documentation and review release candidates before publication. | [#21](https://github.com/a-berg/computer-postmodern/issues/21) · [#22](https://github.com/a-berg/computer-postmodern/issues/22) · [#23](https://github.com/a-berg/computer-postmodern/issues/23) |
+
+## Work that can start early
+
+- During 0.2, define the language matrix in [#15](https://github.com/a-berg/computer-postmodern/issues/15) once the first accents work. Extended Latin, Greek and Cyrillic are candidates. Confirm languages, scripts and native review before committing to coverage. Greek math symbols alone do not establish Greek text support.
+- Run the small math experiment in [#18](https://github.com/a-berg/computer-postmodern/issues/18) alongside Roman development. Decide on font packaging, supported engines, symbol scope and axis behavior from working formulas. The full math build can proceed independently of italic and multilingual text until joint review.
+- After the first Roman text build, trial hinting and automate regression checks in [#21](https://github.com/a-berg/computer-postmodern/issues/21) and [#22](https://github.com/a-berg/computer-postmodern/issues/22). Repeat on the finished family. The 1.0 milestone owns final verification.
+- True italic is in scope. Decide whether an additional oblique adds value in [#13](https://github.com/a-berg/computer-postmodern/issues/13). Sans serif and monospaced families remain outside the 1.0 plan.
+
+## Review policy
+
+Keep original CM as the primary reference. Document any spacing departures and check attribution before incorporating outside materials. For each supported text style and fixed shaping configuration, grade must preserve advances, kerning, offsets and line breaks across the full supported range. Weight may change spacing. Test axis interactions at anchors and intermediate points.
+
+Record reproducible proofs and known limitations in each issue. Use English for project documentation and new issues. Review major design choices with the author. Release candidate acceptance and public distribution are separate decisions.
+
+## Completed milestone · Variable Roman prototype
 
 [GitHub milestone](https://github.com/a-berg/computer-postmodern/milestone/1) · [Accepted prototype](docs/prototype.md)
 
@@ -15,7 +47,7 @@ The first milestone tests how optical size, weight and grade work individually a
 | [#5 · Build wght and GRAD](https://github.com/a-berg/computer-postmodern/issues/5) | Distinguish weight from grade and preserve advances across grades. | #2 and #3, coordinated with #4 |
 | [#6 · Integrate and validate](https://github.com/a-berg/computer-postmodern/issues/6) | Three-axis prototype, reproducible build and visual review. | #1–5 |
 
-## Acceptance criteria
+### Prototype acceptance criteria
 
 - Optical size recovers CM’s size-specific design changes with coherent transitions.
 - Weight progresses in the style of CM, with advances and spacing tailored to each weight.
@@ -23,9 +55,3 @@ The first milestone tests how optical size, weight and grade work individually a
 - Tests cover intermediate positions, extremes and combinations across all axes.
 - Editable sources, build instructions and specimens support independent reproduction and review.
 - Document attribution and applicable terms before distribution.
-
-## Workflow and scope
-
-GitHub issues track progress and link to technical decisions in the repository. This roadmap records scope and dependencies. Experiments inform ranges, master selection, tools and tolerances. Automatic METAFONT conversion needs explicit compatibility checks. Work can be split into smaller issues as needed. Closing the milestone requires specimen review with the project author.
-
-Plan broader character and language support, italics, OpenType math, sans serif and monospaced designs after validating the prototype. The original CM remains the primary source. Any reuse of LM, NCM or MLModern beyond visual reference requires checking the specific licenses first.
