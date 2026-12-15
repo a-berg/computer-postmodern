@@ -85,12 +85,12 @@ def main():
         d = ImageDraw.Draw(sheet)
         d.text(
             (24, 16),
-            f"Computer Postmodern     /     {s} pt TeX     /     wght 400-700     /     GRAD 0-25",
+            f"Computer Postmodern     /     {s} pt TeX     /     wght 400-700     /     GRAD 0-175",
             font=LABEL,
             fill=0,
         )
         for i, w in enumerate((400, 475, 550, 625, 700)):
-            for j, g in enumerate((0, 12.5, 25)):
+            for j, g in enumerate((0, 140, 175)):
                 loc = {"opsz": coordinate(s), "wght": w, "GRAD": g}
                 font.set_variations(loc)
                 paths = draw(vf.getGlyphSet(location=loc))

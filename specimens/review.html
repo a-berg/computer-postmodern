@@ -2,7 +2,7 @@
 <html lang="es">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Computer Postmodern · Romana 0.100</title>
+<title>Computer Postmodern · Romana 0.110</title>
 <style>
 @font-face{font-family:CPM;src:url(ComputerPostmodern-Test.ttf);font-weight:400 700}
 body{max-width:1100px;margin:auto;padding:4vw;background:#faf8f1;color:#26261f;font:16px system-ui}
@@ -17,11 +17,11 @@ article{font-family:CPM;font-optical-sizing:none;font-kerning:normal;font-varian
 span{display:inline-block;border-right:1px solid #bd775c;white-space:nowrap;margin:10px 0}
 p{margin:0;max-width:32em}
 </style>
-<header><h1>Computer Postmodern</h1><small>ROMANA / 0.100</small><button type="button">Restablecer</button></header>
+<header><h1>Computer Postmodern</h1><small>ROMANA / 0.110</small><button type="button">Restablecer</button></header>
 <form>
 <label>opsz · pt TeX<output></output><input type="range" min="5" max="17.28" step=".01" value="10"></label>
 <label>wght<output></output><input type="range" min="400" max="700" value="400"></label>
-<label>GRAD<output></output><input type="range" min="0" max="25" step=".5" value="25"></label>
+<label>GRAD · ajustable<output></output><input type="range" min="0" max="175" step=".5" value="175"></label>
 <label>Cuerpo · pt<output></output><input type="range" min="9" max="36" value="18"></label>
 </form>
 <div role="status">Cargando la fuente…</div>
@@ -35,19 +35,19 @@ p{margin:0;max-width:32em}
 </template>
 <script>
 const main = document.querySelector('main'), form = document.querySelector('form')
-for(let i=0;i<2;i++) main.append(document.querySelector('template').content.cloneNode(true))
+for(let i=0;i<3;i++) main.append(document.querySelector('template').content.cloneNode(true))
 function update(){
   const [size,weight,grade,body] = Array.from(form.querySelectorAll('input'),input=>{
     input.previousElementSibling.value=input.value
     return Number(input.value)
   })
   main.querySelectorAll('article').forEach((a,i)=>{
-    const g=i?grade:0
+    const g=[0,140,grade][i]
     a.style.fontVariationSettings='"opsz" '+size*72/72.27+', "wght" '+weight+', "GRAD" '+g
     a.style.fontSize=body+'pt'
     const word=a.querySelector('span')
     word.style.fontSize=body*2+'pt'
-    a.previousElementSibling.textContent='GRAD '+g+'   /   '+(word.getBoundingClientRect().width-1).toFixed(2)+' px'
+    a.previousElementSibling.textContent=['Base','Lectura','Ajustable'][i]+'   /   GRAD '+g+'   /   '+(word.getBoundingClientRect().width-1).toFixed(2)+' px'
   })
 }
 form.oninput=update

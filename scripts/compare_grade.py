@@ -8,11 +8,10 @@ from zipfile import ZipFile
 
 import pathops
 import uharfbuzz as hb
+from build_weight import OUT as BUILD
 from build_weight import TARGET, coordinate
 from check_weight import WORD, draw, shape
 from fontTools.ttLib import TTFont
-from grade_trial import MAXIMUM, OUT
-from grade_trial import TARGET as TRIAL
 from opsz_sources import SIZES, SPEC, source
 from PIL import Image, ImageDraw
 from proof_weight import LABEL, line, specimen
@@ -29,7 +28,8 @@ def main():
         "sizes": {},
     }
     base = TTFont(TARGET)
-    trial = TTFont(TRIAL)
+    OUT = BUILD / "comparison"
+    OUT.mkdir(exist_ok=True)
     layout = hb.Font(hb.Face(TARGET.read_bytes()))
     with ZipFile(archive) as z:
         for size in SIZES:
@@ -54,8 +54,8 @@ def main():
             rows = {
                 "CM": None,
                 "CPM 0": paths(base, 0),
-                "CPM +25": paths(base, 25),
-                f"Prueba +{MAXIMUM}": paths(trial, MAXIMUM),
+                "CPM +140": paths(base, 140),
+                "CPM +175": paths(base, 175),
                 "MLModern": mlpaths,
             }
             sheet = Image.new("RGB", (1370, 735), "white")

@@ -37,7 +37,9 @@ Los avances incluyen kerning y se expresan en unidades de fuente (4000 por em). 
 - Segunda rasterización de MF a 1536 píxeles por em frente a trazado a 2048. En las 16 bases el error absoluto máximo de avance fue inferior a 0,168 por mil y el de kerning inferior a 0,123 por mil. La menor intersección sobre unión de tinta de cmb10 fue del 98,40 %.
 - Las pruebas muestrean el espacio de diseño. Quedan la revisión conjunta del hito, la impresión física y la evaluación en aplicaciones. Es un prototipo sin hinting.
 
-## Reproducción
+## Reproducción histórica
+
+Usar la revisión 970bb54 para este ensayo. La [versión actual](../grade175/README.md) integra el grado ampliado.
 
 Usar el [entorno de opsz](../opsz/README.md#reproducción) con requirements-contours.txt y ejecutar desde la raíz
 

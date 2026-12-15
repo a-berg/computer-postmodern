@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from copy import deepcopy
 
 import numpy as np
 from build_opsz import compile_master, coordinate, make_master
@@ -16,7 +17,7 @@ OUT = ROOT / "build/weight"
 TARGET = OUT / "ComputerPostmodern-Test.ttf"
 FAMILY = "Computer Postmodern Test"
 WEIGHTS = (400, 700)
-GRADES = (0, 25)
+GRADES = (0, 140, 175)
 PARAMS = {
     f["name"]: f["dimensions"]
     for f in json.loads((ROOT / "docs/data/cm-parameters.json").read_text())["fonts"]
@@ -51,12 +52,15 @@ def driver(size, weight):
     return path
 
 
-def grade(master, amount, radius=65):
+def grade(master, amount, radius=320):
     # TrueType outer rings are clockwise. Move points along the left normal
     # of a short, smoothed control polygon chord, including inside counters.
     for c in INK:
         # Limit smoothing across the straight crossbar and slab-like terminals.
         reach = min(radius, 130) if c in "HIT" else radius
+        # Protect the shoulder of r near the bold 12 pt design.
+        if c == "r" and amount > 140:
+            reach = 375
         for ring in master[NAMES[c]]:
             p = np.array([(pt.x, pt.y) for pt in ring.points])
             distances = np.r_[0, norm(np.diff(np.vstack([p, p[0]]), axis=0)).cumsum()]
@@ -98,7 +102,7 @@ def generate_sources():
     for name, tag, lo, default, hi in [
         ("OpticalSize", "opsz", coordinate(5), coordinate(10), coordinate(17.28)),
         ("Weight", "wght", 400, 400, 700),
-        ("Grade", "GRAD", 0, 0, 25),
+        ("Grade", "GRAD", 0, 0, GRADES[-1]),
     ]:
         ds.addAxisDescriptor(
             name=name, tag=tag, minimum=lo, default=default, maximum=hi
@@ -108,7 +112,9 @@ def generate_sources():
             size, i, drawings, widths[size, weight], kerns[size, weight], pairs
         )
         master.info.familyName = FAMILY
+        original = master
         for g in GRADES:
+            master = deepcopy(original)
             name = f"Roman {size} {weight} G{g}"
             master.info.styleName = name
             if g:
@@ -125,7 +131,7 @@ def generate_sources():
                 ds.addInstanceDescriptor(
                     familyName=FAMILY,
                     styleName=("Regular" if weight == 400 else "Bold")
-                    + (" Grade 25" if g else ""),
+                    + (f" Grade {g}" if g else ""),
                     location=loc,
                 )
     ds.write(OUT / "CPM.designspace")
@@ -151,13 +157,13 @@ def compile_designspace(directory, target):
     # Stable revision date for the first integrated prototype (OpenType epoch).
     vf.recalcTimestamp = False
     vf["head"].created = vf["head"].modified = 3880137600
-    vf["head"].fontRevision = 0.1
+    vf["head"].fontRevision = 0.11
     vf["OS/2"].fsType = 0
     names = vf["name"]
     for key, value in {
         0: "Copyright 2026 Adrián Berges. Derived from Computer Modern by D. E. Knuth.",
-        3: "0.100;ComputerPostmodernTest-Regular",
-        5: "Version 0.100",
+        3: "0.110;ComputerPostmodernTest-Regular",
+        5: "Version 0.110",
         13: "Original contributions under SIL Open Font License 1.1. Reserved Font Name: Computer Postmodern. See OFL.txt and provenance.",
         14: "https://openfontlicense.org/",
         vf["fvar"].axes[0].axisNameID: "Optical Size",

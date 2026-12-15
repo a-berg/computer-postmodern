@@ -4,33 +4,32 @@ from hashlib import sha256
 from io import BytesIO
 from itertools import product
 
-from fontTools.ttLib import TTFont
-from fontTools.varLib.instancer import instantiateVariableFont
-from PIL import ImageFont
-
 from build_opsz import coordinate
 from build_weight import FAMILY, TARGET
+from fontTools.ttLib import TTFont
+from fontTools.varLib.instancer import instantiateVariableFont
 from opsz_sources import INK, SPEC
+from PIL import ImageFont
 
 
 def validate():
     vf = TTFont(TARGET, checkChecksums=2, lazy=False)
     vf.ensureDecompiled()
-    expected = {int(code[2:], 16) for code in SPEC["codepoints"]}
+    expected = {int(code.removeprefix("U+"), 16) for code in SPEC["codepoints"]}
     assert set(vf.getBestCmap()) == expected
     assert len(vf.getGlyphOrder()) == len(expected) + 1
     assert vf.getGlyphOrder()[0] == ".notdef"
     assert vf["OS/2"].fsType == 0 and vf["OS/2"].usWeightClass == 400
     names = vf["name"].getDebugName
     assert names(1) == FAMILY and names(2) == "Regular"
-    assert names(5) == "Version 0.100" and names(6) == "ComputerPostmodernTest-Regular"
+    assert names(5) == "Version 0.110" and names(6) == "ComputerPostmodernTest-Regular"
     assert "Knuth" in names(0) and "Open Font License" in names(13)
     axes = vf["fvar"].axes
     tags = [a.axisTag for a in axes]
     assert tags == ["opsz", "wght", "GRAD"]
     assert [a.AxisTag for a in vf["STAT"].table.DesignAxisRecord.Axis] == tags
     for axis, values in zip(
-        axes, [(coordinate(s) for s in (5, 10, 17.28)), (400, 400, 700), (0, 0, 25)]
+        axes, [(coordinate(s) for s in (5, 10, 17.28)), (400, 400, 700), (0, 0, 175)]
     ):
         for value, reference in zip(
             (axis.minValue, axis.defaultValue, axis.maxValue), values

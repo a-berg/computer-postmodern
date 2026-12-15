@@ -1,6 +1,6 @@
 # Computer Postmodern
 
-[Compilar y revisar la romana variable 0.100](docs/prototype.md) · [Muestras de los tres ejes](experiments/weight/README.md)
+[Compilar y revisar la romana variable 0.110](docs/prototype.md) · [Muestras de los tres ejes](experiments/grade175/README.md)
 
 Proyecto de diseño de una familia tipográfica OpenType variable inspirada en Computer Modern, bajo supervisión del autor del proyecto.
 

@@ -78,7 +78,7 @@ def serif_check(path, c):
     return 20 <= peaks.sum() <= 28 if c == "H" else 12 <= peaks.sum() <= 16
 
 
-def main(grades=(0, 12.5, 25), directory=OUT, target=TARGET):
+def main(grades=(0, 25, 70, 105, 140, 157.5, 175), directory=OUT, target=TARGET):
     proof = directory / "proofs"
     proof.mkdir(exist_ok=True)
     vf = TTFont(target)
@@ -100,7 +100,7 @@ def main(grades=(0, 12.5, 25), directory=OUT, target=TARGET):
         s.path
         for s in DesignSpaceDocument.fromfile(directory / "CPM.designspace").sources
     ]
-    if len(masters) != 32 or interpolatable.test(
+    if len(masters) != 48 or interpolatable.test(
         [Font.open(m) for m in masters], names=list(map(str, masters))
     ):
         raise ValueError("Incompatible masters")

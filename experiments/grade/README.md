@@ -12,7 +12,9 @@ Las láminas usan los avances y kerning de CPM 0 para todas las filas, sin ligad
 
 El ensayo parte de los UFO de grado cero. El desplazamiento usa una cuerda de semilongitud 320 sobre 4000, limitada a 130 en H, I y T para preservar trazos rectos. Cambia la interpolación de los grados intermedios. El +25 mostrado corresponde a 0.100. Los 16 tamaños por cinco pesos por cinco grados (0, 25, 70, 105, 140) pasaron las pruebas de check_weight, incluida la igualdad de composición. La referencia visual se ha calibrado solo en regular.
 
-## Reproducción
+## Reproducción histórica
+
+Usar la revisión 970bb54 para este ensayo. La [versión actual](../grade175/README.md) integra el grado ampliado.
 
 Después de [compilar 0.100](../../docs/prototype.md), ejecutar desde la raíz en el mismo entorno
 

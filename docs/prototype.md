@@ -1,6 +1,6 @@
-# Computer Postmodern Test 0.100
+# Computer Postmodern Test 0.110
 
-[Issue #6](https://github.com/a-berg/computer-postmodern/issues/6) · [Repertorio](../specimens/prototype.json) · [Láminas y mediciones](../experiments/weight/README.md)
+[Issue #6](https://github.com/a-berg/computer-postmodern/issues/6) · [Repertorio](../specimens/prototype.json) · [Láminas y mediciones](../experiments/grade175/README.md)
 
 ## Compilar desde una copia limpia
 
@@ -21,23 +21,23 @@ python scripts/proof_weight.py
 cp specimens/review.html OFL.txt sources/upstream/computer-modern/PROVENANCE.md build/weight/
 ```
 
-Abrir build/weight/review.html en Firefox junto a ComputerPostmodern-Test.ttf. La página funciona sin instalar la fuente. Arriba se fija GRAD 0 y abajo se aplica el grado elegido. La marca vertical señala el final de la palabra, ampliada al doble del cuerpo del párrafo. El control óptico convierte puntos TeX a puntos OpenType mediante 72/72,27. Se desactiva la selección óptica automática.
+Abrir build/weight/review.html en Firefox junto a ComputerPostmodern-Test.ttf. La página funciona sin instalar la fuente. La muestra fija las dos primeras filas en GRAD 0 y +140. La tercera permite explorar el intervalo completo y se abre en +175. La marca vertical señala el final de la palabra, ampliada al doble del cuerpo del párrafo. El control óptico convierte puntos TeX a puntos OpenType mediante 72/72,27. Se desactiva la selección óptica automática.
 
-El archivo build/weight/CPM.designspace enumera los 32 maestros UFO 3. Guardar una copia antes de editar. Para conservar cambios en los UFO, ejecutar `python scripts/build_weight.py --from-ufo` y repetir las validaciones. Sin esa opción se regeneran los maestros desde METAFONT. Las fuentes editables de referencia son los scripts y los parámetros del repositorio. Los productos de build/ son locales.
+El archivo build/weight/CPM.designspace enumera los 48 maestros UFO 3. Guardar una copia antes de editar. Para conservar cambios en los UFO, ejecutar `python scripts/build_weight.py --from-ufo` y repetir las validaciones. Sin esa opción se regeneran los maestros desde METAFONT. Las fuentes editables de referencia son los scripts y los parámetros del repositorio. Los productos de build/ son locales.
 
-## Verificación de la revisión 0.100
+## Verificación de la revisión 0.110
 
-Dos compilaciones, una desde un árbol sin productos previos y otra en el directorio de trabajo, y la recompilación desde UFO produjeron el mismo SHA-256 en el entorno indicado. Se reutilizaron dependencias instaladas. No se comprobó la instalación en otro sistema.
+La compilación desde METAFONT y la recompilación desde UFO produjeron el mismo SHA-256 en el entorno indicado. Se reutilizaron dependencias instaladas. No se comprobó la instalación en otro sistema.
 
 ```
-5144718eee28b7ba48f740740d341333a8c05e5cf0b53b772c0ece75e3486c2c
+54f23df704b4cd80962deb3c22736b8d089e26af7767471da8553110bceb37b1
 ```
 
-- TrueType variable, 4000 unidades por em, 46 caracteres y .notdef. opsz de 4,98132 a 17,21544 con origen 9,96264, wght de 400 a 700 y GRAD de 0 a 25. Los dos últimos parten del mínimo.
+- TrueType variable, 4000 unidades por em, 46 caracteres y .notdef. opsz de 4,98132 a 17,21544 con origen 9,96264, wght de 400 a 700 y GRAD de 0 a 175. Los dos últimos parten del mínimo.
 - check_prototype.py comprueba tablas, nombres, cobertura, rangos y sumas de comprobación. FreeType produjo tinta para los 45 caracteres visibles tanto en la variable como en las instancias estáticas en 27 posiciones. La prueba detecta glifos vacíos, sin exigir igualdad de píxeles.
-- check_weight.py verificó los 32 maestros y [240 posiciones](../experiments/weight/results.json). En cada combinación de peso y diseño óptico, los tres grados conservaron avances, posiciones con kerning y composición en cajas de 12, 24 y 36 em. En Firefox 157.0 a 10 pt TeX, peso 400 y cuerpo ampliado de 36 pt, la palabra midió 375,20 px a ambos extremos de grado.
-- Las superposiciones de [cmr10](../experiments/weight/cmr10.png) y [cmb10](../experiments/weight/cmb10.png) conservan los remates de H y los ojos de la g. Las diferencias de borde son pequeñas. El mínimo de coincidencia de tinta por glifo a 10 pt es 97,80 % y 98,40 % respectivamente. Las imágenes y JSON regenerados coinciden byte a byte con los del ensayo de peso.
-- Revisar especialmente la apertura de e en la [negrita pequeña](../experiments/weight/weight-grade-5.png) y los filetes a [17,28 pt](../experiments/weight/weight-grade-17.28.png). Solo la negrita de 10 pt procede directamente de cmb10. Las otras siete extrapolan ese cambio de peso. GRAD es experimental. Sin hinting, ligaduras ni pruebas en papel. Pendiente de valoración del autor.
+- check_weight.py verificó los 48 maestros y [560 posiciones](../experiments/grade175/results.json). En cada combinación de peso y diseño óptico, los siete grados conservaron avances, posiciones con kerning y composición en cajas de 12, 24 y 36 em. En Firefox 157.0 a 10 pt TeX, peso 400 y cuerpo ampliado de 36 pt, la palabra midió 375,20 px en 0, +140 y +175.
+- Las superposiciones de [cmr10](../experiments/weight/cmr10.png) y [cmb10](../experiments/weight/cmb10.png) conservan los remates de H y los ojos de la g. Las diferencias de borde son pequeñas. El mínimo de coincidencia de tinta por glifo a 10 pt es 97,80 % y 98,40 % respectivamente.
+- Revisar especialmente la apertura de e en la [negrita pequeña](../experiments/weight/weight-grade-5.png) y los filetes a [17,28 pt](../experiments/weight/weight-grade-17.28.png). Solo la negrita de 10 pt procede directamente de cmb10. Las otras siete extrapolan ese cambio de peso. GRAD es experimental. Sin hinting, ligaduras ni pruebas en papel. Ver [límites de composición y muestras actuales](../experiments/grade175/README.md).
 
 ## Atribución y alcance
 
