@@ -1,89 +1,80 @@
-# Repertorio y pruebas del prototipo
+# Prototype repertoire and test plan
 
-Preparación de la [issue #2](https://github.com/a-berg/computer-postmodern/issues/2), a partir del [inventario de CM](cm-inventory.md). El [informe de opsz](../experiments/opsz/README.md) recoge las pruebas ópticas ejecutadas y las muestras a tamaño de lectura.
+[Issue #2](https://github.com/a-berg/computer-postmodern/issues/2) builds on the [CM inventory](cm-inventory.md). The [optical size report](../experiments/opsz/README.md) includes tests and reading-size specimens.
 
-## Repertorio inicial
+## Initial repertoire
 
-El archivo [specimens/prototype.json](../specimens/prototype.json) define los caracteres y textos reproducibles. Incluye mayúsculas `HIOAVWTY`, minúsculas `abefgilmnoprstuvxy`, las diez cifras, espacio y los signos `.,:;!?()-`. La fuente necesitará además un glifo `.notdef`.
+[specimens/prototype.json](../specimens/prototype.json) defines the repeatable test strings and **46 Unicode characters**. These include uppercase `HIOAVWTY`, lowercase `abefgilmnoprstuvxy`, ten digits, space and `.,:;!?()-`. The font also needs a `.notdef` glyph.
 
-| Selección | Motivo |
+| Selection | Purpose |
 | --- | --- |
-| H, I, l, i, n, m | Astas, remates, puntos y ritmo de espaciado. |
-| O, o, e, a | Curvas, overshoot, aperturas y casos donde el grosor puede alterar el avance. |
-| b, g, p, y | Ascendentes, descendentes, ojos, enlaces y equilibrio vertical. |
-| A, V, W, T, Y, v, x | Diagonales, vértices, cruces y pares de espaciado. |
-| f, r, s, t, u | Terminales, barras, hombros y cambios locales de grosor. |
-| 0–9 y puntuación | Figuras, puntos, comas, signos altos y paréntesis. |
+| H, I, l, i, n, m | Stems, serifs, dots and spacing rhythm |
+| O, o, e, a | Curves, overshoot, apertures and thickness-dependent advances |
+| b, g, p, y | Ascenders, descenders, counters, links and vertical balance |
+| A, V, W, T, Y, v, x | Diagonals, vertices, crossings and kerning pairs |
+| f, r, s, t, u | Terminals, bars, shoulders and local thickness |
+| 0–9 and punctuation | Figures, dots, commas, tall marks and parentheses |
 
-Son entradas Unicode del futuro prototipo, no una copia del mapa de caracteres TeX. El espacio se construirá con el avance de espacio definido por el controlador; no se asumirá que el slot 32 de CM contiene el glifo Unicode esperado. Tampoco se inferirá el mapa completo de caracteres desde su posición en los originales.
+Map characters explicitly. TeX slot numbers do not establish Unicode values. Construct space from the driver's space advance rather than assuming slot 32. Defer accents, ligature glyphs, mathematical symbols and the remaining alphabet. Use `ff`, `fi`, `fl`, `ffi` and `ffl` as collision checks with ligatures disabled. cmr5 has a different f-ligature repertoire from the other designs.
 
-Se posponen acentos, ligaduras como glifos, símbolos matemáticos y el resto del alfabeto. Las secuencias `ff`, `fi`, `fl`, `ffi` y `ffl` pueden aparecer como controles de colisión, con sustituciones de ligaduras desactivadas. `cmr5` no ofrece el mismo conjunto de ligaduras f que los otros diseños: las comparaciones de este hito deben controlar esa diferencia.
+## Equal-size specimen
 
-## Espécimen inicial a igual cuerpo
+[optical-sizes-32pt.pdf](../specimens/reference/optical-sizes-32pt.pdf) sets “Hamburgerfontsiv” in cmr5, cmr6, cmr7, cmr8, cmr9, cmr10, cmr12 and cmr17 at **32 TeX pt**. The word motivated including b. This sheet isolates optical design. Separate tests compare the variable font and assess reading sizes.
 
-La hoja [optical-sizes-32pt.pdf](../specimens/reference/optical-sizes-32pt.pdf) muestra `cmr5`, `cmr6`, `cmr7`, `cmr8`, `cmr9`, `cmr10`, `cmr12` y `cmr17`, todos a **32 pt TeX**, usando «Hamburgerfontsiv». El repertorio reducido incorpora ahora la `b`: **46 caracteres**. Es una comparación de diseños ópticos a igual tamaño de salida; aún no compara CM con una fuente variable propia ni sustituye las pruebas al cuerpo de lectura.
-
-La plantilla [optical-sizes.tex](../specimens/optical-sizes.tex) es plain TeX: usa `\nopagenumbers` y `\bye`, sin `\begin{document}` ni `\end{document}`. El script genera la configuración y las fuentes auxiliares necesarias. No se ejecuta la plantilla por separado.
+The [plain TeX template](../specimens/optical-sizes.tex) uses `\nopagenumbers` and `\bye` without LaTeX document wrappers. Run the script to supply its configuration and auxiliary fonts.
 
 ```sh
 python3 scripts/build_optical_specimen.py
 python3 scripts/build_optical_specimen.py --text 'HHOOnnoo 0123456789' --size 24
 ```
 
-La salida por defecto es `build/specimens/optical-sizes.pdf`, con un JSON de trazabilidad. `--output` permite elegir otra ruta. La hoja A4 admite cuerpos hasta 48 pt y rechaza textos que excedan su anchura; para secuencias largas, reducir cuerpo o longitud. El texto acepta letras latinas sin acentos, cifras, espacios y la puntuación básica indicada en `--help`; no acepta comandos TeX. Una secuencia alternativa puede estar cubierta por CM original aunque aún no forme parte del repertorio reducido.
+The default output is `build/specimens/optical-sizes.pdf` with a JSON record. Use `--output` to change the path. The A4 sheet accepts up to 48 pt and rejects overlong lines. Shorten the sample or reduce the size. Input accepts unaccented Latin letters, digits, spaces and the punctuation listed by `--help`. TeX commands are excluded. Alternative samples may exceed the prototype’s coverage.
 
-Requiere Python 3, METAFONT (`mf`), `gftopk` y `pdftex` del entorno TeX. No requiere instalar paquetes Python adicionales. Se compilan los ocho originales con correcciones neutras (`blacker=0`, `fillin=0`, `o_correction=1`) a 1200 ppp de salida. Los resultados GF se convierten en PK, y pdfTeX los incrusta como Type 3 con nombres auxiliares propios; las etiquetas y títulos pueden usar las fuentes del sistema TeX. Se verifica la carga de los originales y de cada PK para impedir que el espécimen se sustituya silenciosamente por versiones Type 1 instaladas.
+Use Python 3, `mf`, `gftopk` and `pdftex`. No additional Python packages are needed. Compile the eight originals at 1200 dpi with `blacker=0`, `fillin=0` and `o_correction=1`. Convert GF to PK for embedding as Type 3 under distinct names. Headings and labels may use system TeX fonts. The script checks source and PK loading to detect silent Type 1 substitution.
 
-El [JSON de la hoja de referencia](../specimens/reference/optical-sizes-32pt.json) conserva texto, cuerpo, tamaños originales, hashes, resolución y versiones. Son bitmaps de referencia de alta resolución; no son los contornos de la futura fuente OpenType. Se mantienen los originales METAFONT intactos. Las ligaduras y el kerning de esta hoja son los propios de cada diseño CM, algo que debe controlarse al usar secuencias alternativas con ligaduras.
+The [reference JSON](../specimens/reference/optical-sizes-32pt.json) records text, output size, original design sizes, hashes, resolution and versions. These high-resolution reference bitmaps preserve each CM design’s kerning and ligatures. Account for those differences in alternative strings. The original MF files remain unchanged.
 
-## Muestras a preparar
+## Specimens
 
-1. **Forma a igual escala:** mostrar cada glifo original y su equivalente del prototipo al mismo cuerpo de diseño normalizado, alineados por línea base. Superponer o yuxtaponer con escala y transformación documentadas. Permite revisar proporciones, remates y curvas sin confundirlas con el cambio de cuerpo.
-2. **Lectura al cuerpo correspondiente:** filas y bloques a cuerpos ópticos originales. Empezar por `cmr5`, `cmr10` y `cmr17` a sus cuerpos declarados; añadir 6, 7, 8, 9 y 12 como controles intermedios. Documentar la conversión entre punto TeX y punto de la aplicación.
-3. **Peso a 10 pt:** comparar regular y B, con BX como referencia auxiliar de anchura. No comprimir BX para convertirla en B.
-4. **Grado a composición fija:** repetir exactamente los mismos textos a varias posiciones de grado, con `opsz` y `wght` fijos y cajas del mismo ancho. Deben conservarse posiciones y saltos de línea mientras cambia la densidad.
+1. **Equal scale.** Align original and prototype glyphs on a common baseline at normalized design size. Document scale and transforms for overlays or adjacent samples. Inspect proportions, serifs and curves.
+2. **Reading size.** Set rows and blocks at the declared sizes of cmr5, cmr10 and cmr17, then add 6, 7, 8, 9 and 12. Document the TeX-to-application point conversion.
+3. **Weight at 10 pt.** Compare regular and B. Use BX as an independent width reference without compressing it.
+4. **Fixed layout.** Repeat identical text in equal-width boxes across grades at fixed optical size and weight. Positions and line breaks must remain unchanged.
 
-Las comparaciones de forma usarán una representación de referencia sin corrección de dispositivo y declararán la resolución utilizada. Las pruebas de lectura se revisarán en pantalla y en una muestra imprimible cuando exista un contorno adecuado. Se registrará el motor, resolución o escala, unidades, tamaño, ejes y opciones de composición.
+For shape comparisons use neutral device corrections and state the resolution. Review reading samples on screen and in print when suitable outlines exist. Record the engine, resolution or scale, units, size, axes and shaping options.
 
-## Matriz de ejes
+## Axis sampling
 
-Los rangos reales quedan pendientes del experimento. Cuando existan maestros, muestrear para cada eje mínimo, máximo, valor por defecto y puntos interiores a mitad de camino entre el valor por defecto y cada extremo existente. No son valores de usuario asignados por adelantado. Si el valor por defecto coincide con un extremo, no se inventará una mitad en un tramo vacío.
+For each axis sample both limits, the default and the midpoint of each nonempty interval between the default and an endpoint. Determine ranges experimentally. Use regular weight 400 and a neutral grade of 0 following the Google Fonts registry.
 
-- Ejes aislados: variar uno manteniendo los otros en su valor por defecto.
-- Interacciones: recorrer el producto cartesiano de esas posiciones en los tres ejes para métricas y validez de contornos.
-- Revisión visual: incluir todas las esquinas del espacio, centro y filas de transición; ampliar alrededor de cualquier defecto detectado.
-- Referencias ópticas originales: incluir sus posiciones explícitas aunque no coincidan con los puntos anteriores, una vez acordado el mapeo de `opsz`.
+- Vary each axis separately with the others at default.
+- Check metrics and outlines across the Cartesian product of sample positions.
+- Review all corners, the center and transition rows visually. Increase sampling around defects.
+- Include every mapped CM optical reference even when it falls outside the regular sampling grid.
 
-La referencia regular deberá respetar el valor `wght=400` de la especificación. Se propone `GRAD=0` como origen neutro según el registro de Google Fonts; los extremos y la relación numérica con los parámetros de CM siguen abiertos.
+## Acceptance criteria
 
-## Criterios de aceptación
-
-| Área | Comprobación y criterio |
+| Area | Check |
 | --- | --- |
-| Cobertura | Todos los caracteres declarados se resuelven sin `.notdef`; las ligaduras están desactivadas para las comparaciones iniciales. |
-| Compilación | Se puede reconstruir el resultado desde un checkout limpio con los comandos y versiones documentados. |
-| Estructura | Maestros compatibles, contornos cerrados y ausencia de errores de compilación o validación. Revisar cambios de orientación, curvas degeneradas e intersecciones indeseadas; no rechazar automáticamente solapes intencionales del método elegido. |
-| Fidelidad de métricas | Comparar instancias ancla con el original correspondiente, normalizando ambos por su cuerpo de diseño. Objetivo inicial: diferencia de avance no superior a 1 unidad por 1000; justificar y documentar cualquier ajuste deliberado. Esta tolerancia se revisará solo si la cuantización de la referencia exige un método más preciso. |
-| Fidelidad de forma | Mantener proporciones, contraste y carácter de los originales en las anclas. No exigir igualdad de píxeles entre rasterizadores distintos. Cualquier desviación de reconstrucción debe mostrarse y evaluarse antes de ampliar el repertorio. |
-| opsz | La variación óptica debe concordar con los originales a sus cuerpos y ser continua en posiciones intermedias, sin saltos visibles ni cierres de contraformas. |
-| wght | Progresión visual coherente de peso, con contraformas y remates funcionales. Ajustar avances y espaciado al diseño de cada peso y contrastarlos con las referencias originales; no imponer avances constantes entre pesos. |
-| GRAD: avance | Para cada pareja fija `(opsz, wght)`, conservar exactamente los avances de todos los glifos al instanciar con el mismo redondeo. Si se comparan datos sin redondear, tolerar solo error numérico de hasta `1e-6 em`; no usar la tolerancia de fidelidad a CM para permitir cambios de grado. |
-| GRAD: composición | Con el mismo motor y opciones, comprobar la misma secuencia de glifos, avances y offsets con kerning activado y ligaduras desactivadas. La suma de los avances de la secuencia completa, incluidos los ajustes de kerning, debe ser idéntica entre grados para una pareja fija `(opsz, wght)` y el mismo cuerpo. Los saltos de línea y páginas de muestras idénticas deben coincidir. Revisar también ausencia de colisiones y márgenes visualmente aceptables. |
-| Combinaciones | Revisar las pruebas anteriores en todo el muestreo definido, no solo en los maestros. Los defectos limitan el rango o requieren corregir el diseño antes de darlo por válido. |
+| Coverage | All declared characters resolve without .notdef. Disable ligatures for initial comparisons. |
+| Build | Rebuild from a clean checkout with documented commands and versions. |
+| Structure | Require compatible masters, closed outlines and successful compilation and validation. Inspect winding changes, degenerate curves and unintended intersections. Allow intentional overlaps where appropriate. |
+| Metrics | Normalize each anchor and its original by design size. Target an advance difference of at most 1 per 1000. Document intentional adjustments. Revisit this tolerance only if reference quantization requires greater precision. |
+| Shape | Preserve proportions, contrast and character at anchors. Different rasterizers can produce different pixels. Show and assess reconstruction errors before expanding coverage. |
+| opsz | Match original sizes and interpolate continuously without visible jumps or closed counters. |
+| wght | Maintain coherent progression, counters and serifs. Check each weight’s own advances and spacing against CM. |
+| GRAD advances | At each fixed optical size and weight require exact equality for every glyph under identical rounding. Allow only computational error up to `1e-6 em` in unrounded data. The CM fidelity tolerance does not apply here. |
+| GRAD layout | Use identical engines and settings with kerning on and ligatures off. Compare glyph IDs, advances and offsets. Total advance including kerning must be identical at fixed size, weight and optical size. Check line and page breaks, collisions and visual sidebearings. |
+| Combinations | Apply checks throughout the sample grid. Correct defects or limit the range before acceptance. |
 
-El cierre del hito de integración exige revisión visual con el usuario. La preparación de estos criterios no equivale a aceptar una fuente que todavía no existe.
+Integration requires visual review with the project author. Defining criteria alone does not establish acceptance.
 
-## Estado de esta preparación
+## Evidence
 
-- Repertorio de 46 caracteres y textos definidos en un archivo de datos.
-- Primera hoja de comparación óptica a cuerpo fijo generada desde los ocho originales y revisada visualmente.
-- Referencias, matriz y criterios de aceptación definidos.
-- Métricas de los originales medidas en el inventario.
-- [Prueba de contornos realizada](contour-experiment.md): comparación de cinco glifos en cuatro diseños y reconstrucción compatible de la o.
-- Comprobado el repertorio sobre la romana variable de un eje. El [ensayo de peso y grado](../experiments/weight/README.md) amplía las pruebas a tres ejes. Queda la revisión de integración.
+The inventory covers original metrics. The equal-size sheet was generated and reviewed for all eight designs. The [outline experiment](contour-experiment.md) examined five glyphs across four designs and reconstructed a compatible o. The optical prototype covered the repertoire before the [weight and grade study](../experiments/weight/README.md) extended testing to three axes. See the [integration report](prototype.md) for results and limitations.
 
-## Referencias de los ejes
+## Axis references
 
-- [OpenType: opsz](https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_opsz).
-- [OpenType: wght](https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_wght).
-- [Google Fonts Axis Registry: GRAD](https://github.com/google/fonts/blob/main/axisregistry/Lib/axisregistry/data/grade.textproto).
+- [OpenType optical size](https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_opsz)
+- [OpenType weight](https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_wght)
+- [Google Fonts Axis Registry grade](https://github.com/google/fonts/blob/main/axisregistry/Lib/axisregistry/data/grade.textproto)

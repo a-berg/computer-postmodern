@@ -1,41 +1,31 @@
-# Roadmap de Computer Postmodern
+# Computer Postmodern roadmap
 
-## Primer hito: prototipo variable de romana
+## Milestone 1 · Variable Roman prototype
 
-[Hito en GitHub: Prototipo variable de romana](https://github.com/a-berg/computer-postmodern/milestone/1).
+[GitHub milestone](https://github.com/a-berg/computer-postmodern/milestone/1) · [Accepted prototype](docs/prototype.md)
 
-El resultado esperado es una fuente variable de prueba con un repertorio reducido de romana que demuestre el funcionamiento coherente de `opsz`, `GRAD` y `wght`, por separado y combinados, siguiendo Computer Modern original. No se fija una fecha de entrega.
+The first milestone tests how optical size, weight and grade work individually and together in a small Roman character set based on the original Computer Modern. There is no fixed deadline.
 
-## Unidades de trabajo
-
-| Issue | Resultado | Dependencias |
+| Issue | Deliverable | Dependencies |
 | --- | --- | --- |
-| [#1 — Inventariar parámetros y diseños originales de CM](https://github.com/a-berg/computer-postmodern/issues/1) | Relación entre archivos, parámetros, cuerpos ópticos, peso y grado. | Punto de partida. |
-| [#2 — Definir repertorio y pruebas](https://github.com/a-berg/computer-postmodern/issues/2) | Glifos, textos, muestras y criterios de aceptación. | Se apoya en #1; puede comenzar mientras avanza el inventario. |
-| [#3 — Validar METAFONT a contornos interpolables](https://github.com/a-berg/computer-postmodern/issues/3) | Método elegido y prueba reducida reproducible. | #1 y selección inicial de #2. |
-| [#4 — Construir opsz](https://github.com/a-berg/computer-postmodern/issues/4) | Variación óptica contrastada con los cuerpos originales. | #3 y criterios de #2. |
-| [#5 — Construir wght y GRAD](https://github.com/a-berg/computer-postmodern/issues/5) | Peso y grado diferenciados; grado con avances constantes. | #3 y criterios de #2; coordinación con #4. |
-| [#6 — Integrar y validar](https://github.com/a-berg/computer-postmodern/issues/6) | Prototipo de tres ejes, compilación reproducible y revisión visual. | Resultados de #1–#5. |
+| [#1 · Inventory CM designs](https://github.com/a-berg/computer-postmodern/issues/1) | Map parameters to optical sizes, weight and grade. | Starting point |
+| [#2 · Define the repertoire and tests](https://github.com/a-berg/computer-postmodern/issues/2) | Glyphs, texts, specimens and acceptance criteria. | Can begin alongside #1 |
+| [#3 · Test outline reconstruction](https://github.com/a-berg/computer-postmodern/issues/3) | Choose a method and demonstrate interpolation on a small sample. | #1 and initial selection from #2 |
+| [#4 · Build opsz](https://github.com/a-berg/computer-postmodern/issues/4) | Check optical variation against original sizes. | #3 and criteria from #2 |
+| [#5 · Build wght and GRAD](https://github.com/a-berg/computer-postmodern/issues/5) | Distinguish weight from grade and preserve advances across grades. | #2 and #3, coordinated with #4 |
+| [#6 · Integrate and validate](https://github.com/a-berg/computer-postmodern/issues/6) | Three-axis prototype, reproducible build and visual review. | #1–5 |
 
-## Criterios del hito
+## Acceptance criteria
 
-- `opsz` recupera los cambios de diseño de CM según el cuerpo, con transiciones coherentes.
-- `wght` ofrece una progresión de peso que conserva el carácter de CM, con avances y espaciado ajustados a cada peso.
-- `GRAD` ajusta la densidad conservando exactamente la longitud de composición de una misma secuencia a `opsz`, `wght` y cuerpo fijos, incluidos el kerning y los demás ajustes de avance; conserva también los saltos de línea en cajas iguales.
-- Los tres ejes se prueban en posiciones intermedias, extremos y combinaciones.
-- Las fuentes editables, instrucciones de compilación y muestras permiten reproducir y revisar el resultado.
-- Las atribuciones y condiciones de los materiales utilizados quedan documentadas antes de distribuir el prototipo.
+- Optical size recovers CM’s size-specific design changes with coherent transitions.
+- Weight progresses in the style of CM, with advances and spacing tailored to each weight.
+- Grade preserves the exact length of any given sequence at fixed optical size, weight and type size, including kerning and all advance adjustments. Equal boxes must retain the same line breaks.
+- Tests cover intermediate positions, extremes and combinations across all axes.
+- Editable sources, build instructions and specimens support independent reproduction and review.
+- Document attribution and applicable terms before distribution.
 
-Los rangos, maestros, herramientas y tolerancias se decidirán a partir de las primeras pruebas. No se da por hecho que la conversión automática de METAFONT resuelva la compatibilidad de los contornos.
+## Workflow and scope
 
-## Forma de trabajo
+GitHub issues track progress and link to technical decisions in the repository. This roadmap records scope and dependencies. Experiments inform ranges, master selection, tools and tolerances. Automatic METAFONT conversion needs explicit compatibility checks. Work can be split into smaller issues as needed. Closing the milestone requires specimen review with the project author.
 
-Las issues son la fuente de verdad del estado de cada unidad. Cada una recoge objetivo, resultado esperado y criterios de cierre. Este documento mantiene el alcance y las dependencias; no duplica porcentajes de avance ni listas de tareas.
-
-Se empezará por #1 y la definición inicial de #2. La issue #5 podrá dividirse en peso y grado si el método lo aconseja. Las decisiones técnicas relevantes se documentarán en el repositorio y se enlazarán desde su issue. El cierre del hito requiere revisar las muestras con el usuario.
-
-## Alcance posterior
-
-La ampliación de caracteres e idiomas, itálicas, matemáticas OpenType, sans serif y monoespaciada se planificará tras validar el prototipo. No se abren issues para esas fases todavía.
-
-La base de trabajo es CM original. LM, NCM y MLModern quedan como referencias visuales opcionales; incorporar archivos, código o contornos suyos requiere revisar en ese momento sus licencias concretas.
+Plan broader character and language support, italics, OpenType math, sans serif and monospaced designs after validating the prototype. The original CM remains the primary source. Any reuse of LM, NCM or MLModern beyond visual reference requires checking the specific licenses first.

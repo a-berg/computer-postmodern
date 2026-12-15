@@ -1,27 +1,27 @@
-# Romana variable de Computer Postmodern · opsz
+# Computer Postmodern variable Roman · optical size
 
-![Hamburgerfontsiv al mismo cuerpo en las ocho instancias](optical-word.png)
+![Hamburgerfontsiv at equal size across eight instances](optical-word.png)
 
-Prototipo de investigación de la [issue 4](https://github.com/a-berg/computer-postmodern/issues/4). Contiene los 46 caracteres de [la selección](../../specimens/prototype.json) y .notdef. Las etiquetas de la imagen indican el diseño TeX. Todas las filas usan la misma escala de 105 píxeles por em.
+The [issue #4](https://github.com/a-berg/computer-postmodern/issues/4) prototype includes the [46 selected characters](../../specimens/prototype.json) and .notdef. Labels indicate the TeX design. Each row uses 105 pixels per em.
 
-## Decisión de diseño
+## Design choices
 
-Conservamos los ocho originales como maestros de interpolación lineal por tramos. El [ensayo de tres maestros](../optical-o/README.md) daba a la o de 8 pt unas 41 unidades extra por mil. Elegimos cmr10 por defecto porque es la referencia regular común al estudio de peso. Limitamos los extremos a los diseños disponibles para evitar extrapolaciones. Cada instancia Roman lleva el cuerpo TeX en el nombre. Para mantener el tamaño físico en aplicaciones de 72 puntos por pulgada usamos `opsz = cuerpo TeX × 72 / 72,27`. El valor de cmr17 es 17,28 pt TeX.
+Keep all eight originals as anchors for piecewise linear interpolation. The [three-master pilot](../optical-o/README.md) added about 41 per 1000 to the advance of o at 8 pt. The default cmr10 also anchors the weight study. The endpoints match available designs to avoid extrapolation. Roman instance names include the TeX size. To preserve physical size in applications using 72 points per inch, use `opsz = TeX size × 72 / 72.27`. The cmr17 design size is 17.28 TeX pt.
 
-| Instancia | opsz | Superposición mediana | Mínima | Pruebas |
+| Instance | opsz | Median IoU | Minimum | Proofs |
 |---|---:|---:|---:|---|
-| Roman 5 | 4,98132 | 99,09 % | 97,29 % | [Forma](compare-5.png) · [Lectura](reading-5.png) |
-| Roman 6 | 5,97758 | 99,09 % | 98,25 % | [Forma](compare-6.png) · [Lectura](reading-6.png) |
-| Roman 7 | 6,97385 | 98,84 % | 96,73 % | [Forma](compare-7.png) · [Lectura](reading-7.png) |
-| Roman 8 | 7,97011 | 99,16 % | 97,50 % | [Forma](compare-8.png) · [Lectura](reading-8.png) |
-| Roman 9 | 8,96638 | 98,95 % | 97,25 % | [Forma](compare-9.png) · [Lectura](reading-9.png) |
-| **Roman 10** | **9,96264** | 99,00 % | 97,80 % | [Forma](compare-10.png) · [Lectura](reading-10.png) |
-| Roman 12 | 11,95517 | 99,01 % | 97,62 % | [Forma](compare-12.png) · [Lectura](reading-12.png) |
-| Roman 17.28 | 17,21544 | 98,74 % | 97,74 % | [Forma](compare-17.28.png) · [Lectura](reading-17.28.png) |
+| Roman 5 | 4.98132 | 99.09% | 97.29% | [Shape](compare-5.png) · [Reading](reading-5.png) |
+| Roman 6 | 5.97758 | 99.09% | 98.25% | [Shape](compare-6.png) · [Reading](reading-6.png) |
+| Roman 7 | 6.97385 | 98.84% | 96.73% | [Shape](compare-7.png) · [Reading](reading-7.png) |
+| Roman 8 | 7.97011 | 99.16% | 97.50% | [Shape](compare-8.png) · [Reading](reading-8.png) |
+| Roman 9 | 8.96638 | 98.95% | 97.25% | [Shape](compare-9.png) · [Reading](reading-9.png) |
+| **Roman 10** | **9.96264** | 99.00% | 97.80% | [Shape](compare-10.png) · [Reading](reading-10.png) |
+| Roman 12 | 11.95517 | 99.01% | 97.62% | [Shape](compare-12.png) · [Reading](reading-12.png) |
+| Roman 17.28 | 17.21544 | 98.74% | 97.74% | [Shape](compare-17.28.png) · [Reading](reading-17.28.png) |
 
-## Reproducción
+## Reproduction
 
-Probado en Linux con Python 3.14, METAFONT 2.71828182 (TeX Live 2026), Potrace 1.16 y Cairo. Instalar también las cabeceras de desarrollo de Cairo y pkg-config si se compila pycairo. Desde la raíz del repositorio en un entorno Python aislado ejecutar
+Tested on Linux with Python 3.14, METAFONT 2.71828182 (TeX Live 2026), Potrace 1.16 and Cairo. Building pycairo also requires Cairo development headers and pkg-config. Run from the repository root in an isolated Python environment.
 
 ```sh
 (cd sources/upstream/computer-modern && sha256sum -c SHA256SUMS)
@@ -31,14 +31,14 @@ python3 scripts/check_opsz.py
 PYTHONPATH=scripts python3 -m unittest discover -s tests -v
 ```
 
-En `build/opsz/` quedan ocho UFO 3 editables, CPM.designspace, ComputerPostmodern-Optical.ttf y las pruebas en proofs/. La compilación regenera los UFO, así que hay que copiar los archivos antes de editarlos manualmente. El binario es experimental, sin hinting, con un único eje. Conservamos las muestras y las mediciones en Git. Los originales son de D. E. Knuth y los derivados llevan nombres propios. Se mantienen los [avisos de procedencia](../../sources/upstream/computer-modern/PROVENANCE.md) y el [criterio de atribución del experimento](../contours/NOTICE.md).
+The output in `build/opsz/` includes eight editable UFO 3 masters, CPM.designspace, ComputerPostmodern-Optical.ttf and specimens in proofs/. Copy masters before editing because the build regenerates them. This experimental single-axis binary has no hinting. Git tracks proofs and measurements. The original designs are by D. E. Knuth. Derivatives have distinct names and retain the [source notices](../../sources/upstream/computer-modern/PROVENANCE.md) and [experimental attribution](../contours/NOTICE.md).
 
-## Método y revisión
+## Method and review
 
-1. METAFONT neutro produce mapas GF a 2048 píxeles por em y métricas TFM. Para este subconjunto los 45 caracteres con tinta coinciden con sus posiciones en CM, como se comprueba en las hojas. El espacio usa SPACE. Potrace extrae los contornos. Se descartan residuos de área inferior o igual a 2 unidades cuadradas sobre 1000, presentes en la y.
-2. Ordenamos los anillos por área y los dos puntos por altura. Una correlación circular alinea posición y tangentes. Emparejamos en orden cíclico los giros pronunciados con los de cmr10 y subdividimos simultáneamente las curvas según el peor ajuste de los ocho maestros. Se ajustan cuadráticas directamente para TrueType y se conservan rectas cuando basta con ellas. La tolerancia objetivo de ajuste es 0,55 por mil. No se garantiza ese error respecto a MF.
-3. En la primera revisión ampliada algunos remates de H y n acababan en punta entre maestros. La correspondencia cíclica sustituyó a la búsqueda local de esquinas. La H pasó de 190 a 154 puntos y la n de 105 a 96. La prueba de regresión cuenta 20 y 12 giros fuertes respectivamente. Los [primeros 15 glifos](transition-0.png), [segundo grupo](transition-1.png) y [último grupo](transition-2.png) muestran todas las anclas y los siete puntos medios a escala fija. En la revisión se conservan los extremos planos, los hombros de m y n, el ojo de e, el enlace de g y la apertura de a. Las diagonales y las contraformas estrechas de A y 4 mantienen su continuidad. Persisten pequeñas irregularidades propias del trazado a gran ampliación.
-4. FontTools comprueba compatibilidad entre UFO. Tras reabrir el TTF se revisan 58 posiciones, incluidas las mitades entre el valor por defecto y los extremos. Se comprueban cierres, sentido, área mínima, segmentos con extremos coincidentes y número de anillos tras simplificar. No aparecieron fallos. El muestreo no demuestra ausencia de defectos en cada coordenada continua.
-5. [Mediciones](audit.json) en unidades de fuente (4000 por em). HarfBuzz 15.0.0 con kern activo y liga/clig desactivados verifica 368 avances y 16 200 pares entre glifos con tinta frente a TFM. El error máximo por mil fue 0,165 en avance y 0,123 en kerning, redondeando hacia arriba. Las instancias con nombre también se comprobaron en FreeType mediante Pillow. Para reproducirlas con Pillow es preferible set_variation_by_name, pues set_variation_by_axes truncó las coordenadas fraccionarias en la versión probada.
-6. Las 360 superposiciones usan otra ejecución de MF a 1536 píxeles por em y Cairo sin suavizado, con origen común. Negro indica tinta compartida, rojo solo MF y azul solo el prototipo. Se mide intersección sobre unión. La coma de 7 pt presenta el menor valor. Conserva el terminal y el descenso, con discrepancias de borde perceptibles al ampliar. Los dibujos pequeños son más anchos y robustos, con menor contraste. En los grandes se afinan remates y travesaños.
-7. Las hojas A4 de 300 ppp se revisaron en pantalla. Para imprimirlas usar tamaño real. Cada pareja muestra primero CM con posiciones TFM y debajo el prototipo con avances HarfBuzz, a partir de las mismas máscaras de alta resolución reducidas con Lanczos. En las secuencias minimum, AVA, To y Hamburgerfontsiv se mantiene el ritmo de los originales. Las combinaciones de f quedan muy juntas sin ligaduras. Se mantienen como controles para la integración. Falta valorar impresión física y los ejes de peso y grado en sus propias etapas.
+1. Neutral METAFONT produces GF bitmaps at 2048 ppem and TFM metrics. The sheets confirm matching CM slots for the 45 visible characters in this subset. Space uses SPACE. Potrace extracts contours. Discard fragments of at most two square units on a 1000-unit scale, observed in y.
+2. Sort rings by area and the dots of the colon by height. Circular correlation aligns positions and tangents. Match sharp turns cyclically to cmr10 and subdivide curves jointly according to the worst fit across eight masters. Fit TrueType quadratics directly, retaining straight lines where sufficient. The fitting target of 0.55 per 1000 does not bound error against MF.
+3. Enlarged inspection initially revealed pointed serifs between masters in H and n. Cyclic correspondence replaced local corner searches. H dropped from 190 to 154 points and n from 105 to 96. Regression checks count 20 and 12 sharp turns respectively. The [first 15 glyphs](transition-0.png), [second group](transition-1.png) and [last group](transition-2.png) show all anchors and seven midpoints at fixed scale. Flat ends, m and n shoulders, the eye of e, the g link and the opening of a survive interpolation. Diagonals and narrow counters in A and 4 stay continuous. Minor tracing irregularities remain at high magnification.
+4. FontTools checks UFO compatibility. Reopen the TTF and inspect 58 positions including midpoints from default to each limit. Closure, winding, minimum area, coincident segment endpoints and ring counts after simplification all passed. Finite sampling cannot exclude every defect.
+5. [Measurements](audit.json) use 4000 UPM. HarfBuzz 15.0.0 with kern enabled and liga/clig disabled compared 368 advances and 16,200 visible pairs with TFM. Maximum errors per 1000 rounded upward were 0.165 for advance and 0.123 for kerning. FreeType via Pillow also checked named instances. Prefer `set_variation_by_name` because `set_variation_by_axes` truncated fractional coordinates in the tested version.
+6. The 360 overlays use fresh MF output at 1536 ppem and unantialiased Cairo with a common origin. Black shows shared ink, red MF only and blue prototype only. The 7 pt comma has the lowest intersection over union. Its terminal and descent survive with visible edge discrepancies under magnification. Small designs are wider, sturdier and lower in contrast. Larger designs have finer serifs and crossbars.
+7. The A4 sheets were reviewed on screen at 300 dpi. Print at actual size. Each pair shows CM with TFM positioning above the prototype with HarfBuzz advances, using high-resolution masks reduced with Lanczos. The original rhythm holds in minimum, AVA, To and Hamburgerfontsiv. Tight f combinations without ligatures remain integration checks. Physical printing, weight and grade were outside this experiment.

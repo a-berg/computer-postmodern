@@ -1,44 +1,38 @@
-# Intención de diseño
+# Original design brief
 
-## Punto de partida
+## Starting point
 
-Computer Postmodern nace de la conversación «Diseño fuentes OpenType» y de la propuesta de explorar Computer Modern como familia OpenType variable.
+Computer Postmodern began with a conversation about designing OpenType fonts and exploring Computer Modern as a variable family. The original discussion was titled “Diseño fuentes OpenType” (`chatgpt-conversation://6b0eb825-6438-83ed-a427-6dd1d9614972`).
 
-Referencia de conversación: `chatgpt-conversation://6b0eb825-6438-83ed-a427-6dd1d9614972`.
+The priority is to develop optical size, grade and weight from the original CM designs. Explore a slightly darker text texture through the original parameters and forms. Latin Modern, New Computer Modern and MLModern are optional visual references. Their files, code and outlines are outside the current scope. Review the relevant licenses if reuse becomes necessary.
 
-La prioridad acordada es desarrollar correctamente los ejes `opsz`, `GRAD` y `wght` siguiendo Computer Modern original. La preferencia por una textura de texto algo más oscura se investigará desde sus parámetros y diseños originales.
+## Design goals
 
-Latin Modern, New Computer Modern y MLModern son referencias visuales opcionales y secundarias. Incorporar sus archivos, código o contornos queda fuera del alcance actual. Si en el futuro se necesita reutilizar ese material, se revisarán entonces las licencias y obligaciones de los archivos concretos.
+- **Optical size** (`opsz`) should recover the original proportions, contrast and spacing. Compare reference instances with their CM counterparts and inspect intermediate transitions.
+- **Weight** (`wght`) should follow CM. Adjust advances and spacing together with stroke thickness and counters. Each weight can have its own metrics.
+- **Grade** (`GRAD`) should vary density at fixed advances. Check that spacing adjustments preserve text layout.
+- Evaluate Roman and italic masters separately before deciding how to package them.
 
-## Ejes prioritarios y criterios de validación
+At the start of the project, axis ranges and defaults were open questions. Test each axis alone and in combination, especially at the extremes, and check interpolation compatibility.
 
-- `opsz`: recuperar la variación de proporciones, contraste y espaciado de los diseños ópticos originales. Comparar las instancias de referencia con los cuerpos correspondientes de CM y comprobar las transiciones intermedias.
-- `wght`: desarrollar una variación de peso coherente con CM. Ajustar los avances y el espaciado junto con el grosor y las contraformas de cada peso, siguiendo CM; la familia de pesos no tendrá una restricción de avances constantes.
-- `GRAD`: ajustar la densidad manteniendo las métricas de avance para cada posición fija de los demás ejes. Comprobar que los ajustes de espaciado no introduzcan cambios de composición en los textos de prueba.
-- Romana e itálica: evaluar maestros y familias por separado antes de decidir cómo se distribuirán.
+## Grade and text layout
 
-Los tres ejes son objetivos acordados, todavía sin implementar. No se fijan aún rangos numéricos ni una instancia por defecto. Se validarán tanto por separado como combinados, prestando atención a los extremos y a la compatibilidad de interpolación.
+For the same character sequence, optical size, weight, type size and shaping options, **the total advance must be identical at every grade**, including kerning and other advance adjustments.
 
-## Invariante de composición de GRAD
+`L(text, opsz, wght, GRAD_1) = L(text, opsz, wght, GRAD_2)`
 
-Para una misma secuencia de caracteres, con `opsz`, `wght`, cuerpo y opciones de composición fijos, **la longitud de composición debe ser idéntica en cualquier posición de `GRAD`**. El grado cambia la densidad visual dentro de esa composición. La longitud incluye el efecto del kerning y del resto de ajustes de avance.
+Numerical tolerances cover computational error only. They never authorize a designed change in length. Equal-width boxes must retain the same line breaks. These constraints apply across grades within each weight.
 
-En notación compacta: `L(texto, opsz, wght, GRAD_1) = L(texto, opsz, wght, GRAD_2)`.
+## First experiment
 
-La tolerancia numérica de las pruebas solo cubre errores de cálculo; no permite una variación de longitud como decisión de diseño. Se comprobará también la conservación de saltos de línea en cajas iguales. La invariancia se exige entre grados del mismo peso; cada peso tendrá los avances que correspondan a su diseño.
+Start with a small selection of Roman letters, figures and punctuation. Compare small, text and display designs. Examine contrast, serifs, curves, counters, spacing and paragraph color. Establish outline compatibility before building the variable font. Validate the conversion method explicitly because automatic conversion can lose the parametric relationships in METAFONT.
 
-## Primer experimento propuesto
+## Questions at the outset
 
-Empezar por la romana de texto y una selección reducida de letras, cifras y signos. Comparar cuerpos pequeños, de texto y de exhibición; revisar contraste, remates, curvas, contraformas, espaciado y color de párrafo. Comprobar la compatibilidad de contornos antes de intentar una fuente variable.
+- How should we extract or reconstruct outlines and store editable sources?
+- Which masters and ranges best express the relationship between weight and grade?
+- Which characters and languages should the first version cover?
+- When should the project consider OpenType math, small caps, monospaced and sans serif designs?
+- Which third-party conditions, filenames and credits apply to future derivatives? Original contributions already use OFL 1.1.
 
-El paso de METAFONT a contornos y maestros OpenType requiere decidir un método y validar sus resultados. No se asume una conversión automática que conserve por sí sola el diseño paramétrico.
-
-## Decisiones abiertas
-
-- Método de extracción o reconstrucción de contornos y representación de fuentes editables.
-- Maestros, rangos de ejes y relación entre peso y grado.
-- Cobertura inicial de caracteres e idiomas.
-- Alcance futuro de matemáticas OpenType, versalitas, monoespaciada y sans serif.
-- Compatibilidad de las condiciones de materiales de terceros con la distribución de futuros derivados, nombres definitivos de archivos y atribuciones. La OFL 1.1 ya está adoptada para las aportaciones originales del proyecto.
-
-La primera fase se centra en validar el diseño de texto. Las matemáticas y el resto de familias quedan como posibles ampliaciones.
+The first phase focuses on text. See the [current prototype](prototype.md) for subsequent decisions.
