@@ -29,3 +29,11 @@ cp specimens/ligatures.html build/ligatures/
 ```
 
 Open build/ligatures/ligatures.html beside ComputerPostmodern-Test.ttf. The development font shares internal names with 0.110. Preview locally without installing both. The build regenerates the UFOs in build/ligatures from build/weight. Back up manual edits first.
+
+## Fidelity to the original designs
+
+Run `python scripts/compare_ligatures.py` after building. The [measurements](cm-audit.json) compare the five shaped ligatures at grade zero against a fresh neutral METAFONT run at 1536 ppem. Reconstruction used 2048 ppem. The comparison preserves origins and scale. The [overlay](cm-overlay.png) shows shared ink in black, CM alone in red and CPM alone in blue.
+
+The seven regular originals with f ligatures and cmb10 give 40 direct comparisons. Ink intersection over union ranges from 97.85% (cmr17 ffl) to 99.30%. The 97.5% regression floor leaves a small margin below the observed minimum. It does not imply pixel identity. Original cmr5 has no such ligatures. Other bold anchors and positive grades are experimental designs.
+
+All 40 shaped advances match the nearest whole font unit to the original TFM value (4000 UPM). The largest absolute rounding error is 0.409 units or less. At 6 TeX pt the compiled fi and fl advances originally exceeded the rounded TFM by one unit because the optical variation deltas accumulate rounding error. The compiler compensates in memory at both weights and all grades while retaining the source metrics in the UFOs.

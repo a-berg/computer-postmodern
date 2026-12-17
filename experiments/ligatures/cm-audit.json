@@ -1,0 +1,362 @@
+[
+  {
+    "driver": "cmr6",
+    "ligature": "ff",
+    "tfm": 2944.408416748047,
+    "advance": 2944,
+    "iou": 0.9908264096628135,
+    "xor_over_union": 0.009173590337186469,
+    "ink_area_ratio": 1.0045960807917613
+  },
+  {
+    "driver": "cmr6",
+    "ligature": "fi",
+    "tfm": 2814.777374267578,
+    "advance": 2815,
+    "iou": 0.9893814732050354,
+    "xor_over_union": 0.010618526794964568,
+    "ink_area_ratio": 1.0064592463033757
+  },
+  {
+    "driver": "cmr6",
+    "ligature": "fl",
+    "tfm": 2814.777374267578,
+    "advance": 2815,
+    "iou": 0.9883905355447722,
+    "xor_over_union": 0.011609464455227796,
+    "ink_area_ratio": 1.0072914062593004
+  },
+  {
+    "driver": "cmr6",
+    "ligature": "ffi",
+    "tfm": 4222.16796875,
+    "advance": 4222,
+    "iou": 0.986594669261922,
+    "xor_over_union": 0.013405330738078047,
+    "ink_area_ratio": 1.0062021095098352
+  },
+  {
+    "driver": "cmr6",
+    "ligature": "ffl",
+    "tfm": 4222.16796875,
+    "advance": 4222,
+    "iou": 0.9851205055812127,
+    "xor_over_union": 0.014879494418787277,
+    "ink_area_ratio": 1.0062851009471114
+  },
+  {
+    "driver": "cmr7",
+    "ligature": "ff",
+    "tfm": 2710.3347778320312,
+    "advance": 2710,
+    "iou": 0.9888565056014292,
+    "xor_over_union": 0.011143494398570737,
+    "ink_area_ratio": 0.9996362003399253
+  },
+  {
+    "driver": "cmr7",
+    "ligature": "fi",
+    "tfm": 2587.3146057128906,
+    "advance": 2587,
+    "iou": 0.9913508592238535,
+    "xor_over_union": 0.00864914077614658,
+    "ink_area_ratio": 1.0006305738221781
+  },
+  {
+    "driver": "cmr7",
+    "ligature": "fl",
+    "tfm": 2587.3146057128906,
+    "advance": 2587,
+    "iou": 0.9905863820137647,
+    "xor_over_union": 0.009413617986235284,
+    "ink_area_ratio": 1.000446840359898
+  },
+  {
+    "driver": "cmr7",
+    "ligature": "ffi",
+    "tfm": 3880.9738159179688,
+    "advance": 3881,
+    "iou": 0.9916147610921502,
+    "xor_over_union": 0.00838523890784983,
+    "ink_area_ratio": 1.0006278284421284
+  },
+  {
+    "driver": "cmr7",
+    "ligature": "ffl",
+    "tfm": 3880.9738159179688,
+    "advance": 3881,
+    "iou": 0.9919914012512802,
+    "xor_over_union": 0.008008598748719821,
+    "ink_area_ratio": 1.0003849083347929
+  },
+  {
+    "driver": "cmr8",
+    "ligature": "ff",
+    "tfm": 2479.2022705078125,
+    "advance": 2479,
+    "iou": 0.9909661733045481,
+    "xor_over_union": 0.009033826695451946,
+    "ink_area_ratio": 0.9986563745558822
+  },
+  {
+    "driver": "cmr8",
+    "ligature": "fi",
+    "tfm": 2361.14501953125,
+    "advance": 2361,
+    "iou": 0.9929572827184523,
+    "xor_over_union": 0.007042717281547715,
+    "ink_area_ratio": 1.0013042264284036
+  },
+  {
+    "driver": "cmr8",
+    "ligature": "fl",
+    "tfm": 2361.14501953125,
+    "advance": 2361,
+    "iou": 0.9924805203103299,
+    "xor_over_union": 0.007519479689670132,
+    "ink_area_ratio": 1.0015539858046776
+  },
+  {
+    "driver": "cmr8",
+    "ligature": "ffi",
+    "tfm": 3541.717529296875,
+    "advance": 3542,
+    "iou": 0.9921128534884933,
+    "xor_over_union": 0.007887146511506715,
+    "ink_area_ratio": 1.001336165001582
+  },
+  {
+    "driver": "cmr8",
+    "ligature": "ffl",
+    "tfm": 3541.717529296875,
+    "advance": 3542,
+    "iou": 0.9905711710975423,
+    "xor_over_union": 0.009428828902457647,
+    "ink_area_ratio": 0.9998012147507298
+  },
+  {
+    "driver": "cmr9",
+    "ligature": "ff",
+    "tfm": 2398.13232421875,
+    "advance": 2398,
+    "iou": 0.9850109330919655,
+    "xor_over_union": 0.0149890669080345,
+    "ink_area_ratio": 1.0094555873925501
+  },
+  {
+    "driver": "cmr9",
+    "ligature": "fi",
+    "tfm": 2283.935546875,
+    "advance": 2284,
+    "iou": 0.9855955047647974,
+    "xor_over_union": 0.014404495235202552,
+    "ink_area_ratio": 1.006930427107717
+  },
+  {
+    "driver": "cmr9",
+    "ligature": "fl",
+    "tfm": 2283.935546875,
+    "advance": 2284,
+    "iou": 0.9861025044735174,
+    "xor_over_union": 0.013897495526482527,
+    "ink_area_ratio": 1.0087250141719863
+  },
+  {
+    "driver": "cmr9",
+    "ligature": "ffi",
+    "tfm": 3425.9033203125,
+    "advance": 3426,
+    "iou": 0.9854846533884056,
+    "xor_over_union": 0.014515346611594381,
+    "ink_area_ratio": 1.0090259675274853
+  },
+  {
+    "driver": "cmr9",
+    "ligature": "ffl",
+    "tfm": 3425.9033203125,
+    "advance": 3426,
+    "iou": 0.9863477037797772,
+    "xor_over_union": 0.013652296220222813,
+    "ink_area_ratio": 1.0090527675410073
+  },
+  {
+    "driver": "cmr10",
+    "ligature": "ff",
+    "tfm": 2333.343505859375,
+    "advance": 2333,
+    "iou": 0.9881007060182148,
+    "xor_over_union": 0.011899293981785256,
+    "ink_area_ratio": 0.9977615433812234
+  },
+  {
+    "driver": "cmr10",
+    "ligature": "fi",
+    "tfm": 2222.22900390625,
+    "advance": 2222,
+    "iou": 0.9899109387719094,
+    "xor_over_union": 0.010089061228090578,
+    "ink_area_ratio": 0.9982121501310687
+  },
+  {
+    "driver": "cmr10",
+    "ligature": "fl",
+    "tfm": 2222.22900390625,
+    "advance": 2222,
+    "iou": 0.9889786488912432,
+    "xor_over_union": 0.01102135110875675,
+    "ink_area_ratio": 0.9962561612730528
+  },
+  {
+    "driver": "cmr10",
+    "ligature": "ffi",
+    "tfm": 3333.343505859375,
+    "advance": 3333,
+    "iou": 0.9871462419539702,
+    "xor_over_union": 0.01285375804602988,
+    "ink_area_ratio": 0.9984197945732946
+  },
+  {
+    "driver": "cmr10",
+    "ligature": "ffl",
+    "tfm": 3333.343505859375,
+    "advance": 3333,
+    "iou": 0.9860013605538255,
+    "xor_over_union": 0.013998639446174561,
+    "ink_area_ratio": 0.9977292799757538
+  },
+  {
+    "driver": "cmr12",
+    "ligature": "ff",
+    "tfm": 2284.698486328125,
+    "advance": 2285,
+    "iou": 0.9891397024342414,
+    "xor_over_union": 0.010860297565758622,
+    "ink_area_ratio": 1.0053831606997035
+  },
+  {
+    "driver": "cmr12",
+    "ligature": "fi",
+    "tfm": 2175.9033203125,
+    "advance": 2176,
+    "iou": 0.9911017831124679,
+    "xor_over_union": 0.00889821688753209,
+    "ink_area_ratio": 1.0042340144131088
+  },
+  {
+    "driver": "cmr12",
+    "ligature": "fl",
+    "tfm": 2175.9033203125,
+    "advance": 2176,
+    "iou": 0.9928993473577493,
+    "xor_over_union": 0.007100652642250666,
+    "ink_area_ratio": 1.0040261240093982
+  },
+  {
+    "driver": "cmr12",
+    "ligature": "ffi",
+    "tfm": 3263.85498046875,
+    "advance": 3264,
+    "iou": 0.9872850165754168,
+    "xor_over_union": 0.012714983424583198,
+    "ink_area_ratio": 1.004734443005111
+  },
+  {
+    "driver": "cmr12",
+    "ligature": "ffl",
+    "tfm": 3263.85498046875,
+    "advance": 3264,
+    "iou": 0.9867898263914421,
+    "xor_over_union": 0.013210173608557961,
+    "ink_area_ratio": 1.0041383296801107
+  },
+  {
+    "driver": "cmr17",
+    "ligature": "ff",
+    "tfm": 2101.6387939453125,
+    "advance": 2102,
+    "iou": 0.9866271899480471,
+    "xor_over_union": 0.01337281005195285,
+    "ink_area_ratio": 1.0033192935018114
+  },
+  {
+    "driver": "cmr17",
+    "ligature": "fi",
+    "tfm": 1997.1504211425781,
+    "advance": 1997,
+    "iou": 0.9851581290821724,
+    "xor_over_union": 0.014841870917827613,
+    "ink_area_ratio": 1.0071733033913548
+  },
+  {
+    "driver": "cmr17",
+    "ligature": "fl",
+    "tfm": 1997.1504211425781,
+    "advance": 1997,
+    "iou": 0.9826039361271746,
+    "xor_over_union": 0.017396063872825492,
+    "ink_area_ratio": 1.0062757072813617
+  },
+  {
+    "driver": "cmr17",
+    "ligature": "ffi",
+    "tfm": 2995.7237243652344,
+    "advance": 2996,
+    "iou": 0.9807597242097047,
+    "xor_over_union": 0.019240275790295303,
+    "ink_area_ratio": 1.0072109363671118
+  },
+  {
+    "driver": "cmr17",
+    "ligature": "ffl",
+    "tfm": 2995.7237243652344,
+    "advance": 2996,
+    "iou": 0.9785077233575461,
+    "xor_over_union": 0.021492276642453886,
+    "ink_area_ratio": 1.0047303923843467
+  },
+  {
+    "driver": "cmb10",
+    "ligature": "ff",
+    "tfm": 2333.343505859375,
+    "advance": 2333,
+    "iou": 0.9897659322192935,
+    "xor_over_union": 0.010234067780706468,
+    "ink_area_ratio": 1.0000793130206256
+  },
+  {
+    "driver": "cmb10",
+    "ligature": "fi",
+    "tfm": 2222.22900390625,
+    "advance": 2222,
+    "iou": 0.9914082071009842,
+    "xor_over_union": 0.008591792899015821,
+    "ink_area_ratio": 1.0012151322417653
+  },
+  {
+    "driver": "cmb10",
+    "ligature": "fl",
+    "tfm": 2222.22900390625,
+    "advance": 2222,
+    "iou": 0.9918406849416799,
+    "xor_over_union": 0.008159315058320177,
+    "ink_area_ratio": 1.0016707311495063
+  },
+  {
+    "driver": "cmb10",
+    "ligature": "ffi",
+    "tfm": 3333.343505859375,
+    "advance": 3333,
+    "iou": 0.9907217620941574,
+    "xor_over_union": 0.009278237905842592,
+    "ink_area_ratio": 1.0016183660317568
+  },
+  {
+    "driver": "cmb10",
+    "ligature": "ffl",
+    "tfm": 3333.343505859375,
+    "advance": 3333,
+    "iou": 0.9910245918757241,
+    "xor_over_union": 0.008975408124275833,
+    "ink_area_ratio": 1.0018882451296807
+  }
+]

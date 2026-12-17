@@ -48,6 +48,14 @@ CLEARANCE = {
 }
 
 
+def compensate_rounding(master, location):
+    # The 6 pt support accumulates +0.53 units from rounded optical deltas.
+    # Compensate in memory at both weights and all grades. Keep UFOs at TFM.
+    if abs(location["OpticalSize"] - coordinate(6)) < 1e-5:
+        for name in ("fi", "fl"):
+            master[name].width -= 1
+
+
 def main():
     OUT.mkdir(exist_ok=True, parents=True)
     keys = [(s, w) for w in WEIGHTS for s in SIZES]
@@ -81,7 +89,7 @@ def main():
         item.path = str(OUT / (item.name.replace(" ", "-") + ".ufo"))
         master.save(item.path, overwrite=True)
     ds.write(OUT / "CPM.designspace")
-    compile_designspace(OUT, TARGET, "0.120")
+    compile_designspace(OUT, TARGET, "0.120", compensate_rounding)
 
 
 if __name__ == "__main__":

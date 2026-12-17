@@ -149,10 +149,13 @@ def main():
     compile_designspace(OUT, TARGET)
 
 
-def compile_designspace(directory, target, version="0.110"):
+def compile_designspace(directory, target, version="0.110", prepare=None):
     ds = DesignSpaceDocument.fromfile(directory / "CPM.designspace")
     for item in ds.sources:
-        item.font = compile_master(Font.open(item.path))
+        master = Font.open(item.path)
+        if prepare is not None:
+            prepare(master, item.location)
+        item.font = compile_master(master)
     vf, _, _ = build(ds)
     # Stable revision date for the first integrated prototype (OpenType epoch).
     vf.recalcTimestamp = False
