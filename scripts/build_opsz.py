@@ -27,14 +27,16 @@ def compile_master(master):
     fb.setupCharacterMap({cp: glyph.name for glyph in master for cp in glyph.unicodes})
     glyphs = {}
     for name in order:
-        pen = TTGlyphPen(None)
+        pen = TTGlyphPen(master)
         master[name].draw(pen)
         glyphs[name] = pen.glyph()
     fb.setupGlyf(glyphs)
     fb.setupHorizontalMetrics(
         {n: (master[n].width, getattr(g, "xMin", 0)) for n, g in glyphs.items()}
     )
-    fb.setupHorizontalHeader(ascent=3400, descent=-1000)
+    ascent = master.info.openTypeHheaAscender or 3400
+    descent = master.info.openTypeHheaDescender or -1000
+    fb.setupHorizontalHeader(ascent=ascent, descent=descent)
     fb.setupNameTable(
         {
             "familyName": master.info.familyName,
@@ -45,7 +47,10 @@ def compile_master(master):
         }
     )
     fb.setupOS2(
-        sTypoAscender=3400, sTypoDescender=-1000, usWinAscent=3400, usWinDescent=1000
+        sTypoAscender=ascent,
+        sTypoDescender=descent,
+        usWinAscent=ascent,
+        usWinDescent=-descent,
     )
     fb.setupPost()
     rules = [f"pos {a} {b} {v};" for (a, b), v in sorted(master.kerning.items())]

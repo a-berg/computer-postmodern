@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Postmodern · Roman 0.140</title>
+<style>
+@font-face{font-family:CPM;src:url(ComputerPostmodern-Test.ttf);font-weight:400 700}
+body{max-width:1120px;margin:auto;padding:4vw;background:#faf8f1;color:#26261f;font:16px system-ui}
+header,label,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(22px,4vw,36px);letter-spacing:-.04em;margin:0}
+small,button,h2,output{color:#934124;font:bold 13px monospace}
+form{margin:2em 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:26px}
+input[type=range]{width:100%;margin:0}
+input{accent-color:#934124}
+button{border:1px solid;padding:8px 12px;background:none;cursor:pointer}
+section{border-top:1px solid #bbb6a9;padding:16px 0 24px;overflow:auto}
+article{font-family:CPM;font-optical-sizing:none;font-kerning:normal;line-height:1.35;font-variation-settings:var(--axes);font-size:var(--body);font-variant-ligatures:var(--liga)}
+p{margin:.5em 0;max-width:36em}
+.display{font-size:calc(var(--body)*1.8);overflow-wrap:anywhere}
+</style>
+<header><h1>Computer Postmodern</h1><small>ROMAN · SPANISH / 0.140</small><button type="button">Reset</button></header>
+<form>
+<label>Optical size · TeX pt<output></output><input type="range" min="5" max="17.28" step=".01" value="10"></label>
+<label>Weight<output></output><input type="range" min="400" max="700" value="400"></label>
+<label>Grade<output></output><input type="range" min="0" max="175" step=".5" value="140"></label>
+<label>Type size · pt<output></output><input type="range" min="9" max="36" value="18"></label>
+<label><input type="checkbox" checked>Standard ligatures</label>
+</form>
+<div role="status">Loading font…</div>
+<main hidden>
+<section><h2>01 / Reading</h2>
+<article lang="es">
+<div class="display">Una mañana de otoño</div>
+<p>El miércoles, María salió de la oficina y cruzó la plaza. Allí oyó una canción que su abuelo cantaba en otoño.</p>
+<p>«¿Has visto la cigüeña?», preguntó Nicolás. «¡Sí! Voló sobre el río y se posó en el tejado de la fábrica».</p>
+</article></section>
+<section><h2>02 / Accents and punctuation</h2>
+<article lang="es" class="display">á é í ó ú ü ñ &nbsp; Á É Í Ó Ú Ü Ñ<br>¡Qué alegría! ¿Quién llegó? «Íñigo»</article>
+</section>
+<section><h2>03 / Precomposed (NFC) and combining (NFD)</h2>
+<article lang="es"><p id="nfc">El pingüino, la lingüística, el café y el país de Íñigo.</p><p id="nfd"></p></article>
+</section>
+</main>
+<script>
+document.querySelector('#nfd').textContent=document.querySelector('#nfc').textContent.normalize('NFD')
+const main=document.querySelector('main'), form=document.querySelector('form')
+function update(){
+ const [s,w,g,b]=Array.from(form.querySelectorAll('input[type=range]'),input=>{
+   input.previousElementSibling.value=input.value
+   return Number(input.value)
+ })
+ main.style.setProperty('--axes','"opsz" '+s*72/72.27+', "wght" '+w+', "GRAD" '+g)
+ main.style.setProperty('--body',b+'pt')
+ main.style.setProperty('--liga',form.querySelector('input[type=checkbox]').checked?'common-ligatures':'none')
+}
+form.oninput=update
+document.querySelector('button').onclick=()=>{form.reset();update()}
+const message=document.querySelector('[role=status]')
+document.fonts.load('18pt CPM').then(fonts=>{
+ if(!fonts.length)throw Error()
+ message.hidden=true
+ main.hidden=false
+ update()
+}).catch(()=>{message.textContent='Place this page beside ComputerPostmodern-Test.ttf.'})
+</script>
+</html>

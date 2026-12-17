@@ -1,0 +1,13 @@
+{
+  "letters": "áéíóúüñÁÉÍÓÚÜÑ",
+  "punctuation": "¡¿«»",
+  "marks": ["U+0301", "U+0308", "U+0303"],
+  "base": "ı",
+  "samples": [
+    "¿Qué hora es? ¡Aún es temprano! «Mañana», respondió Íñigo.",
+    "ÁRBOL ÉXITO ÍNDICE ÓPERA ÚTIL PINGÜINO ÑANDÚ",
+    "El miércoles, María salió de la oficina y cruzó la plaza. Allí oyó una canción que su abuelo cantaba en otoño.",
+    "«¿Has visto la cigüeña?», preguntó Nicolás. «¡Sí! Voló sobre el río y se posó en el tejado de la fábrica».",
+    "vergüenza, lingüística, café, pingüino, país, difícil, afín, raíz, acción, año"
+  ]
+}
