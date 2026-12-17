@@ -1,6 +1,6 @@
 # Computer Postmodern
 
-Computer Postmodern is an experimental variable OpenType family based on Donald E. Knuth’s Computer Modern. The first Roman prototype covers 46 characters and combines three axes.
+Computer Postmodern is an experimental variable OpenType family based on Donald E. Knuth’s Computer Modern. The Roman development build covers 107 Unicode characters and combines three axes.
 
 | Axis | Range | What changes |
 | --- | --- | --- |
@@ -8,11 +8,11 @@ Computer Postmodern is an experimental variable OpenType family based on Donald 
 | Weight (`wght`) | 400–700 | Stroke weight, counters and spacing change together. |
 | Grade (`GRAD`) | 0–175 | Text gets darker while advances, kerning and line breaks stay fixed at a given weight, optical size and type size. |
 
-[Build and preview version 0.110](docs/prototype.md) · [Compare grades](experiments/grade175/README.md) · [Roadmap](ROADMAP.md) · [First milestone](https://github.com/a-berg/computer-postmodern/milestone/1)
+[Build and preview 0.130](experiments/roman/README.md) · [Original 0.110 prototype](docs/prototype.md) · [Compare grades](experiments/grade175/README.md) · [Roadmap](ROADMAP.md) · [First milestone](https://github.com/a-berg/computer-postmodern/milestone/1)
 
 ![Roman at 10 TeX points, compared with Computer Modern and MLModern](experiments/grade175/grade-10.png)
 
-The font defaults to grade 0. The usual range extends to +140, close to the darkness of MLModern in our regular-weight samples. +175 provides extra density. The prototype is intended for design review. It has limited character coverage, no hinting and no ligatures.
+The font defaults to grade 0. The usual range extends to +140, close to the darkness of MLModern in our regular-weight samples. +175 provides extra density. The prototype is intended for design review. It includes five standard f ligatures. Accented characters and hinting are planned.
 
 ## Explore the project
 

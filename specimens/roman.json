@@ -1,0 +1,751 @@
+[
+  {
+    "code": "U+0020",
+    "character": " ",
+    "glyph": "space",
+    "cm_slot": null,
+    "source": "TFM SPACE"
+  },
+  {
+    "code": "U+0021",
+    "character": "!",
+    "glyph": "exclam",
+    "cm_slot": 33,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0022",
+    "character": "\"",
+    "glyph": "quotedbl",
+    "cm_slot": null,
+    "source": "Two straight quotes"
+  },
+  {
+    "code": "U+0023",
+    "character": "#",
+    "glyph": "numbersign",
+    "cm_slot": 35,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0024",
+    "character": "$",
+    "glyph": "dollar",
+    "cm_slot": 36,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0025",
+    "character": "%",
+    "glyph": "percent",
+    "cm_slot": 37,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0026",
+    "character": "&",
+    "glyph": "ampersand",
+    "cm_slot": 38,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0027",
+    "character": "'",
+    "glyph": "quotesingle",
+    "cm_slot": null,
+    "source": "Straight tapered quote"
+  },
+  {
+    "code": "U+0028",
+    "character": "(",
+    "glyph": "parenleft",
+    "cm_slot": 40,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0029",
+    "character": ")",
+    "glyph": "parenright",
+    "cm_slot": 41,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+002A",
+    "character": "*",
+    "glyph": "asterisk",
+    "cm_slot": 42,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+002B",
+    "character": "+",
+    "glyph": "plus",
+    "cm_slot": 43,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+002C",
+    "character": ",",
+    "glyph": "comma",
+    "cm_slot": 44,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+002D",
+    "character": "-",
+    "glyph": "hyphen",
+    "cm_slot": 45,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+002E",
+    "character": ".",
+    "glyph": "period",
+    "cm_slot": 46,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+002F",
+    "character": "/",
+    "glyph": "slash",
+    "cm_slot": 47,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0030",
+    "character": "0",
+    "glyph": "zero",
+    "cm_slot": 48,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0031",
+    "character": "1",
+    "glyph": "one",
+    "cm_slot": 49,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0032",
+    "character": "2",
+    "glyph": "two",
+    "cm_slot": 50,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0033",
+    "character": "3",
+    "glyph": "three",
+    "cm_slot": 51,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0034",
+    "character": "4",
+    "glyph": "four",
+    "cm_slot": 52,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0035",
+    "character": "5",
+    "glyph": "five",
+    "cm_slot": 53,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0036",
+    "character": "6",
+    "glyph": "six",
+    "cm_slot": 54,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0037",
+    "character": "7",
+    "glyph": "seven",
+    "cm_slot": 55,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0038",
+    "character": "8",
+    "glyph": "eight",
+    "cm_slot": 56,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0039",
+    "character": "9",
+    "glyph": "nine",
+    "cm_slot": 57,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+003A",
+    "character": ":",
+    "glyph": "colon",
+    "cm_slot": 58,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+003B",
+    "character": ";",
+    "glyph": "semicolon",
+    "cm_slot": 59,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+003C",
+    "character": "<",
+    "glyph": "less",
+    "cm_slot": null,
+    "source": "Angle"
+  },
+  {
+    "code": "U+003D",
+    "character": "=",
+    "glyph": "equal",
+    "cm_slot": 61,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+003E",
+    "character": ">",
+    "glyph": "greater",
+    "cm_slot": null,
+    "source": "Mirrored angle"
+  },
+  {
+    "code": "U+003F",
+    "character": "?",
+    "glyph": "question",
+    "cm_slot": 63,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0040",
+    "character": "@",
+    "glyph": "at",
+    "cm_slot": 64,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0041",
+    "character": "A",
+    "glyph": "A",
+    "cm_slot": 65,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0042",
+    "character": "B",
+    "glyph": "B",
+    "cm_slot": 66,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0043",
+    "character": "C",
+    "glyph": "C",
+    "cm_slot": 67,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0044",
+    "character": "D",
+    "glyph": "D",
+    "cm_slot": 68,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0045",
+    "character": "E",
+    "glyph": "E",
+    "cm_slot": 69,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0046",
+    "character": "F",
+    "glyph": "F",
+    "cm_slot": 70,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0047",
+    "character": "G",
+    "glyph": "G",
+    "cm_slot": 71,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0048",
+    "character": "H",
+    "glyph": "H",
+    "cm_slot": 72,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0049",
+    "character": "I",
+    "glyph": "I",
+    "cm_slot": 73,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+004A",
+    "character": "J",
+    "glyph": "J",
+    "cm_slot": 74,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+004B",
+    "character": "K",
+    "glyph": "K",
+    "cm_slot": 75,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+004C",
+    "character": "L",
+    "glyph": "L",
+    "cm_slot": 76,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+004D",
+    "character": "M",
+    "glyph": "M",
+    "cm_slot": 77,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+004E",
+    "character": "N",
+    "glyph": "N",
+    "cm_slot": 78,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+004F",
+    "character": "O",
+    "glyph": "O",
+    "cm_slot": 79,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0050",
+    "character": "P",
+    "glyph": "P",
+    "cm_slot": 80,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0051",
+    "character": "Q",
+    "glyph": "Q",
+    "cm_slot": 81,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0052",
+    "character": "R",
+    "glyph": "R",
+    "cm_slot": 82,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0053",
+    "character": "S",
+    "glyph": "S",
+    "cm_slot": 83,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0054",
+    "character": "T",
+    "glyph": "T",
+    "cm_slot": 84,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0055",
+    "character": "U",
+    "glyph": "U",
+    "cm_slot": 85,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0056",
+    "character": "V",
+    "glyph": "V",
+    "cm_slot": 86,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0057",
+    "character": "W",
+    "glyph": "W",
+    "cm_slot": 87,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0058",
+    "character": "X",
+    "glyph": "X",
+    "cm_slot": 88,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0059",
+    "character": "Y",
+    "glyph": "Y",
+    "cm_slot": 89,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+005A",
+    "character": "Z",
+    "glyph": "Z",
+    "cm_slot": 90,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+005B",
+    "character": "[",
+    "glyph": "bracketleft",
+    "cm_slot": 91,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+005C",
+    "character": "\\",
+    "glyph": "backslash",
+    "cm_slot": null,
+    "source": "Mirrored slash"
+  },
+  {
+    "code": "U+005D",
+    "character": "]",
+    "glyph": "bracketright",
+    "cm_slot": 93,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+005E",
+    "character": "^",
+    "glyph": "asciicircum",
+    "cm_slot": 94,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+005F",
+    "character": "_",
+    "glyph": "underscore",
+    "cm_slot": null,
+    "source": "Low rule"
+  },
+  {
+    "code": "U+0060",
+    "character": "`",
+    "glyph": "grave",
+    "cm_slot": 18,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0061",
+    "character": "a",
+    "glyph": "a",
+    "cm_slot": 97,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0062",
+    "character": "b",
+    "glyph": "b",
+    "cm_slot": 98,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0063",
+    "character": "c",
+    "glyph": "c",
+    "cm_slot": 99,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0064",
+    "character": "d",
+    "glyph": "d",
+    "cm_slot": 100,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0065",
+    "character": "e",
+    "glyph": "e",
+    "cm_slot": 101,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0066",
+    "character": "f",
+    "glyph": "f",
+    "cm_slot": 102,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0067",
+    "character": "g",
+    "glyph": "g",
+    "cm_slot": 103,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0068",
+    "character": "h",
+    "glyph": "h",
+    "cm_slot": 104,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0069",
+    "character": "i",
+    "glyph": "i",
+    "cm_slot": 105,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+006A",
+    "character": "j",
+    "glyph": "j",
+    "cm_slot": 106,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+006B",
+    "character": "k",
+    "glyph": "k",
+    "cm_slot": 107,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+006C",
+    "character": "l",
+    "glyph": "l",
+    "cm_slot": 108,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+006D",
+    "character": "m",
+    "glyph": "m",
+    "cm_slot": 109,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+006E",
+    "character": "n",
+    "glyph": "n",
+    "cm_slot": 110,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+006F",
+    "character": "o",
+    "glyph": "o",
+    "cm_slot": 111,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0070",
+    "character": "p",
+    "glyph": "p",
+    "cm_slot": 112,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0071",
+    "character": "q",
+    "glyph": "q",
+    "cm_slot": 113,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0072",
+    "character": "r",
+    "glyph": "r",
+    "cm_slot": 114,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0073",
+    "character": "s",
+    "glyph": "s",
+    "cm_slot": 115,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0074",
+    "character": "t",
+    "glyph": "t",
+    "cm_slot": 116,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0075",
+    "character": "u",
+    "glyph": "u",
+    "cm_slot": 117,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0076",
+    "character": "v",
+    "glyph": "v",
+    "cm_slot": 118,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0077",
+    "character": "w",
+    "glyph": "w",
+    "cm_slot": 119,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0078",
+    "character": "x",
+    "glyph": "x",
+    "cm_slot": 120,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+0079",
+    "character": "y",
+    "glyph": "y",
+    "cm_slot": 121,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+007A",
+    "character": "z",
+    "glyph": "z",
+    "cm_slot": 122,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+007B",
+    "character": "{",
+    "glyph": "braceleft",
+    "cm_slot": null,
+    "source": "Curved brace"
+  },
+  {
+    "code": "U+007C",
+    "character": "|",
+    "glyph": "bar",
+    "cm_slot": null,
+    "source": "Vertical rule"
+  },
+  {
+    "code": "U+007D",
+    "character": "}",
+    "glyph": "braceright",
+    "cm_slot": null,
+    "source": "Mirrored brace"
+  },
+  {
+    "code": "U+007E",
+    "character": "~",
+    "glyph": "asciitilde",
+    "cm_slot": 126,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+00A0",
+    "character": " ",
+    "glyph": "uni00A0",
+    "cm_slot": null,
+    "source": "Same advance as space"
+  },
+  {
+    "code": "U+00A2",
+    "character": "¢",
+    "glyph": "cent",
+    "cm_slot": null,
+    "source": "c with vertical stroke"
+  },
+  {
+    "code": "U+00A3",
+    "character": "£",
+    "glyph": "sterling",
+    "cm_slot": null,
+    "source": "Custom curved sterling with crossbar"
+  },
+  {
+    "code": "U+00A5",
+    "character": "¥",
+    "glyph": "yen",
+    "cm_slot": null,
+    "source": "Y with two bars"
+  },
+  {
+    "code": "U+2013",
+    "character": "–",
+    "glyph": "endash",
+    "cm_slot": 123,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+2014",
+    "character": "—",
+    "glyph": "emdash",
+    "cm_slot": 124,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+2018",
+    "character": "‘",
+    "glyph": "quoteleft",
+    "cm_slot": 96,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+2019",
+    "character": "’",
+    "glyph": "quoteright",
+    "cm_slot": 39,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+201C",
+    "character": "“",
+    "glyph": "quotedblleft",
+    "cm_slot": 92,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+201D",
+    "character": "”",
+    "glyph": "quotedblright",
+    "cm_slot": 34,
+    "source": "CM Roman"
+  },
+  {
+    "code": "U+2026",
+    "character": "…",
+    "glyph": "ellipsis",
+    "cm_slot": null,
+    "source": "Three CM periods"
+  },
+  {
+    "code": "U+20AC",
+    "character": "€",
+    "glyph": "Euro",
+    "cm_slot": null,
+    "source": "C with two bars"
+  }
+]

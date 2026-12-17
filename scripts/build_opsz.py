@@ -24,7 +24,7 @@ def compile_master(master):
     order = [".notdef"] + list(NAMES.values())
     order.extend(sorted(set(master.keys()) - set(order)))
     fb.setupGlyphOrder(order)
-    fb.setupCharacterMap({ord(c): n for c, n in NAMES.items()})
+    fb.setupCharacterMap({cp: glyph.name for glyph in master for cp in glyph.unicodes})
     glyphs = {}
     for name in order:
         pen = TTGlyphPen(None)
