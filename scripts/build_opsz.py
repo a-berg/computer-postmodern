@@ -22,6 +22,7 @@ def coordinate(size):
 def compile_master(master):
     fb = FontBuilder(UPM, isTTF=True)
     order = [".notdef"] + list(NAMES.values())
+    order.extend(sorted(set(master.keys()) - set(order)))
     fb.setupGlyphOrder(order)
     fb.setupCharacterMap({ord(c): n for c, n in NAMES.items()})
     glyphs = {}
@@ -49,7 +50,8 @@ def compile_master(master):
     fb.setupPost()
     rules = [f"pos {a} {b} {v};" for (a, b), v in sorted(master.kerning.items())]
     addOpenTypeFeaturesFromString(
-        fb.font, "feature kern { " + " ".join(rules) + " } kern;"
+        fb.font,
+        "feature kern { " + " ".join(rules) + " } kern; " + master.features.text,
     )
     return fb.font
 

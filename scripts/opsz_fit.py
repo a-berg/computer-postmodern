@@ -135,6 +135,9 @@ def fit(contours, tolerance=0.55, align=None):
 def compatible(paths, char, align=None):
     def ordered(path):
         rings = [r for r in path.contours if r.area > (40 if char == "y" else 2)]
+        if char == "ffl":
+            # The two nearly equal counters can exchange area order.
+            return sorted(rings, key=lambda r: r.bounds[0])
         return sorted(rings, key=lambda r: r.bounds[1] if char == ":" else -r.area)
 
     contours = [ordered(path) for path in paths]

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Computer Postmodern · Roman 0.120</title>
+<style>
+@font-face{font-family:CPM;src:url(ComputerPostmodern-Test.ttf);font-weight:400 700}
+body{max-width:1100px;margin:auto;padding:4vw;background:#faf8f1;color:#26261f;font:16px system-ui}
+header,form,label{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(22px,4vw,36px);letter-spacing:-.04em;margin:0}
+small,button,strong{color:#934124;font:bold 13px monospace}
+form{margin:2em 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:26px}
+input{width:100%;margin:0;accent-color:#934124}
+button{border:1px solid;padding:8px 12px;background:none;cursor:pointer}
+section{border-top:1px solid #bbb6a9;padding:16px 0 24px;overflow:auto}
+article{font-family:CPM;font-optical-sizing:none;font-kerning:normal;font-variant-ligatures:none;line-height:1.28}
+span{display:inline-block;border-right:1px solid #bd775c;white-space:nowrap;margin:10px 0}
+p{margin:0;max-width:32em}
+</style>
+<header><h1>Computer Postmodern</h1><small>ROMAN / 0.120</small><button type="button">Reset</button></header>
+<form>
+<label>opsz · TeX pt<output></output><input type="range" min="5" max="17.28" step=".01" value="10"></label>
+<label>wght<output></output><input type="range" min="400" max="700" value="400"></label>
+<label>GRAD<output></output><input type="range" min="0" max="175" step=".5" value="140"></label>
+<label>Type size · pt<output></output><input type="range" min="9" max="36" value="18"></label>
+</form>
+<div role="status">Loading font…</div>
+<main hidden></main>
+<template>
+<section><strong></strong><article>
+<span>ff fi fl ffi ffl</span>
+<p>offer film flat affine raffle</p>
+</article></section>
+</template>
+<script>
+const main = document.querySelector('main'), form = document.querySelector('form')
+for(let i=0;i<2;i++) main.append(document.querySelector('template').content.cloneNode(true))
+function update(){
+  const [size,weight,grade,body] = Array.from(form.querySelectorAll('input'),input=>{
+    input.previousElementSibling.value=input.value
+    return Number(input.value)
+  })
+  main.querySelectorAll('article').forEach((a,i)=>{
+    const g=grade
+    a.style.fontVariantLigatures=i?'common-ligatures':'none'
+    a.style.fontVariationSettings='"opsz" '+size*72/72.27+', "wght" '+weight+', "GRAD" '+g
+    a.style.fontSize=body+'pt'
+    const word=a.querySelector('span')
+    word.style.fontSize=body*2+'pt'
+    a.previousElementSibling.textContent=['liga off','liga on'][i]+'   /   GRAD '+g+'   /   '+(word.getBoundingClientRect().width-1).toFixed(2)+' px'
+  })
+}
+form.oninput=update
+document.querySelector('button').onclick=()=>{form.reset();update()}
+const message=document.querySelector('[role=status]')
+document.fonts.load('18pt CPM').then(fonts=>{
+  if(!fonts.length) throw Error()
+  message.hidden=true
+  main.hidden=false
+  update()
+}).catch(()=>{message.textContent='Could not load ComputerPostmodern-Test.ttf. Place the specimen and font in the same folder.'})
+</script>
+</html>

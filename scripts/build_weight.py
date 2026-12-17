@@ -52,16 +52,16 @@ def driver(size, weight):
     return path
 
 
-def grade(master, amount, radius=320):
+def grade(master, amount, radius=320, glyphs=None):
     # TrueType outer rings are clockwise. Move points along the left normal
     # of a short, smoothed control polygon chord, including inside counters.
-    for c in INK:
+    for c in INK if glyphs is None else glyphs:
         # Limit smoothing across the straight crossbar and slab-like terminals.
         reach = min(radius, 130) if c in "HIT" else radius
         # Protect the shoulder of r near the bold 12 pt design.
         if c == "r" and amount > 140:
             reach = 375
-        for ring in master[NAMES[c]]:
+        for ring in master[NAMES.get(c, c)]:
             p = np.array([(pt.x, pt.y) for pt in ring.points])
             distances = np.r_[0, norm(np.diff(np.vstack([p, p[0]]), axis=0)).cumsum()]
 
@@ -149,7 +149,7 @@ def main():
     compile_designspace(OUT, TARGET)
 
 
-def compile_designspace(directory, target):
+def compile_designspace(directory, target, version="0.110"):
     ds = DesignSpaceDocument.fromfile(directory / "CPM.designspace")
     for item in ds.sources:
         item.font = compile_master(Font.open(item.path))
@@ -157,13 +157,13 @@ def compile_designspace(directory, target):
     # Stable revision date for the first integrated prototype (OpenType epoch).
     vf.recalcTimestamp = False
     vf["head"].created = vf["head"].modified = 3880137600
-    vf["head"].fontRevision = 0.11
+    vf["head"].fontRevision = float(version)
     vf["OS/2"].fsType = 0
     names = vf["name"]
     for key, value in {
         0: "Copyright 2026 Adrián Berges. Derived from Computer Modern by D. E. Knuth.",
-        3: "0.110;ComputerPostmodernTest-Regular",
-        5: "Version 0.110",
+        3: f"{version};ComputerPostmodernTest-Regular",
+        5: f"Version {version}",
         13: "Original contributions under SIL Open Font License 1.1. Reserved Font Name: Computer Postmodern. See OFL.txt and provenance.",
         14: "https://openfontlicense.org/",
         vf["fvar"].axes[0].axisNameID: "Optical Size",

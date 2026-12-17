@@ -18,12 +18,12 @@ NAMES = {c: UV2AGL[ord(c)] for c in CHARS}
 ENV = dict(os.environ, MFINPUTS=str(ROOT / SOURCE) + os.pathsep, max_print_line="10000")
 
 
-def source(size, ppem, driver=None):
+def source(size, ppem, driver=None, ink=INK):
     OUT.mkdir(exist_ok=True, parents=True)
     driver = driver or ROOT / SOURCE / f"cmr{int(size)}.mf"
     name = driver.stem
     job = f"cpmsrc-{name}-{ppem}"
-    selected = " or ".join(f"(charcode={ord(c)})" for c in INK)
+    selected = " or ".join(f"(charcode={ord(c)})" for c in ink)
     mode = (
         r"\mode_def cpm = proofing:=0; fontmaking:=1; tracingtitles:=0; "
         "pixels_per_inch:=1000; blacker:=0; fillin:=0; o_correction:=1; enddef; "
@@ -44,14 +44,14 @@ def source(size, ppem, driver=None):
             raise RuntimeError(f"Unexpected MF source for {file}")
     tfm = TFM(str(OUT / f"{job}.tfm"))
     frames = read_gf(next(OUT.glob(f"{job}.*gf")))
-    widths = {c: tfm.chars[ord(c)]["width"] * UPM for c in INK}
+    widths = {c: tfm.chars[ord(c)]["width"] * UPM for c in ink}
     widths[" "] = tfm.fontdimens["SPACE"] * UPM
     kern = {
         a + b: tfm.kerning.get(ord(a), {}).get(ord(b), 0) * UPM
-        for a in INK
-        for b in INK
+        for a in ink
+        for b in ink
     }
-    return {c: frames[ord(c)] for c in INK}, widths, kern
+    return {c: frames[ord(c)] for c in ink}, widths, kern
 
 
 def originals():
