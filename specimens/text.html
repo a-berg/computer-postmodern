@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Postmodern · Roman 0.2</title>
+<style>
+@font-face{font-family:CPM;src:url(ComputerPostmodern-Test.ttf);font-weight:400 700}
+body{max-width:1180px;margin:auto;padding:3vw;background:#faf8f1;color:#26261f;font:15px system-ui}
+header,label,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(22px,4vw,36px);letter-spacing:-.04em;margin:0}
+small,button,h2,output{color:#934124;font:bold 13px monospace}
+form{margin:2em 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px}
+input[type=range]{width:100%;margin:0}
+input{accent-color:#934124}
+button{border:1px solid;padding:8px 12px;background:none;cursor:pointer}
+section{border-top:1px solid #bbb6a9;padding:12px 0 22px}
+article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:28px}
+p{font-family:CPM;font-optical-sizing:none;font-kerning:normal;line-height:var(--leading);font-variation-settings:var(--axes);font-size:var(--body);font-variant-ligatures:var(--liga);margin:0;overflow-wrap:anywhere}
+h2{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+<header><h1>Computer Postmodern</h1><small>ROMAN / 0.2 CANDIDATE</small><button type="button">Reset</button></header>
+<form>
+<label>Optical size · TeX pt<output></output><input type="range" min="5" max="17.28" step=".01" value="10"></label>
+<label>Weight<output></output><input type="range" min="400" max="700" value="400"></label>
+<label>Grade<output></output><input type="range" min="0" max="175" value="140"></label>
+<label>Type size · pt<output></output><input type="range" min="7" max="32" value="15"></label>
+<label>Line height · %<output></output><input type="range" min="110" max="175" value="135"></label>
+<label><input id="liga" type="checkbox" checked>Standard ligatures</label>
+<label><input id="auto" type="checkbox">Auto line height</label>
+</form>
+<div role="status">Loading font…</div>
+<main hidden>
+<section><h2>Reference / GRAD 0</h2><article><p lang="en"></p><p lang="es"></p></article></section>
+<section><h2></h2><article><p lang="en"></p><p lang="es"></p></article></section>
+<section><h2>Spacing / kerning on</h2><p></p></section>
+</main>
+<script>
+const texts=/*SAMPLES*/null
+const main=document.querySelector('main'), form=document.querySelector('form')
+const sections=main.querySelectorAll('section')
+function breaks(p){
+ const range=document.createRange(),lines=[]
+ let prev
+ for(const m of p.textContent.matchAll(/\S+/g)){
+   range.setStart(p.firstChild,m.index)
+   range.setEnd(p.firstChild,m.index+m[0].length)
+   const top=range.getBoundingClientRect().top
+   if(prev===undefined||Math.abs(top-prev)>1)lines.push(m.index)
+   prev=top
+ }
+ return lines.join(',')
+}
+function update(){
+ const [s,w,g,b,l]=Array.from(form.querySelectorAll('input[type=range]'),input=>{
+   input.previousElementSibling.value=input.value
+   return Number(input.value)
+ })
+ const auto=document.querySelector('#auto').checked
+ form.querySelector('input[max="175"][min="110"]').disabled=auto
+ main.style.setProperty('--body',b+'pt')
+ main.style.setProperty('--leading',auto?'normal':l/100)
+ main.style.setProperty('--liga',document.querySelector('#liga').checked?'common-ligatures':'none')
+ sections.forEach((section,i)=>{
+   section.style.setProperty('--axes','"opsz" '+s*72/72.27+', "wght" '+w+', "GRAD" '+(i?g:0))
+   section.querySelectorAll('p').forEach(p=>p.textContent=texts[p.lang||'pairs'])
+ })
+ const same=['en','es'].every(lang=>breaks(sections[0].querySelector('p[lang='+lang+']'))===breaks(sections[1].querySelector('p[lang='+lang+']')))
+ sections[1].querySelector('h2').textContent='GRAD +'+g+' / '+(same?'Same line breaks':'Line breaks differ')
+}
+form.oninput=update
+document.querySelector('button').onclick=()=>{form.reset();update()}
+const message=document.querySelector('[role=status]')
+document.fonts.load('18pt CPM').then(fonts=>{
+ if(!fonts.length||!texts)throw Error()
+ message.hidden=true
+ main.hidden=false
+ update()
+ window.addEventListener('resize',update)
+}).catch(()=>{message.textContent='Generate this specimen with proof_text.py and keep it beside ComputerPostmodern-Test.ttf.'})
+</script>
+</html>
