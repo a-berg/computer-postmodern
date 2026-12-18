@@ -11,6 +11,7 @@ The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](h
 | Target | Review goal | Issues |
 | --- | --- | --- |
 | [0.2 · Roman text](https://github.com/a-berg/computer-postmodern/milestone/2) | Set real English and Spanish paragraphs. Resolve f collisions, complete the core Roman repertoire and validate layout across the three axes. | [#7](https://github.com/a-berg/computer-postmodern/issues/7) · [#8](https://github.com/a-berg/computer-postmodern/issues/8) · [#9](https://github.com/a-berg/computer-postmodern/issues/9) · [#10](https://github.com/a-berg/computer-postmodern/issues/10) |
+| [0.2.1 · Roman bold](https://github.com/a-berg/computer-postmodern/milestone/8) | [Compare CM bold designs](experiments/bold/README.md), prototype Bold Extended at weight 700 and verify grade-independent layout. | [#24](https://github.com/a-berg/computer-postmodern/issues/24) · [#25](https://github.com/a-berg/computer-postmodern/issues/25) · [#26](https://github.com/a-berg/computer-postmodern/issues/26) |
 | [0.3 · True small caps and text features](https://github.com/a-berg/computer-postmodern/milestone/3) | Draw dedicated small caps, extend figure and punctuation features and review mixed-case typography. | [#11](https://github.com/a-berg/computer-postmodern/issues/11) · [#12](https://github.com/a-berg/computer-postmodern/issues/12) |
 | [0.4 · Italic and family integration](https://github.com/a-berg/computer-postmodern/milestone/4) | Build a true italic, evaluate a separate oblique and verify matching text features across styles. | [#13](https://github.com/a-berg/computer-postmodern/issues/13) · [#14](https://github.com/a-berg/computer-postmodern/issues/14) |
 | [0.5 · Multilingual text](https://github.com/a-berg/computer-postmodern/milestone/5) | Define supported languages and scripts, extend the family and verify shaping with native readers. | [#15](https://github.com/a-berg/computer-postmodern/issues/15) · [#16](https://github.com/a-berg/computer-postmodern/issues/16) · [#17](https://github.com/a-berg/computer-postmodern/issues/17) |
@@ -53,3 +54,7 @@ The first milestone tests how optical size, weight and grade work individually a
 - Tests cover intermediate positions, extremes and combinations across all axes.
 - Editable sources, build instructions and specimens support independent reproduction and review.
 - Document attribution and applicable terms before distribution.
+
+## After 1.0
+
+Revisit a width axis (`wdth`) and the compact `cmb10` bold reference. Keep the three existing axes through 1.0.
