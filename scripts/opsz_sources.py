@@ -18,7 +18,7 @@ NAMES = {c: UV2AGL[ord(c)] for c in CHARS}
 ENV = dict(os.environ, MFINPUTS=str(ROOT / SOURCE) + os.pathsep, max_print_line="10000")
 
 
-def source(size, ppem, driver=None, ink=INK):
+def source(size, ppem, driver=None, ink=INK, *, program=("roman", "romanl")):
     OUT.mkdir(exist_ok=True, parents=True)
     driver = driver or ROOT / SOURCE / f"cmr{int(size)}.mf"
     name = driver.stem
@@ -41,7 +41,7 @@ def source(size, ppem, driver=None, ink=INK):
         dict(ENV, MFINPUTS=str(driver.parent) + os.pathsep + ENV["MFINPUTS"]),
     )
     log = (OUT / f"{job}.log").read_text().replace("\n", "")
-    for file in (name, "roman", "romanl", "romanu", "cmbase"):
+    for file in (name, *program, "romanu", "cmbase"):
         expected = driver if file == name else ROOT / SOURCE / f"{file}.mf"
         if str(expected) not in log:
             raise RuntimeError(f"Unexpected MF source for {file}")
