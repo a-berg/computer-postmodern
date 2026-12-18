@@ -149,7 +149,7 @@ def main():
     compile_designspace(OUT, TARGET)
 
 
-def compile_designspace(directory, target, version="0.110", prepare=None):
+def compile_designspace(directory, target, version="0.110", prepare=None, finalize=None):
     ds = DesignSpaceDocument.fromfile(directory / "CPM.designspace")
     for item in ds.sources:
         master = Font.open(item.path)
@@ -174,6 +174,8 @@ def compile_designspace(directory, target, version="0.110", prepare=None):
         names.removeNames(nameID=key)
         names.setName(value, key, 3, 1, 0x409)
 
+    if finalize is not None:
+        finalize(vf)
     vf.save(target)
     print(target)
 

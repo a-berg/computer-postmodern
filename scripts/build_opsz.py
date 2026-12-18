@@ -47,6 +47,8 @@ def compile_master(master):
         }
     )
     fb.setupOS2(
+        sCapHeight=master.info.capHeight or 0,
+        sxHeight=master.info.xHeight or 0,
         sTypoAscender=ascent,
         sTypoDescender=descent,
         usWinAscent=ascent,

@@ -2,6 +2,7 @@
 
 import json
 from itertools import pairwise
+from math import ceil
 
 import pathops
 import uharfbuzz as hb
@@ -11,6 +12,13 @@ from build_spanish import TARGET as INPUT
 from build_weight import SIZES, WEIGHTS, compile_designspace, coordinate
 from check_text import OUT, PAIRS, TARGET, outlines, shape
 from fontTools.designspaceLib import DesignSpaceDocument
+from fontTools.varLib.featureVars import (
+    buildConditionTable,
+    buildFeatureTableSubstitutionRecord,
+    buildFeatureVariationRecord,
+    buildFeatureVariations,
+)
+from fontTools.varLib.models import normalizeValue
 from ufoLib2 import Font
 
 
@@ -70,8 +78,36 @@ def adjustments():
     return {f"{a} {b}": [t.get((a, b), 0) for t in table.values()] for a, b in pairs}
 
 
+def small_size_ligatures(vf):
+    # Cover both the 5 TeX pt master and a literal opsz of 5 PostScript pt.
+    axes = vf["fvar"].axes
+    i = next(i for i, a in enumerate(axes) if a.axisTag == "opsz")
+    a = axes[i]
+    end = normalizeValue(5, (a.minValue, a.defaultValue, a.maxValue))
+    # Round outward to include HarfBuzz’s 2.14 coordinate at the boundary.
+    end = ceil(end * 16384) / 16384
+    table = vf["GSUB"].table
+    liga = next(j for j, r in enumerate(table.FeatureList.FeatureRecord)
+                if r.FeatureTag == "liga")
+    record = buildFeatureVariationRecord(
+        [buildConditionTable(i, -1, end)],
+        [buildFeatureTableSubstitutionRecord(liga, [])],
+    )
+    table.Version = 0x00010001
+    table.FeatureVariations = buildFeatureVariations([record])
+
+
 def build(data):
     ds = DesignSpaceDocument.fromfile(BASE / "CPM.designspace")
+    # Measure ungraded outlines once so grade cannot change line spacing.
+    heights = {}
+    for item in ds.sources:
+        loc = item.location
+        if loc["Grade"] == 0:
+            source = Font.open(item.path)
+            heights[loc["OpticalSize"], loc["Weight"]] = tuple(
+                round(source[c].getBounds(source).yMax) for c in "Hx"
+            )
     for item in ds.sources:
         loc = item.location
         index = 2 * min(
@@ -79,13 +115,16 @@ def build(data):
             key=lambda i: abs(coordinate(SIZES[i]) - loc["OpticalSize"]),
         ) + WEIGHTS.index(loc["Weight"])
         master = Font.open(item.path)
+        master.info.capHeight, master.info.xHeight = heights[
+            loc["OpticalSize"], loc["Weight"]
+        ]
         for key, deltas in data.items():
             pair = tuple(key.split())
             master.kerning[pair] = master.kerning.get(pair, 0) + deltas[index]
         item.path = str(OUT / (item.name.replace(" ", "-") + ".ufo"))
         master.save(item.path, overwrite=True)
     ds.write(OUT / "CPM.designspace")
-    compile_designspace(OUT, TARGET, "0.200", compensate_rounding)
+    compile_designspace(OUT, TARGET, "0.200", compensate_rounding, small_size_ligatures)
 
 
 if __name__ == "__main__":

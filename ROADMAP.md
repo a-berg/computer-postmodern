@@ -2,13 +2,9 @@
 
 The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 aims to support multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
 
-## Current review · 0.2
+## Completed review · 0.2
 
-[Review the bilingual candidate and A4 proofs](experiments/text/README.md).
-
-Work began with [#7 · Fix f collisions and add standard ligatures](https://github.com/a-berg/computer-postmodern/issues/7). The [existing proofs](experiments/grade175/README.md) identify a reproducible failure in ff at 17.28 TeX pt, weight 700 and grade 175. Compare all five f sequences with ligatures enabled and disabled. Preserve total advance across grades for each fixed feature configuration.
-
-The 0.2 review should show English and Spanish paragraphs at small, text and display sizes. Alphabet completion can proceed alongside the ligature work. Add Spanish marks and punctuation before the paragraph review. Use short original texts to avoid fallback and licensing ambiguity.
+[Roman text and bilingual proofs](experiments/text/README.md) passed the author review in [#10](https://github.com/a-berg/computer-postmodern/issues/10). The build covers core Roman and Spanish text with grade-independent spacing, optical ligatures and variable cap and x-heights. Physical print quality remains unverified.
 
 ## Milestones toward 1.0
 

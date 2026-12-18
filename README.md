@@ -8,7 +8,7 @@ Computer Postmodern is an experimental variable OpenType family based on Donald 
 | Weight (`wght`) | 400–700 | Stroke weight, counters and spacing change together. |
 | Grade (`GRAD`) | 0–175 | Text gets darker while advances, kerning and line breaks stay fixed at a given weight, optical size and type size. |
 
-[Build and review the 0.2 candidate](experiments/text/README.md) · [Original 0.110 prototype](docs/prototype.md) · [Compare grades](experiments/grade175/README.md) · [Roadmap](ROADMAP.md) · [First milestone](https://github.com/a-berg/computer-postmodern/milestone/1)
+[Build and review Roman 0.2](experiments/text/README.md) · [Original 0.110 prototype](docs/prototype.md) · [Compare grades](experiments/grade175/README.md) · [Roadmap](ROADMAP.md) · [First milestone](https://github.com/a-berg/computer-postmodern/milestone/1)
 
 ![Roman at 10 TeX points, compared with Computer Modern and MLModern](experiments/grade175/grade-10.png)
 

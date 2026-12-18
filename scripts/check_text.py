@@ -89,7 +89,14 @@ def main():
     assert len(vf.getBestCmap()) == 129
     font = hb.Font(hb.Face(TARGET.read_bytes()))
     assert all(font.get_nominal_glyph(c) for c in vf.getBestCmap())
-    for tag in ("HVAR", "GDEF"):
+    assert (vf["OS/2"].sCapHeight, vf["OS/2"].sxHeight) == (2733, 1723)
+    assert {"cpht", "xhgt"} <= {r.ValueTag for r in vf["MVAR"].table.ValueRecord}
+    for size in (coordinate(5), 5, 5.01, coordinate(6), coordinate(10)):
+        font.set_variations({"opsz": size})
+        for seq in LIGS:
+            assert len(shape(font, seq, True)) == (len(seq) if size <= 5 else 1)
+            assert len(shape(font, seq, False)) == len(seq)
+    for tag in ("HVAR", "GDEF", "MVAR"):
         idx = [a.axisTag for a in vf["fvar"].axes].index("GRAD")
         assert not any(
             r.VarRegionAxis[idx].PeakCoord
@@ -105,6 +112,11 @@ def main():
             for g in GRADES:
                 loc = {"opsz": coordinate(s), "wght": w, "GRAD": g}
                 font.set_variations(loc)
+                for seq in LIGS:
+                    assert len(shape(font, seq, True)) == (len(seq) if s == 5 else 1)
+                if s == 10 and w in (400, 700):
+                    advance = sum(r[1] for r in shape(font, "Bibliografía", True))
+                    assert advance == {400: 20288, 700: 20611}[w], loc
                 paths = outlines(font)
                 assert len(paths) == 132
                 for gid, p in paths.items():

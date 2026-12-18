@@ -1,4 +1,4 @@
-# Roman 0.2 candidate · Bilingual reading proofs
+# Roman 0.2 · Bilingual reading proofs
 
 [Issue #10](https://github.com/a-berg/computer-postmodern/issues/10) · [A4 proof](reading.pdf) · [Layout audit](audit.json) · [Pair adjustments](spacing.json)
 
@@ -8,9 +8,13 @@
 
 Compare the rhythm of the two languages at grades 0, 140 and 175. In the interactive proof the first row stays at 0. The second reports whether the first words of the browser lines match. Try automatic line height alongside the default 135%. Optical size is independent of the display size. Use the ligature toggle to check both settings. The Firefox screenshot uses the initial settings.
 
-Print the four A4 pages at actual size. The paragraphs use vector outlines shaped by HarfBuzz at 7, 10 and 17.28 TeX points converted to physical PostScript points. Page 3 shows bold. Page 4 uses shorter excerpts. Each page ends with an enlarged spacing line at maximum grade. The proof uses fixed 135% line height. We reviewed the rendered PDF on screen. Physical printing and project author acceptance are pending.
+Print the four A4 pages at actual size. The paragraphs use vector outlines shaped by HarfBuzz at 7, 10 and 17.28 TeX points converted to physical PostScript points. Page 3 shows bold. Page 4 uses shorter excerpts. Each page ends with an enlarged spacing line at maximum grade. The proof uses fixed 135% line height. We reviewed the rendered PDF on screen. The project author approved the screen review. Physical printing remains unverified.
 
-The 7 pt design takes more horizontal space and its counters look tighter at +175. At 10 pt the added density is easier to compare across adjacent lines. The 17.28 pt design has finer crossbars and more contrast. The screen proof keeps the 0.140 vertical metrics to clear accented capitals. Automatic leading depends on the application.
+The 7 pt design takes more horizontal space and its counters look tighter at +175. At 10 pt the added density is easier to compare across adjacent lines. The 17.28 pt design has finer crossbars and more contrast. The ascender and descender still clear accented capitals. The OS/2 cap height and x-height come from the tops of H and x at grade zero (2733 and 1723 units at the default location). MVAR follows optical size and weight while keeping these heights fixed across grades. This lets Typst use cap height for the top edge of text.
+
+At optical sizes up to 5 PostScript points, including the 5 TeX pt master, GSUB FeatureVariations replaces liga with an empty lookup list. The five f sequences stay separate even with liga enabled. Above that boundary the usual liga control applies. The audit checks both sides of the cutoff.
+
+The bold reference is Knuth’s unextended cmb10. At the 10 TeX pt design, “Bibliografía” advances 20,288 units at weight 400 and 20,611 at 700 across all tested grades. The difference is intentionally modest.
 
 ## Spacing decisions
 
