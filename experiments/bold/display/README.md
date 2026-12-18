@@ -12,7 +12,7 @@ The prototype uses the original cmbx5 through cmbx10 and cmbx12 for weight 700. 
 
 ## Verification
 
-The full grid covers 560 locations and 6,720 paragraph layouts. At the 10 pt design, Bibliografía advances 20,288 units in regular and 23,592 in bold at all grades tested. At 12 and 17.28 pt the bold word advances 23,028 units. The test also compares shaped runs with all five ligatures enabled and disabled across the two upper anchors.
+The full grid covers 560 locations and 6,720 paragraph layouts. At the 10 pt design, Bibliografía advances 20,288 units in regular and 23,312 in bold at all grades tested. At 12 and 17.28 pt the bold word advances 22,788 units. The test also compares shaped runs with all five ligatures enabled and disabled across the two upper anchors.
 
 At weight 400 the project text samples produced identical glyph IDs, advances and offsets to 0.2 at each optical anchor at grade zero. The build refits contours jointly across masters, so this check does not imply byte-identical outlines. Across the bold anchors the largest measured advance difference against the source TFM for ASCII letters and digits was 1.40 units or less per 4,000. The five ligatures differed by less than half a unit.
 

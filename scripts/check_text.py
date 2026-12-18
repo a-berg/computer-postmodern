@@ -128,8 +128,13 @@ def main():
                     assert len(shape(font, seq, True)) == (len(seq) if s == 5 else 1)
                 if s == 10 and w in (400, 700):
                     advance = sum(r[1] for r in shape(font, "Bibliografía", True))
-                    bold = 23592 if EXTENDED else 20611
+                    bold = 23312 if EXTENDED else 20611
                     assert advance == {400: 20288, 700: bold}[w], loc
+                if EXTENDED:
+                    pair = shape(font, "fí", False)
+                    assert pair == shape(font, "fí", True), loc
+                    left, right = pair
+                    assert left[1] == font.get_glyph_h_advance(left[0]), loc
                 paths = outlines(font)
                 assert len(paths) == 132
                 for gid, p in paths.items():
@@ -176,6 +181,8 @@ def main():
                             )
                 for text, liga in PAIRS:
                     run = shape(font, text, liga)
+                    if EXTENDED:
+                        assert run == shape(font, normalize("NFD", text), liga), loc
                     data.append(run)
                     for a, b, area in contacts(paths, run):
                         issues.append(

@@ -107,6 +107,10 @@ def accents(m, extra):
     for (a, b), value in list(m.kerning.items()):
         for left in [a] + aliases.get(a, []):
             for right in [b] + aliases.get(b, []):
+                # The f/i clearance protects the dot. The acute replaces it
+                # and the text stage checks the actual contours separately.
+                if EXTENDED and (left, right) == ("f", "iacute"):
+                    continue
                 m.kerning[left, right] = value
     m.features.text += "\nmarkClass [" + " ".join(marks) + "] <anchor 0 0> @TOP;\n"
     m.features.text += "feature ccmp { sub i' @TOP by dotlessi; } ccmp;\n"

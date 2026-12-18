@@ -5,7 +5,10 @@ from pathlib import Path
 from subprocess import check_output, run
 from xml.etree import ElementTree
 
+from fontTools.agl import toUnicode
 from fontTools.ttLib import TTFont
+from ufoLib2 import Font
+from build_spanish import ACCENTED, glyphname
 from fontTools.varLib.instancer import instantiateVariableFont
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,6 +55,22 @@ def check(pdf):
                     raise ValueError("Missing embedded review font")
 
 
+def accent_proof():
+    # Include pairs active at any anchor, even when zero at the displayed size.
+    names = set(map(glyphname, ACCENTED))
+    pairs = set()
+    for path in (ROOT / "build/bx/text").glob("Roman-*-G0.ufo"):
+        for key, value in Font.open(path).kerning.items():
+            if value and names.intersection(key):
+                pairs.add("".join("ff" if n == "ff" else toUnicode(n) for n in key))
+    if not pairs or "fí" in pairs:
+        raise ValueError("Check the corrected Spanish masters")
+    (OUT / "pairs.json").write_text(json.dumps(sorted(pairs), ensure_ascii=False))
+    source = OUT / "accents.typ"
+    source.write_text((ROOT / "specimens/accents.typ").read_text())
+    run(["typst", "compile", "--font-path", FONTS, source], check=True)
+
+
 def main():
     FONTS.mkdir(exist_ok=True, parents=True)
     for version, folder in (("020", "build/text"), ("021", "build/bx/text")):
@@ -66,6 +85,7 @@ def main():
     pdf = OUT / "review.pdf"
     run(["typst", "compile", "--font-path", FONTS, source, pdf], check=True)
     check(pdf)
+    accent_proof()
     run(["pdftoppm", "-f", "2", "-singlefile", "-scale-to", "1350", "-png",
          pdf, OUT / "screen"], check=True)
 

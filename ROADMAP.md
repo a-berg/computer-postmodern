@@ -2,6 +2,10 @@
 
 The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 aims to support multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
 
+## Completed review · 0.2.1
+
+[Bold Extended and Spanish kerning](experiments/bold/review/README.md) use the original cmbx designs through 12 pt and the LaTeX display fallback at 17.28 pt. The 0.2 build remains available for comparison.
+
 ## Completed review · 0.2
 
 [Roman text and bilingual proofs](experiments/text/README.md) passed the author review in [#10](https://github.com/a-berg/computer-postmodern/issues/10). The build covers core Roman and Spanish text with grade-independent spacing, optical ligatures and variable cap and x-heights. Physical print quality remains unverified.
