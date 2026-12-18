@@ -5,7 +5,7 @@ import unicodedata
 from build_ligatures import compensate_rounding
 from build_roman import KEYS, glyphname
 from build_roman import OUT as BASE
-from build_weight import compile_designspace, coordinate, driver, grade
+from build_weight import BUILD, EXTENDED, compile_designspace, coordinate, driver, grade
 from fontTools.designspaceLib import DesignSpaceDocument
 from fontTools.pens.transformPen import TransformPen
 from opsz_fit import compatible
@@ -13,7 +13,7 @@ from opsz_sources import ROOT, source, trace
 from ufoLib2 import Font
 from weight_fit import landmarks
 
-OUT = ROOT / "build/spanish"
+OUT = BUILD / "spanish"
 TARGET = OUT / "ComputerPostmodern-Test.ttf"
 ACCENTED = "áéíóúüñÁÉÍÓÚÜÑ"
 MARKS = "\u0301\u0308\u0303"
@@ -21,9 +21,9 @@ SYMBOLS = "ı" + MARKS + "¡¿"
 
 
 def extract(s, w):
-    slots = "".join(
-        map(chr, (16, 19, 127, 126, 14 if s == 5 else 60, 15 if s == 5 else 62))
-    )
+    # cmr5 uses ligs=1 and remaps inverted punctuation. cmbx5 uses ligs=2.
+    inverted = (14, 15) if s == 5 and not (EXTENDED and w == 700) else (60, 62)
+    slots = "".join(map(chr, (16, 19, 127, 126, *inverted)))
     frames, widths, _ = source(s, 2048, driver(s, w), slots)
     return {
         c: (trace(frames[slot], 2048, OUT, f"{s}-{w}-{ord(c)}"), widths[slot])

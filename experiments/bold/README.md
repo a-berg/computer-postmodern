@@ -4,7 +4,9 @@
 
 ![Original CM designs at 10 TeX pt](comparison.png)
 
-## Recommendation for review
+See the [17.28 pt LaTeX comparison and CPM prototype](display/README.md) for the subsequent decision.
+
+## Initial recommendation for review
 
 Use the seven original Bold Extended designs as references for weight 700. At 10 TeX pt both bold designs specify a lowercase stem of 41/36 pt. The wider o and e of cmbx10 leave more room inside the letters. The advance of Hamburgefontsiv increases by 15.82% over cmr10 in cmbx10 and by 1.07% in cmb10. In the bilingual line the increases are 15.03% and 0.38%.
 

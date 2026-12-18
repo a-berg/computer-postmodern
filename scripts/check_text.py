@@ -12,13 +12,14 @@ import uharfbuzz as hb
 from build_ligatures import LIGS
 from build_spanish import ACCENTED, ROOT, coordinate
 from build_spanish import TARGET as INPUT
+from build_weight import BUILD, EXTENDED
 from check_ligatures import shape
 from check_roman import GRADES, GRID, SAMPLES
 from check_spanish import TEXTS
 from fontTools.ttLib import TTFont
 from opsz_sources import UPM
 
-OUT = ROOT / "build/text"
+OUT = BUILD / "text"
 TARGET = OUT / "ComputerPostmodern-Test.ttf"
 TEXT = json.loads((ROOT / "specimens/text.json").read_text())
 
@@ -102,6 +103,17 @@ def main():
             r.VarRegionAxis[idx].PeakCoord
             for r in vf[tag].table.VarStore.VarRegionList.Region
         )
+    if EXTENDED:
+        # The upper bold endpoint must retain the 12 pt advances and kerning.
+        for g in GRADES:
+            for liga in (False, True):
+                for size in (12, 17.28):
+                    font.set_variations(dict(opsz=coordinate(size), wght=700, GRAD=g))
+                    run = shape(font, "Bibliografía ff fi fl ffi ffl ¡Oficio!", liga)
+                    if size == 12:
+                        reference = run
+                    else:
+                        assert run == reference, (g, liga)
     issues = []
     counts = Counter()
     topology = {}
@@ -116,7 +128,8 @@ def main():
                     assert len(shape(font, seq, True)) == (len(seq) if s == 5 else 1)
                 if s == 10 and w in (400, 700):
                     advance = sum(r[1] for r in shape(font, "Bibliografía", True))
-                    assert advance == {400: 20288, 700: 20611}[w], loc
+                    bold = 23592 if EXTENDED else 20611
+                    assert advance == {400: 20288, 700: bold}[w], loc
                 paths = outlines(font)
                 assert len(paths) == 132
                 for gid, p in paths.items():

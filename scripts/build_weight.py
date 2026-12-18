@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import os
 from copy import deepcopy
 
 import numpy as np
@@ -13,7 +14,9 @@ from opsz_sources import INK, NAMES, ROOT, SIZES, SOURCE, source, trace
 from ufoLib2 import Font
 from weight_fit import landmarks
 
-OUT = ROOT / "build/weight"
+EXTENDED = os.environ.get("CPM_BOLD") == "cmbx"
+BUILD = ROOT / ("build/bx" if EXTENDED else "build")
+OUT = BUILD / "weight"
 TARGET = OUT / "ComputerPostmodern-Test.ttf"
 FAMILY = "Computer Postmodern Test"
 WEIGHTS = (400, 700)
@@ -28,6 +31,9 @@ def driver(size, weight):
     regular = ROOT / SOURCE / f"cmr{int(size)}.mf"
     if weight == 400:
         return regular
+    if EXTENDED:
+        # LaTeX OT1/cmr/bx/n scales cmbx12 at larger display sizes.
+        return ROOT / SOURCE / f"cmbx{min(int(size), 12)}.mf"
     if size == 10:
         return ROOT / SOURCE / "cmb10.mf"
     # Transfer the unextended bold difference in em units to each optical design.

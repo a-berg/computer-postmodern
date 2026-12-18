@@ -1,0 +1,35 @@
+% Reproduce the standard OT1 font selection without external packages.
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\documentclass{article}
+\pagestyle{empty}
+\pdfpagewidth=440pt
+\pdfpageheight=346pt
+\setlength{\hoffset}{-1in}
+\setlength{\voffset}{-1in}
+\setlength{\oddsidemargin}{28pt}
+\setlength{\topmargin}{22pt}
+\setlength{\headheight}{0pt}
+\setlength{\headsep}{0pt}
+\setlength{\textwidth}{384pt}
+\setlength{\textheight}{308pt}
+\setlength{\parindent}{0pt}
+\newcommand{\sample}[2]{%
+  \begingroup
+  \fontsize{17.28}{21}\selectfont #2%
+  \edef\selected{\fontname\font}%
+  \typeout{#1: \selected}%
+  {\sffamily\mdseries\small #1\hfill\texttt{\selected}\par}
+  \vskip 6pt
+  \setbox0=\hbox{Hamburgefontsiv}\copy0\par
+  \vskip 2pt\hrule width\wd0 height0.4pt
+  \vskip 6pt
+  Bibliograf\'ia y referencias\par
+  \endgroup\vskip 15pt}
+\begin{document}
+{\sffamily\bfseries\large Computer Modern\hfill 17.28 TeX pt\par}
+\vskip 18pt
+\sample{Regular}{}
+\sample{Default bold}{\bfseries}
+\sample{Compact bold}{\fontseries{b}\selectfont}
+\end{document}

@@ -1,15 +1,15 @@
 """Extend the Roman sources with CM ligatures from TeX slots 11–15."""
 
 from build_weight import OUT as BASE_DIR
-from build_weight import WEIGHTS, compile_designspace, coordinate, driver, grade
+from build_weight import BUILD, EXTENDED, WEIGHTS, compile_designspace, coordinate, driver, grade
 from fontTools.designspaceLib import DesignSpaceDocument
 from fontTools.pens.transformPen import TransformPen
 from opsz_fit import compatible
-from opsz_sources import ROOT, SIZES, source, trace
+from opsz_sources import SIZES, source, trace
 from ufoLib2 import Font
 from weight_fit import landmarks
 
-OUT = ROOT / "build/ligatures"
+OUT = BUILD / "ligatures"
 LIGS = ("ff", "fi", "fl", "ffi", "ffl")
 SLOTS = "".join(map(chr, range(11, 16)))
 
@@ -77,8 +77,9 @@ def main():
             drawings[name][i].replay(TransformPen(glyph.getPen(), (4, 0, 0, 4, 0, 0)))
         if loc["Grade"]:
             grade(master, loc["Grade"], glyphs=LIGS)
+        spacing_size = min(s, 12) if EXTENDED and w == 700 else s
         for c, values in zip("fil", CLEARANCE[w]):
-            master.kerning["f", c] = values[SIZES.index(s)] * 4
+            master.kerning["f", c] = values[SIZES.index(spacing_size)] * 4
         for (left, right), value in list(master.kerning.items()):
             if left == "f" and right in ("exclam", "question", "parenright"):
                 master.kerning["ff", right] = value

@@ -9,7 +9,7 @@ import uharfbuzz as hb
 from build_ligatures import compensate_rounding
 from build_spanish import OUT as BASE
 from build_spanish import TARGET as INPUT
-from build_weight import SIZES, WEIGHTS, compile_designspace, coordinate
+from build_weight import EXTENDED, SIZES, WEIGHTS, compile_designspace, coordinate
 from check_text import OUT, PAIRS, TARGET, outlines, shape
 from fontTools.designspaceLib import DesignSpaceDocument
 from fontTools.varLib.featureVars import (
@@ -124,7 +124,7 @@ def build(data):
         item.path = str(OUT / (item.name.replace(" ", "-") + ".ufo"))
         master.save(item.path, overwrite=True)
     ds.write(OUT / "CPM.designspace")
-    compile_designspace(OUT, TARGET, "0.200", compensate_rounding, small_size_ligatures)
+    compile_designspace(OUT, TARGET, "0.201" if EXTENDED else "0.200", compensate_rounding, small_size_ligatures)
 
 
 if __name__ == "__main__":

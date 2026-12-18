@@ -5,18 +5,20 @@ import string
 
 from build_ligatures import OUT as BASE
 from build_ligatures import compensate_rounding
-from build_weight import PARAMS, WEIGHTS, compile_designspace, coordinate, driver, grade
+from build_weight import (
+    BUILD, EXTENDED, PARAMS, WEIGHTS, compile_designspace, coordinate, driver, grade,
+)
 from fontTools.agl import UV2AGL
 from fontTools.designspaceLib import DesignSpaceDocument
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.reverseContourPen import ReverseContourPen
 from fontTools.pens.transformPen import TransformPen
 from opsz_fit import compatible
-from opsz_sources import INK, ROOT, SIZES, source, trace
+from opsz_sources import INK, SIZES, source, trace
 from ufoLib2 import Font
 from weight_fit import landmarks
 
-OUT = ROOT / "build/roman"
+OUT = BUILD / "roman"
 DIRECT = {
     c: ord(c) for c in string.ascii_letters + string.digits + "!#$%&()*+,-./:;=?@[]^~"
 }
@@ -247,6 +249,8 @@ def dash_metrics(extra, size, weight):
         def value(font):
             return 4 * PARAMS[font][key]["per_1000_design_size"]
 
+        if weight == 700 and EXTENDED:
+            return value(driver(size, weight).stem)
         result = value(f"cmr{int(size)}")
         if weight == 700:
             result += value("cmb10") - value("cmr10")

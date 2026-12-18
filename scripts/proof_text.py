@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import reportlab
+from build_weight import EXTENDED
 from check_text import OUT, ROOT, TARGET, TEXT, UPM, coordinate, hb, lines, shape
 from fontTools.pens.basePen import BasePen
 from reportlab.lib.pagesizes import A4
@@ -32,6 +33,9 @@ class PrintPen(BasePen):
 
 def main():
     html = (ROOT / "specimens/text.html").read_text()
+    version = "0.201" if EXTENDED else "0.200"
+    if EXTENDED:
+        html = html.replace("Roman 0.2", "Roman 0.2.1").replace("0.2 CANDIDATE", "0.2.1 PROTOTYPE")
     (OUT / "text.html").write_text(
         html.replace("/*SAMPLES*/null", json.dumps(TEXT, ensure_ascii=False))
     )
@@ -40,7 +44,7 @@ def main():
     pdfmetrics.registerFont(TTFont("VeraBold", str(fonts / "VeraBd.ttf")))
     pdf = Canvas(str(OUT / "reading.pdf"), pagesize=A4, invariant=1, pageCompression=1)
     pdf.setAuthor("Computer Postmodern")
-    pdf.setTitle("Computer Postmodern 0.200 | Roman text proofs")
+    pdf.setTitle(f"Computer Postmodern {version} | Roman text proofs")
     font = hb.Font(hb.Face(TARGET.read_bytes()))
 
     def label(x, y, t):
@@ -54,7 +58,7 @@ def main():
         size = coordinate(tex)
         pdf.setStrokeColorRGB(0.73, 0.7, 0.62)
         pdf.line(40, 792, 555, 792)
-        label(40, 806, "COMPUTER POSTMODERN     /     ROMAN  0.200")
+        label(40, 806, f"COMPUTER POSTMODERN     /     ROMAN  {version}")
         label(473, 806, f"A4     /     {page:02}   of   04")
         pdf.setFillColorRGB(0.10, 0.10, 0.10)
         pdf.setFont("Vera", 16)

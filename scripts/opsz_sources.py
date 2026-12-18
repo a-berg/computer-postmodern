@@ -22,6 +22,9 @@ def source(size, ppem, driver=None, ink=INK):
     OUT.mkdir(exist_ok=True, parents=True)
     driver = driver or ROOT / SOURCE / f"cmr{int(size)}.mf"
     name = driver.stem
+    # Rasterize a reused design at its native size to keep ppem constant.
+    if name == "cmbx12":
+        size = 12
     job = f"cpmsrc-{name}-{ppem}"
     selected = " or ".join(f"(charcode={ord(c)})" for c in ink)
     mode = (

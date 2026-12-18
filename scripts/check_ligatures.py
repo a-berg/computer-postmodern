@@ -5,7 +5,7 @@ import json
 import numpy as np
 import pathops
 import uharfbuzz as hb
-from build_ligatures import LIGS
+from build_ligatures import LIGS, OUT
 from build_weight import TARGET as BASE
 from build_weight import coordinate
 from check_opsz import line
@@ -14,11 +14,9 @@ from cm_contours import render
 from fontTools.designspaceLib import DesignSpaceDocument
 from fontTools.ttLib import TTFont
 from fontTools.varLib import interpolatable
-from opsz_sources import ROOT
 from PIL import Image, ImageDraw, ImageFont
 from ufoLib2 import Font
 
-OUT = ROOT / "build/ligatures"
 TARGET = OUT / BASE.name
 WORDS = "ff fi fl ffi ffl   offer film flat"
 
