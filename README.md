@@ -16,6 +16,8 @@ The font defaults to grade 0. The usual range extends to +140, close to the dark
 
 ## Explore the project
 
+- [0.3 development · Variable small capitals](experiments/smallcaps/README.md)
+
 - [Spanish text and combining marks](experiments/spanish/README.md) · [Core Roman alphabet](experiments/roman/README.md)
 
 - [0.2 development · Standard f ligatures and spacing](experiments/ligatures/README.md)

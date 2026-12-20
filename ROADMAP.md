@@ -4,7 +4,7 @@ The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](h
 
 ## In progress · 0.3
 
-[Review the small-cap pilot](experiments/caps/README.md) before extending the repertoire and design space in [#11](https://github.com/a-berg/computer-postmodern/issues/11).
+[Variable small capitals](experiments/smallcaps/README.md) extend the approved pilot to the Roman repertoire. [Editorial features and figures](https://github.com/a-berg/computer-postmodern/issues/12) follow.
 
 ## Completed review · 0.2.1
 
