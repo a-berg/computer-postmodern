@@ -2,6 +2,10 @@
 
 The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 aims to support multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
 
+## Multilingual text · 0.5
+
+[Language targets and review criteria](docs/languages.md) cover nine Latin languages, Modern Greek, Russian and Ukrainian.
+
 ## Italic and family integration · 0.4
 
 [Text italic and oblique comparison](experiments/italic/README.md) records the decision to use separate Roman and Italic variable faces. [Family proofs](experiments/family/README.md) compare linked styles, small caps and figures in Firefox and Typst.
@@ -32,7 +36,7 @@ The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](h
 
 ## Work that can start early
 
-- During 0.2, define the language matrix in [#15](https://github.com/a-berg/computer-postmodern/issues/15) once the first accents work. Extended Latin, Greek and Cyrillic are candidates. Confirm languages, scripts and native review before committing to coverage. Greek math symbols alone do not establish Greek text support.
+- During 0.2, define the language matrix in [#15](https://github.com/a-berg/computer-postmodern/issues/15) once the first accents work. The author selected extended Latin, Greek and Cyrillic. Obtain native review before claiming support. Greek math symbols alone do not establish Greek text support.
 - Run the small math experiment in [#18](https://github.com/a-berg/computer-postmodern/issues/18) alongside Roman development. Decide on font packaging, supported engines, symbol scope and axis behavior from working formulas. The full math build can proceed independently of italic and multilingual text until joint review.
 - After the first Roman text build, trial hinting and automate regression checks in [#21](https://github.com/a-berg/computer-postmodern/issues/21) and [#22](https://github.com/a-berg/computer-postmodern/issues/22). Repeat on the finished family. The 1.0 milestone owns final verification.
 - True italic is in scope. Decide whether an additional oblique adds value in [#13](https://github.com/a-berg/computer-postmodern/issues/13). Sans serif and monospaced families remain outside the 1.0 plan.
