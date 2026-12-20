@@ -25,7 +25,7 @@ def force_marks(vf):
     return hb.Font(hb.Face(buf.getvalue()))
 
 
-def check_marks(font, paths, loc):
+def check_marks(font, paths, loc, slope=0):
     font.set_variations(loc)
     for c in LETTERS[26:] + LETTERS[26:].upper():
         text = normalize("NFD", c)
@@ -33,13 +33,17 @@ def check_marks(font, paths, loc):
         base, mark = shape(font, text, mode)
         assert font.glyph_to_string(base[0]) == sc(text[0]), (loc, c, base)
         assert font.glyph_to_string(mark[0]) == glyphname(text[1])
-        assert mark[1] == 0 and abs(base[1] / 2 + mark[3]) <= 2, (loc, c, mark)
+        assert mark[1] == 0 and abs(base[1] / 2 + mark[3] - slope * mark[4]) <= 2, (
+            loc,
+            c,
+            mark,
+        )
         assert paths[mark[0]].bounds[1] + mark[4] > paths[base[0]].bounds[3], (loc, c)
 
 
-def main():
-    font = hb.Font(hb.Face(TARGET.read_bytes()))
-    forced = force_marks(TTFont(TARGET))
+def main(target=TARGET, report_path=OUT / "audit.json", slope=0):
+    font = hb.Font(hb.Face(target.read_bytes()))
+    forced = force_marks(TTFont(target))
     alphabet = LETTERS + LETTERS.upper()
     sample = alphabet + PUNCT
     pairs = " ".join(
@@ -56,7 +60,12 @@ def main():
                 loc = {"opsz": coordinate(s), "wght": w, "GRAD": g}
                 font.set_variations(loc)
                 paths = outlines(font)
-                check_marks(forced, paths, loc)
+                check_marks(forced, paths, loc, slope)
+                if slope:
+                    paths = {
+                        gid: p.transform(1, 0, -slope, 1, 0, 0)
+                        for gid, p in paths.items()
+                    }
                 for c in LETTERS:
                     p = paths[font.get_glyph_from_name(sc(c))]
                     count = len(list(p.contours))
@@ -92,12 +101,12 @@ def main():
                         ] += 1
         print(s, issues.most_common(10), flush=True)
     report = {
-        "sha256": sha256(TARGET.read_bytes()).hexdigest(),
+        "sha256": sha256(target.read_bytes()).hexdigest(),
         "locations": len(GRID) * 5 * len(GRADES),
         "pairs": len(pairs.split()),
         "issues": dict(issues),
     }
-    (OUT / "audit.json").write_text(json.dumps(report, indent=2) + "\n")
+    report_path.write_text(json.dumps(report, indent=2) + "\n")
     if issues:
         raise ValueError(issues)
 

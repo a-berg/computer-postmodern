@@ -4,7 +4,7 @@ The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](h
 
 ## Italic and family integration · 0.4
 
-[Text italic and oblique comparison](experiments/italic/README.md) records the decision to use separate Roman and Italic variable faces.
+[Text italic and oblique comparison](experiments/italic/README.md) records the decision to use separate Roman and Italic variable faces. [Family proofs](experiments/family/README.md) compare linked styles, small caps and figures in Firefox and Typst.
 
 ## Roman features · 0.3
 

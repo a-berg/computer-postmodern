@@ -15,19 +15,26 @@ from opsz_sources import ROOT
 from space_italic import FINAL
 
 
-def main():
-    target = FINAL / TARGET.name
+def main(
+    target=FINAL / TARGET.name,
+    reference=ROOT / "build/bx/text" / "ComputerPostmodern-Test.ttf",
+    report_path=FINAL / "audit.json",
+    slanted=True,
+):
     vf = TTFont(target)
-    roman = TTFont(ROOT / "build/bx/text" / "ComputerPostmodern-Test.ttf")
+    roman = TTFont(reference)
     assert vf.getBestCmap() == roman.getBestCmap()
-    assert vf["head"].macStyle == 2 and vf["OS/2"].fsSelection & 1
-    assert vf["name"].getDebugName(2) == "Italic"
+    assert (
+        vf["head"].macStyle == 2 * slanted
+        and bool(vf["OS/2"].fsSelection & 1) == slanted
+    )
+    assert vf["name"].getDebugName(2) == ("Italic" if slanted else "Regular")
     differences = [
         n
         for n in vf.getGlyphOrder()
         if vf["glyf"][n].numberOfContours != roman["glyf"][n].numberOfContours
     ]
-    assert "g" in differences
+    assert ("g" in differences) == slanted
     font = hb.Font(hb.Face(target.read_bytes()))
     issues = Counter()
     topology = {}
@@ -66,6 +73,8 @@ def main():
                 upright = {
                     gid: p.transform(1, 0, -0.25, 1, 0, 0) for gid, p in paths.items()
                 }
+                if not slanted:
+                    upright = paths
                 for run in data:
                     assert not any(row[4] for row in run)
                     for a, b, _ in contacts(upright, run):
@@ -82,7 +91,7 @@ def main():
         "different_contour_counts": differences,
         "issues": dict(issues),
     }
-    (FINAL / "audit.json").write_text(json.dumps(report, indent=2) + "\n")
+    report_path.write_text(json.dumps(report, indent=2) + "\n")
     if issues:
         raise ValueError(issues)
 

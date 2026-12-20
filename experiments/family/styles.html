@@ -1,0 +1,26 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Computer Postmodern 0.4 — family selection</title>
+<style>
+@font-face { font-family: CPM; src: url(../../build/family/variable/ComputerPostmodernTest-Regular.ttf); font-weight:400 700 }
+@font-face { font-family: CPM; src: url(../../build/family/variable/ComputerPostmodernTest-Italic.ttf); font-weight:400 700; font-style:italic }
+body { margin: 50px; color: #152735; font: 32px/1.45 CPM; font-synthesis:none; font-optical-sizing:none; }
+header { font: 18px sans-serif; letter-spacing: 2px; color:#087468 }
+p {max-width: 920px}
+small {font-size: 1em; font-variant:small-caps oldstyle-nums}
+section {border-top:1px solid #ccc; padding: 18px 0}
+</style>
+<header>COMPUTER POSTMODERN &nbsp; / &nbsp; VARIABLE &nbsp; / &nbsp; 0.4</header>
+<p>En el capítulo <b>El equilibrio</b>, la autora distingue entre <i>estabilidad local</i> y <b><i>estabilidad global</i></b>. El apéndice incluye una <b>bibliografía</b> y un <i>índice de figuras</i>.</p>
+<script>
+for(const grade of [0,140]){
+ const section=document.body.appendChild(document.createElement('section'))
+ section.style.fontVariationSettings='"GRAD" '+grade
+ section.innerHTML='<header>GRAD '+grade+'</header>'
+ for(const tag of ['span','i','b','b i']){
+   let row=section.appendChild(document.createElement('div'))
+   for(const name of tag.split(' ')) row=row.appendChild(document.createElement(name))
+   row.innerHTML='Hamburgefontsiv &nbsp; Oficina &nbsp; <small>Íñigo y Ñandú &nbsp; 0123456789</small>'
+ }
+}
+</script>

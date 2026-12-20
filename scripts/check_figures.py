@@ -79,8 +79,8 @@ def check(font, loc):
     return data
 
 
-def main():
-    font = hb.Font(hb.Face(TARGET.read_bytes()))
+def main(target=TARGET, report_path=OUT / "audit.json"):
+    font = hb.Font(hb.Face(target.read_bytes()))
     issues = Counter()
     topology = {}
     combos = " ".join(a + b for a, b in product(digits, repeat=2))
@@ -141,11 +141,11 @@ def main():
                 assert data == baseline, loc
         print(s, issues.most_common(12), flush=True)
     report = {
-        "sha256": sha256(TARGET.read_bytes()).hexdigest(),
+        "sha256": sha256(target.read_bytes()).hexdigest(),
         "locations": len(GRID) * 5 * len(GRADES),
         "issues": dict(issues),
     }
-    (OUT / "audit.json").write_text(json.dumps(report, indent=2) + "\n")
+    report_path.write_text(json.dumps(report, indent=2) + "\n")
     if issues:
         raise ValueError(issues)
 

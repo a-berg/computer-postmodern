@@ -1,0 +1,19 @@
+{
+  "sha256": "ec7f393ca6ae5e4da683b0aa6c3bfef4b7e5da2c6c86d0f753a0a4d956be2886",
+  "locations": 560,
+  "different_contour_counts": [
+    "g",
+    "four",
+    "ampersand",
+    "dollar",
+    "ff",
+    "ffi",
+    "ffl",
+    "four.dnom",
+    "four.numr",
+    "four.pnum",
+    "four.subs",
+    "four.sups"
+  ],
+  "issues": {}
+}

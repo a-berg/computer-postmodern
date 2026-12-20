@@ -25,7 +25,11 @@ def extract(w, s):
     driver = f"cmr{int(s)}" if w == 400 else f"cmbx{s}"
     mf = (ROOT / SOURCE / f"{driver}.mf").read_text().split("generate roman")[0]
     mf = mf.replace("THIS IS THE OFFICIAL", "BASED ON THE OFFICIAL")
-    path = OUT / f"cpmold{int(s)}w{w}.mf"
+    return capture(w, s, mf, OUT)
+
+
+def capture(w, s, mf, out):
+    path = out / f"cpmold{int(s)}w{w}.mf"
     path.write_text(
         mf
         + """
@@ -38,12 +42,12 @@ bye.
 """
     )
     frames, widths, _ = source(s, 2048, path, digits, program=("olddig",))
-    return {c: trace(frames[c], 2048, OUT, f"{s}-{w}-{c}") for c in digits}, widths
+    return {c: trace(frames[c], 2048, out, f"{s}-{w}-{c}") for c in digits}, widths
 
 
-def generate():
-    OUT.mkdir(exist_ok=True, parents=True)
-    refs = [extract(*key) for key in KEYS]
+def generate(out=OUT, extractor=extract):
+    out.mkdir(exist_ok=True, parents=True)
+    refs = [extractor(*key) for key in KEYS]
     drawings = {
         c: compatible([r[0][c] for r in refs], c, align=landmarks) for c in digits
     }
@@ -53,7 +57,7 @@ def generate():
             glyph = m.newGlyph(glyphname(c) + ".tosf")
             glyph.width = round(refs[i][1][c])
             drawings[c][i].replay(TransformPen(glyph.getPen(), (4, 0, 0, 4, 0, 0)))
-        m.save(OUT / f"old-{s}-{w}.ufo", overwrite=True)
+        m.save(out / f"old-{s}-{w}.ufo", overwrite=True)
 
 
 def alternate(m, name, source_glyph, scale=1, dx=0, dy=0, width=None):
@@ -139,6 +143,54 @@ feature case {
 CASE = "()[]{}-–—«»¡¿"
 
 
+def extend(m, s, w, g, out=OUT, base=BASE, prepare=None):
+    old = Font.open(out / f"old-{s}-{w}.ufo")
+    if prepare:
+        prepare(old)
+    if g:
+        grade(
+            old,
+            g,
+            radius=340,
+            glyphs=[glyph.name for glyph in old if glyph.name != "two.tosf"],
+        )
+        grade(old, g, radius=460, glyphs=["two.tosf"])
+    for glyph in old:
+        m.addGlyph(glyph)
+    # Reuse a smaller optical design for reduced figures. Freeze its
+    # metrics across grade and centre the two heights on the same axis.
+    subsize = min(SIZES, key=lambda a: abs(a - min(s, 12 if w == 700 else s) * 0.65))
+    reduced = Font.open(base / f"Roman-{subsize}-{w}-G{g}.ufo")
+    for c in digits:
+        name = glyphname(c)
+        width = m[name].width
+        assert m[name + ".tosf"].width == width
+        factor = (1, 0.87, 0.98, 0.99, 1.04, 0.98, 1, 0.97, 0.99, 1)[int(c)]
+        advance = round(width * factor)
+        for src, dst in (("", ".pnum"), (".tosf", ".posf")):
+            alternate(
+                m,
+                name + dst,
+                m[name + src],
+                dx=round((advance - width) / 2),
+                width=advance,
+            )
+        for tag, shift in (("numr", 1250), ("dnom", 0)):
+            alternate(m, name + "." + tag, reduced[name], 0.55, dy=shift)
+    for c in digits + "+-()":
+        name = glyphname(c)
+        for tag, shift in (("sups", 1520), ("subs", -450 if c in digits else -350)):
+            alternate(m, name + "." + tag, reduced[name], 0.63, dy=shift)
+    for c in CASE:
+        name = glyphname(c)
+        rise = 365 if c in "()[]{}" else 480
+        if c in "¡¿":
+            rise = 720
+        alternate(m, name + ".case", m[name], dy=rise)
+    fraction_bar(m, w, g)
+    m.features.text += "\n" + features()
+
+
 def assemble():
     ds = DesignSpaceDocument.fromfile(BASE / "CPM.designspace")
     for item in ds.sources:
@@ -146,51 +198,7 @@ def assemble():
         w, g = int(loc["Weight"]), int(loc["Grade"])
         s = min(SIZES, key=lambda a: abs(coordinate(a) - loc["OpticalSize"]))
         m = Font.open(item.path)
-        old = Font.open(OUT / f"old-{s}-{w}.ufo")
-        if g:
-            grade(
-                old,
-                g,
-                radius=340,
-                glyphs=[glyph.name for glyph in old if glyph.name != "two.tosf"],
-            )
-            grade(old, g, radius=460, glyphs=["two.tosf"])
-        for glyph in old:
-            m.addGlyph(glyph)
-        # Reuse a smaller optical design for reduced figures. Freeze its
-        # metrics across grade and centre the two heights on the same axis.
-        subsize = min(
-            SIZES, key=lambda a: abs(a - min(s, 12 if w == 700 else s) * 0.65)
-        )
-        reduced = Font.open(BASE / f"Roman-{subsize}-{w}-G{g}.ufo")
-        for c in digits:
-            name = glyphname(c)
-            width = m[name].width
-            assert m[name + ".tosf"].width == width
-            factor = (1, 0.87, 0.98, 0.99, 1.04, 0.98, 1, 0.97, 0.99, 1)[int(c)]
-            advance = round(width * factor)
-            for src, dst in (("", ".pnum"), (".tosf", ".posf")):
-                alternate(
-                    m,
-                    name + dst,
-                    m[name + src],
-                    dx=round((advance - width) / 2),
-                    width=advance,
-                )
-            for tag, shift in (("numr", 1250), ("dnom", 0)):
-                alternate(m, name + "." + tag, reduced[name], 0.55, dy=shift)
-        for c in digits + "+-()":
-            name = glyphname(c)
-            for tag, shift in (("sups", 1520), ("subs", -450 if c in digits else -350)):
-                alternate(m, name + "." + tag, reduced[name], 0.63, dy=shift)
-        for c in CASE:
-            name = glyphname(c)
-            rise = 365 if c in "()[]{}" else 480
-            if c in "¡¿":
-                rise = 720
-            alternate(m, name + ".case", m[name], dy=rise)
-        fraction_bar(m, w, g)
-        m.features.text += "\n" + features()
+        extend(m, s, w, g)
         item.path = str(OUT / (item.name.replace(" ", "-") + ".ufo"))
         m.save(item.path, overwrite=True)
     ds.write(OUT / "CPM.designspace")
