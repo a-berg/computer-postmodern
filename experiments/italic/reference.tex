@@ -1,0 +1,37 @@
+% Compare unmodified TeX fonts at equal display sizes with natural kerning.
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\documentclass{article}
+\pagestyle{empty}
+\pdfpagewidth=520pt
+\pdfpageheight=715pt
+\hoffset=-1in
+\voffset=-1in
+\oddsidemargin=32pt
+\topmargin=32pt
+\headheight=0pt
+\headsep=0pt
+\textwidth=456pt
+\textheight=650pt
+\parindent=0pt
+\newcommand{\sample}[2]{%
+  \begingroup
+  {\sffamily\bfseries #1\hfill\texttt{#2}\par}
+  \vskip 6pt
+  \font\detail=#2 at 30pt
+  \font\reading=#2 at 15pt
+  {\detail a g f j y z \quad fine office fly\par}
+  \vskip 8pt
+  {\reading La dif\'{\i}cil tarea de escribir con fluidez.\par}
+  \vskip 14pt\hrule\vskip 13pt
+  \endgroup}
+\begin{document}
+{\sffamily\Large Computer Modern\hfill Text styles\par}
+\vskip 22pt
+\sample{Roman}{cmr10}
+\sample{Slanted Roman}{cmsl10}
+\sample{Text Italic}{cmti10}
+\sample{Bold Extended}{cmbx10}
+\sample{Slanted Bold Extended}{cmbxsl10}
+\sample{Bold Extended Italic}{cmbxti10}
+\end{document}

@@ -2,6 +2,10 @@
 
 The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 aims to support multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
 
+## Italic and family integration · 0.4
+
+[Text italic and oblique comparison](experiments/italic/README.md) records the decision to use separate Roman and Italic variable faces.
+
 ## Roman features · 0.3
 
 [Variable small capitals](experiments/smallcaps/README.md) extend the approved pilot to the Roman repertoire. [Editorial features and figures](experiments/figures/README.md) complete the Roman 0.3 development build.

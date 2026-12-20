@@ -74,7 +74,7 @@ def guillemets(m, w, g):
             pen.closePath()
 
 
-def accents(m, extra):
+def accents(m, extra, slope=0):
     marks = []
     for c in SYMBOLS:
         glyph = extra[glyphname(c)]
@@ -90,6 +90,7 @@ def accents(m, extra):
     for c in bases:
         base = m[glyphname(c)]
         x, y = round(base.width / 2), 1060 if c.isupper() else 0
+        x += round(slope * y)
         base.appendAnchor({"name": "top", "x": x, "y": y})
         rules.append(f"pos base {base.name} <anchor {x} {y}> mark @TOP;")
     aliases = {}

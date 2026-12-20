@@ -1,0 +1,14 @@
+{
+  "sha256": "91f62b6d805be08e1765a70b12dc6ccb6dd270fa7de811846b59b809344cc8ac",
+  "locations": 560,
+  "different_contour_counts": [
+    "g",
+    "four",
+    "ampersand",
+    "dollar",
+    "ff",
+    "ffi",
+    "ffl"
+  ],
+  "issues": {}
+}
