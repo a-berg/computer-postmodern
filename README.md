@@ -16,6 +16,8 @@ The font defaults to grade 0. The usual range extends to +140, close to the dark
 
 ## Explore the project
 
+- [0.5 development · Nine Latin language proofs](experiments/latin/README.md) · [Language targets](docs/languages.md)
+
 - [0.4 development · Linked family and mixed paragraphs](experiments/family/README.md) · [Text italic](experiments/italic/README.md)
 
 - [0.3 development · Figures and editorial features](experiments/figures/README.md)

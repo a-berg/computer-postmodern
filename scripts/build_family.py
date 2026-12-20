@@ -40,7 +40,7 @@ def generate():
 FAMILY = "Computer Postmodern Test"
 
 
-def label(font, slanted, bold=False):
+def label(font, slanted, bold=False, version="0.400"):
     style = (
         ("Bold Italic" if slanted else "Bold")
         if bold
@@ -48,16 +48,16 @@ def label(font, slanted, bold=False):
     )
     ps = FAMILY.replace(" ", "") + "-" + style.replace(" ", "")
     names = font["name"]
-    font["head"].fontRevision = 0.4
+    font["head"].fontRevision = float(version)
     font["head"].macStyle = int(bold) + 2 * int(slanted)
     font["OS/2"].fsSelection = (32 * int(bold) + int(slanted)) or 64
     font["OS/2"].usWeightClass = 700 if bold else 400
     for key, value in {
         1: FAMILY,
         2: style,
-        3: "0.400;" + ps,
+        3: version + ";" + ps,
         4: FAMILY + " " + style,
-        5: "Version 0.400",
+        5: "Version " + version,
         6: ps,
         16: FAMILY,
         17: style,
