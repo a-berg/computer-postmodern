@@ -156,33 +156,33 @@ def master(g):
     return compile_master(m)
 
 
-def save(vf, style):
+def save(vf, style, folder=OUT, version="0.590"):
     family = "CPM Math " + style
     ps = family.replace(" ", "") + "-Regular"
     vf.recalcTimestamp = False
     vf["head"].created = vf["head"].modified = 3880137600
-    vf["head"].fontRevision = 0.59
+    vf["head"].fontRevision = float(version)
     vf["OS/2"].fsType = 0
     for k, v in {
         1: family,
         2: "Regular",
-        3: "0.590;" + ps,
+        3: version + ";" + ps,
         4: family + " Regular",
-        5: "Version 0.590",
+        5: "Version " + version,
         6: ps,
         16: family,
         17: "Regular",
     }.items():
         vf["name"].removeNames(nameID=k)
         vf["name"].setName(v, k, 3, 1, 1033)
-    path = OUT / (family.replace(" ", "") + ".ttf")
+    path = folder / (family.replace(" ", "") + ".ttf")
     vf.save(path)
     f = TTFont(path)
-    assert f["MATH"].table.MathVariants.VertGlyphCount == 4
+    assert f["MATH"].table.MathVariants.VertGlyphCount >= 4
     print(path, len(f.getBestCmap()))
 
 
-def main():
+def compile_math(master, math_table, folder=OUT, version="0.590"):
     ds = DesignSpaceDocument()
     ds.addAxis(
         AxisDescriptor(tag="GRAD", name="Grade", minimum=0, default=0, maximum=175)
@@ -197,10 +197,10 @@ def main():
         )
     vf, _, _ = build(ds)
     math_table(vf)
-    save(vf, "Axis")
+    save(vf, "Axis", folder, version)
     for g, name in ((0, "Static"), (140, "Book")):
-        save(instantiateVariableFont(vf, {"GRAD": g}), name)
+        save(instantiateVariableFont(vf, {"GRAD": g}), name, folder, version)
 
 
 if __name__ == "__main__":
-    main()
+    compile_math(master, math_table)

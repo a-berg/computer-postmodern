@@ -4,6 +4,8 @@ The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](h
 
 ## Math companion · 0.6
 
+[CM math core and alphabet sheets](experiments/math-core/README.md) include double-struck capitals, small letters and digits plus regular and bold Fraktur.
+
 [CM source inventory and engine proofs](experiments/math/README.md) compare static and variable delivery in LuaLaTeX and Typst.
 
 ## Multilingual text · 0.5

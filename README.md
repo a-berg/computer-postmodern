@@ -16,6 +16,9 @@ The font defaults to grade 0. The usual range extends to +140, close to the dark
 
 ## Explore the project
 
+- [0.6 development · Math companion, double-struck and Fraktur](experiments/math-core/README.md)
+- [Greek, Russian and Ukrainian reader studies](experiments/scripts/README.md)
+
 - [0.5 development · Nine Latin language proofs](experiments/latin/README.md) · [Language targets](docs/languages.md)
 
 - [0.4 development · Linked family and mixed paragraphs](experiments/family/README.md) · [Text italic](experiments/italic/README.md)
@@ -42,5 +45,7 @@ sha256sum -c SHA256SUMS
 ```
 
 Original contributions, including designs, editable sources, generated fonts and documentation, use the [SIL Open Font License 1.1](OFL.txt) (`OFL-1.1`). **Computer Postmodern** is a Reserved Font Name. Third parties distributing modified versions must choose a different name unless the relevant copyright holder gives explicit permission.
+
+The mathematical companion uses three [AMSFonts sources](sources/upstream/amsfonts/PROVENANCE.md) under the SIL OFL 1.1. Include their notices when distributing derived fonts.
 
 Third-party material under `sources/upstream/` retains its original notices and terms. The CM headers require modified files to be renamed. Preserve attribution and check the applicable terms before distributing derivatives. Latin Modern, New Computer Modern and MLModern serve only as optional visual references. Reusing any of their files, code or outlines would require a separate license review.

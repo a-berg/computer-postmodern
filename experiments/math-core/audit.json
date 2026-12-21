@@ -1,0 +1,74 @@
+{
+  "codepoints": 939,
+  "glyphs": 1337,
+  "vertical": 37,
+  "horizontal": 2,
+  "assemblies": 19,
+  "kerns": 119,
+  "accents": 707,
+  "italic_corrections": 267,
+  "lua": {
+    "Static": {
+      "raster": "bc8fcfcdf9c74bf8ca3814b967c9007459458684655a99e1d125db2d01765926",
+      "bounds": [
+        85,
+        85,
+        837,
+        1276
+      ],
+      "ink": 7410445
+    },
+    "Axis": {
+      "raster": "bc8fcfcdf9c74bf8ca3814b967c9007459458684655a99e1d125db2d01765926",
+      "bounds": [
+        85,
+        85,
+        837,
+        1276
+      ],
+      "ink": 7410445
+    },
+    "Book": {
+      "raster": "c8753c8495bc54768d81da33017a99d35a09c9ebb1a1992c438e56ad2953271b",
+      "bounds": [
+        85,
+        85,
+        838,
+        1280
+      ],
+      "ink": 9061986
+    }
+  },
+  "typst": {
+    "Static": {
+      "raster": "ba31302e4424033aabb0107a7c2aaec5aa0a04345de646368c59361732ccd39b",
+      "bounds": [
+        85,
+        75,
+        838,
+        1479
+      ],
+      "ink": 7704585
+    },
+    "Axis": {
+      "raster": "7adf15b9eff8324994c291b71968c344f78b7a01bae8409df6e55a965f4275be",
+      "bounds": [
+        85,
+        75,
+        838,
+        1479
+      ],
+      "ink": 7685725
+    },
+    "Book": {
+      "raster": "b3757baeb70a84a7975e439b8fdd78ed8ebe42c9465c9aa3bafe779268da53d2",
+      "bounds": [
+        85,
+        74,
+        839,
+        1483
+      ],
+      "ink": 9410256
+    }
+  }
+}
