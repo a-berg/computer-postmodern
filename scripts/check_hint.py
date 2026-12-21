@@ -7,7 +7,7 @@ from subprocess import run
 
 import review_mixed as mixed
 from fontTools.ttLib import TTFont
-from hint_trial import CONFIGS, OUT, ROOT, TAGS, TOOL, Raster, candidates, measure
+from hint_trial import CONFIGS, OUT, ROOT, TAGS, Raster, candidates, hint, measure
 from PIL import Image, ImageChops
 
 
@@ -56,7 +56,7 @@ def print_test(g, face):
     dest = OUT / f"G{g}"
     dest.mkdir(exist_ok=True)
     for p in src.glob("ComputerPostmodernTest-*.ttf"):
-        run([TOOL, *CONFIGS["natural"], p, dest / p.name], check=True)
+        hint(p, dest / p.name, CONFIGS["natural"])
     math = f"CPMMath{face}.ttf"
     copyfile(src / math, dest / math)
     pdf = dest / "review.pdf"

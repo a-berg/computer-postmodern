@@ -1,6 +1,8 @@
 """Measure actual FreeType rasterization of variable CPM text."""
 
 import json
+import os
+from importlib.resources import files as package_files
 from itertools import product
 from subprocess import run
 
@@ -13,7 +15,7 @@ from fontTools.ttLib import TTFont
 from proof_caps import shape
 
 OUT = ROOT / "build/hint"
-TOOL = OUT / "tools/ttfautohint/ttfautohint"
+TOOL = package_files("ttfautohint") / "ttfautohint"
 SAMPLE = "Hamburgefontsiv  fío  Íñigo  für  Noël  0123"
 CONFIGS = {
     "raw": None,
@@ -36,7 +38,19 @@ SIZES = [
 ]
 
 
+def hint(src, path, options):
+    # ttfautohint expects Unix seconds, whereas head uses the 1904 epoch.
+    with TTFont(src, recalcTimestamp=False) as font:
+        timestamp = font["head"].modified - 2082844800
+    run(
+        [TOOL, *options, src, path],
+        check=True,
+        env=dict(os.environ, SOURCE_DATE_EPOCH=str(timestamp)),
+    )
+
+
 def candidates(tag):
+    OUT.mkdir(exist_ok=True, parents=True)
     src = LATIN / f"ComputerPostmodernTest-{tag}.ttf"
     ref = TTFont(src)
     files = {}
@@ -44,7 +58,7 @@ def candidates(tag):
         path = src
         if options is not None:
             path = OUT / f"{tag}-{mode}.ttf"
-            run([TOOL, *options, src, path], check=True)
+            hint(src, path, options)
             test = TTFont(path)
             assert test.getGlyphOrder() == ref.getGlyphOrder()
             assert test.getBestCmap() == ref.getBestCmap()

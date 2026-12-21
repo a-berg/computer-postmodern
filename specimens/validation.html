@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Computer Postmodern · variable WOFF2 check</title>
+<style>
+@font-face { font-family: CPM; src: url(../build/hint/Regular.woff2); font-weight:400 700 }
+@font-face { font-family: CPM; src: url(../build/hint/Italic.woff2); font-weight:400 700; font-style:italic }
+body { margin:0; color:black; background:white; font:28px/48px CPM; font-synthesis:none; font-optical-sizing:none; white-space:nowrap }
+div {height:48px; padding-left:20px}
+span {display:inline-block; border-right:4px solid red; padding-right:15px}
+</style>
+<body>
+<script>
+for(const style of ['normal','italic']) {
+  for(const weight of [400,550,700]) {
+    for(const grade of [0,140,175]) {
+      const row=document.body.appendChild(document.createElement('div'))
+      row.style.fontStyle=style
+      row.style.fontWeight=weight
+      row.style.fontVariationSettings='"opsz" 9.96265, "GRAD" '+grade
+      row.innerHTML='<span>Hamburgefontsiv · bibliografía · Noël · Straße · 012345</span>'
+    }
+  }
+}
+</script>

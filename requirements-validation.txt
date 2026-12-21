@@ -1,0 +1,6 @@
+-r requirements-text.txt
+attrs==25.4.0
+charset-normalizer==3.4.4
+freetype-py==2.5.1
+ttfautohint-py==0.6.1
+brotli==1.2.1
