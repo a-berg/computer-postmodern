@@ -7,6 +7,9 @@
 body { margin:0; color:black; background:white; font:28px/48px CPM; font-synthesis:none; font-optical-sizing:none; white-space:nowrap }
 div {height:48px; padding-left:20px}
 span {display:inline-block; border-right:4px solid red; padding-right:15px}
+#measure {position:absolute; left:-10000px; top:0; margin:0; white-space:normal; visibility:hidden; line-height:1.45; hyphens:none}
+#result {position:absolute; top:850px; left:970px; width:12px; height:12px; background:#b00}
+#report {font:16px/1.5 system-ui; margin:2em; white-space:pre-wrap}
 </style>
 <body>
 <script>
@@ -21,11 +24,66 @@ for(const style of ['normal','italic']) {
     }
   }
 }
+const passages = {
+  en: "The first office opened in May. ‘Is it efficient?’",
+  es: "¿Qué leyó Íñigo? ¡Una guía de lingüística y una bibliografía!",
+  gl: "Na Coruña, a avoa leu unha páxina sobre a lingua e a súa historia.",
+  ca: "L’alumna col·labora en una col·lecció sobre el raïm i la llengua.",
+  eu: "Iruñeko ikasleek euskaraz idatzi dute gaurko albistea.",
+  pt: "Às três da manhã, João pôs o pão e o café na mesa.",
+  fr: "« Où est l’œuvre de Noël ? » À côté du cœur de la ville.",
+  it: "È già tardi, perché l’ultima città è più lontana del previsto.",
+  de: "„Die Straße führt über den Fluss“, erklärte Jörg."
+}
+const report = document.body.appendChild(document.createElement('p'))
+report.id = 'report'
+report.textContent = 'Checking paragraph layout…'
+const indicator = document.body.appendChild(document.createElement('i'))
+indicator.id = 'result'
+function checkWrap() {
+  const box = document.body.appendChild(document.createElement('p'))
+  box.id = 'measure'
+  const range = document.createRange()
+  let count = 0
+  for (const [lang, text] of Object.entries(passages)) {
+    box.lang = lang
+    box.textContent = text + ' ' + text.normalize('NFD')
+    const words = [...box.textContent.matchAll(/[^ ]+/gu)]
+    for (const style of ['normal','italic'])
+    for (const weight of [400,550,700])
+    for (const [opsz,size] of [[4.98132,10],[5,11],[5.01,11],[9.96264,16],[17.21544,25]])
+    for (const width of [9.5,17.25]) {
+      Object.assign(box.style,{fontStyle:style,fontWeight:weight,fontSize:size+'px',width:width+'em'})
+      let baseline
+      for (const grade of [0,70,140,175]) {
+        box.style.fontVariationSettings='"opsz" '+opsz+', "GRAD" '+grade
+        const rects = words.map(word => {
+          range.setStart(box.firstChild,word.index)
+          range.setEnd(box.firstChild,word.index+word[0].length)
+          const rect = range.getBoundingClientRect()
+          return [rect.left,rect.top,rect.width]
+        })
+        const where = [lang,style,weight,opsz,width,grade].join(' / ')
+        if (rects[0][1] === rects[rects.length-1][1] || !rects[0][2]) throw Error('Invalid wrap sample '+where)
+        if (!grade) baseline = rects
+        else {
+          const index = rects.findIndex((rect,i) => rect.some((x,j)=>x!==baseline[i][j]))
+          if (index!==-1) throw Error('Moved word '+words[index][0]+' in '+where+' '+baseline[index]+' vs '+rects[index])
+          count++
+        }
+      }
+    }
+  }
+  box.remove()
+  if (count!==1620) throw Error('Incomplete comparison')
+  report.textContent = 'Passed · '+count+' paragraph comparisons across nine languages. Each word retained its position and width.'
+  indicator.style.background = '#008040'
+}
 Promise.all(['normal','italic'].map(style => document.fonts.load(style+' 400 28px CPM')))
   .then(groups => {
     if (groups.some(group => !group.length)) throw Error('Missing CPM')
     return document.fonts.ready
   })
-  .then(() => {document.title='CPM fonts loaded'})
-  .catch(() => {document.title='CPM font error'})
+  .then(() => {checkWrap(); document.title='CPM fonts loaded'})
+  .catch(error => {report.textContent=String(error); document.title='CPM font error'})
 </script>

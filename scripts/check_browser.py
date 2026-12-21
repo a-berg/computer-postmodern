@@ -34,6 +34,9 @@ def inspect_pixels(target):
     pixels = np.array(Image.open(target).convert("RGB"))
     scale = pixels.shape[1] // 1100
     assert scale >= 1 and pixels.shape == (864 * scale, 1100 * scale, 3)
+    assert tuple(pixels[856 * scale, 976 * scale]) == (0, 128, 64), (
+        "Check the paragraph report below the proof"
+    )
     widths = []
     images = []
     for group in np.split(pixels, 6):
@@ -43,7 +46,7 @@ def inspect_pixels(target):
             markers = np.flatnonzero(np.all(row[24 * scale] == [255, 0, 0], axis=1))
             assert len(markers) == 4 * scale, markers
             edges.append(int(markers[0]) / scale)
-            coverage.append(int((255 - row[:, :, 0]).sum()))
+            coverage.append(int((255 - row[:, : markers[0], 0]).sum()))
         print(edges, coverage)
         assert len(set(edges)) == 1 and coverage[0] < coverage[1] < coverage[2]
         widths.append(edges[0])

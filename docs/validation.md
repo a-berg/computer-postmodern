@@ -94,3 +94,11 @@ QT_SCALE_FACTOR=2 python3 scripts/check_qt.py
 ```
 
 Chromium 140.0.7339.225 matched the marker coordinates from Firefox at [1×](../experiments/validation/qt-1x.png) and WebKitGTK at [2×](../experiments/validation/qt-2x.png). Within each weight and style the line held its width and gained ink at grades 140 and 175. Compare ink only within a renderer and scale. The observed grayscale coverage differs across engines. This embedded Chromium test leaves the native Windows and macOS application checks open.
+
+## Paragraph layout at grade boundaries
+
+Open the extracted [web proof](../specimens/validation.html) and read the status below the 18 visible rows. A green square in the lower right marks a complete run. The raster checks require it and sample ink only before each red line marker. A layout failure displays the language, style, weight, optical size, column width, grade and first affected word.
+
+The fixture also typesets nine passages, each followed by its decomposed Unicode form. It measures each word inside the original text node to keep ligatures and kerning intact. Both column widths (9.5 and 17.25 em) must produce multiple lines. At each width it samples two styles, weights 400, 550 and 700, and five optical coordinates including the 5 to 5.01 ligature transition. For each of the 540 settings, grades 70, 140 and 175 must preserve the exact CSS left edge, vertical position and width of every word relative to grade 0.
+
+All 1,620 comparisons passed in Firefox at 1×, WebKitGTK at 2× and Qt WebEngine at 1× and 2× on Linux. These tests use WOFF2, local fonts and automatic hyphenation disabled. Repeat in Edge and Safari with the actual platform and zoom recorded.
