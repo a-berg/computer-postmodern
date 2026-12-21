@@ -2,6 +2,10 @@
 
 The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 aims to support multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
 
+## Math companion · 0.6
+
+[CM source inventory and engine proofs](experiments/math/README.md) compare static and variable delivery in LuaLaTeX and Typst.
+
 ## Multilingual text · 0.5
 
 [Greek, Russian and Ukrainian pilot proofs](experiments/scripts/README.md) await native review before alphabet expansion.

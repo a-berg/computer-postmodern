@@ -1,0 +1,92 @@
+{
+  "lua": {
+    "regular": {
+      "bounds": [
+        207,
+        115,
+        684,
+        1155
+      ],
+      "sha256": "469fc42a473dda381e53ef0a5c01ef29b96b0730c65add54a5a255d7c1db2889",
+      "ink": 3899526
+    },
+    "book": {
+      "bounds": [
+        207,
+        115,
+        684,
+        1182
+      ],
+      "sha256": "dfdeb0b2394351911afa3667be20e63d936387e5e3f0821062a4b0581ac2140c",
+      "ink": 4676497
+    },
+    "default": {
+      "bounds": [
+        207,
+        115,
+        684,
+        1155
+      ],
+      "sha256": "469fc42a473dda381e53ef0a5c01ef29b96b0730c65add54a5a255d7c1db2889",
+      "ink": 3899526
+    },
+    "default_delta": 0.0,
+    "named": {
+      "bounds": [
+        207,
+        115,
+        684,
+        1182
+      ],
+      "sha256": "8858ad6d229ae6083e8bd1eb67a5cbe0f1dc590fe9fbdf6892b24fe7fd71c05f",
+      "ink": 4661557
+    },
+    "numeric": {
+      "bounds": [
+        207,
+        115,
+        684,
+        1154
+      ],
+      "sha256": "eb6848e63496cb94e523eea48411da5520513b73ce1a9394d4049ced8382dd23",
+      "ink": 3809383
+    }
+  },
+  "typst": {
+    "regular": {
+      "bounds": [
+        201,
+        90,
+        672,
+        1401
+      ],
+      "sha256": "85ff3ded4bae90488e9ec076c756ae03d94b88c7ff8e63d0773dcbf68fc30a63",
+      "ink": 3879937
+    },
+    "book": {
+      "bounds": [
+        201,
+        90,
+        672,
+        1445
+      ],
+      "sha256": "d061ab4bf39a53696131198d1b0977484ae430a8c6161c9da4dd420fac1df987",
+      "ink": 4786509
+    },
+    "default": {
+      "bounds": [
+        201,
+        90,
+        672,
+        1401
+      ],
+      "sha256": "bfcac835b8a2be9491de0facaa7fe9199088605950acf5e500f51a5466ed97d5",
+      "ink": 3870151
+    },
+    "default_delta": 0.007860952381443307
+  },
+  "tools": [
+    "This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)",
+    "typst 0.15.0 (unknown commit)"
+  ]
+}

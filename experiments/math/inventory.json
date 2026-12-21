@@ -1,0 +1,349 @@
+{
+  "cmbsy10": {
+    "size": 10,
+    "sha256": "8c3e14a642295148174e3e1b2aa4ff576441a9bcd74a6853c67797f93b17a472",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1778,
+      "QUAD": 4600,
+      "EXTRASPACE": 0,
+      "NUM1": 2987,
+      "NUM2": 1696,
+      "NUM3": 1896,
+      "DENOM1": 3025,
+      "DENOM2": 1500,
+      "SUP1": 1652,
+      "SUP2": 1452,
+      "SUP3": 1156,
+      "SUB1": 600,
+      "SUB2": 1237,
+      "SUPDROP": 1544,
+      "SUBDROP": 200,
+      "DELIM1": 9560,
+      "DELIM2": 4040,
+      "AXISHEIGHT": 1000
+    }
+  },
+  "cmex10": {
+    "size": 10,
+    "sha256": "4181dd6e171072244bc53c900ee640e8e71fcef86e0e075d25b305e86d4f1d1d",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 0,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4000,
+      "EXTRASPACE": 0,
+      "DEFAULTRULETHICKNESS": 160,
+      "BIGOPSPACING1": 444,
+      "BIGOPSPACING2": 667,
+      "BIGOPSPACING3": 800,
+      "BIGOPSPACING4": 2400,
+      "BIGOPSPACING5": 400
+    }
+  },
+  "cmex9": {
+    "size": 9,
+    "sha256": "cd2b4ed05b5a83d2dd3b11fbe19b6e784752e5e62feabb608864643324ffc548",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 0,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4111,
+      "EXTRASPACE": 0,
+      "DEFAULTRULETHICKNESS": 169,
+      "BIGOPSPACING1": 444,
+      "BIGOPSPACING2": 667,
+      "BIGOPSPACING3": 800,
+      "BIGOPSPACING4": 2420,
+      "BIGOPSPACING5": 444
+    }
+  },
+  "cmmi10": {
+    "size": 10,
+    "sha256": "5280e50e3f2f6b5a3cd3474de2259fc4f738043119985da9b57b37057eeb826f",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4000
+    }
+  },
+  "cmmi12": {
+    "size": 12,
+    "sha256": "42eaa0c474e1e6142195f868c82fa8b4a176435047b22ef45a189af424d25efd",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 3917
+    }
+  },
+  "cmmi5": {
+    "size": 5,
+    "sha256": "ca9e77f0bddbd96bfdc4789cd96a2be3e3d16a3ccf814e469e128fc309e49975",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 5889
+    }
+  },
+  "cmmi6": {
+    "size": 6,
+    "sha256": "25e575801403c30eb3689c0db5c7f60bbf56884db871e3547acdcc2c411f5d67",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 5111
+    }
+  },
+  "cmmi7": {
+    "size": 7,
+    "sha256": "c28cd6738758bdd02aaeefffa4046505d7dc3396ae1ef8e144e067f4e9b3df00",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4683
+    }
+  },
+  "cmmi8": {
+    "size": 8,
+    "sha256": "d918fe8160e56e7b140b3a896190713a18767d567644aad0879cd95e50bd1117",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4250
+    }
+  },
+  "cmmi9": {
+    "size": 9,
+    "sha256": "f351e7e88dc6b3132275360c746c6d81105ef9d2d3dc16cbba5f695646bee764",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4111
+    }
+  },
+  "cmmib10": {
+    "size": 10,
+    "sha256": "b2edf0a1d8578edf279a16706f0617f33cacf87bd249477cead1975eaadd863b",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1778,
+      "QUAD": 4600
+    }
+  },
+  "cmsy10": {
+    "size": 10,
+    "sha256": "02decdd50872beec303a73c295d43d62483eb6c2cad4d8ac3cf73982559101a2",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4000,
+      "EXTRASPACE": 0,
+      "NUM1": 2706,
+      "NUM2": 1575,
+      "NUM3": 1775,
+      "DENOM1": 2744,
+      "DENOM2": 1379,
+      "SUP1": 1652,
+      "SUP2": 1452,
+      "SUP3": 1156,
+      "SUB1": 600,
+      "SUB2": 989,
+      "SUPDROP": 1544,
+      "SUBDROP": 200,
+      "DELIM1": 9560,
+      "DELIM2": 4040,
+      "AXISHEIGHT": 1000
+    }
+  },
+  "cmsy5": {
+    "size": 5,
+    "sha256": "f7cd687186cf3232d7692d3843f6c6d58d387614927bf0ad251009f07d590eb4",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 5889,
+      "EXTRASPACE": 0,
+      "NUM1": 3701,
+      "NUM2": 1550,
+      "NUM3": 2017,
+      "DENOM1": 4101,
+      "DENOM2": 2128,
+      "SUP1": 2014,
+      "SUP2": 1614,
+      "SUP3": 1178,
+      "SUB1": 800,
+      "SUB2": 1600,
+      "SUPDROP": 1978,
+      "SUBDROP": 400,
+      "DELIM1": 7920,
+      "DELIM2": 5680,
+      "AXISHEIGHT": 1000
+    }
+  },
+  "cmsy6": {
+    "size": 6,
+    "sha256": "76faae942ded673711469db1b3595bd08a89298698ff823f0bc8ac6744a55ef4",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 5111,
+      "EXTRASPACE": 0,
+      "NUM1": 3251,
+      "NUM2": 1569,
+      "NUM3": 1940,
+      "DENOM1": 3454,
+      "DENOM2": 1717,
+      "SUP1": 2012,
+      "SUP2": 1679,
+      "SUP3": 1148,
+      "SUB1": 667,
+      "SUB2": 1333,
+      "SUPDROP": 1648,
+      "SUBDROP": 333,
+      "DELIM1": 7933,
+      "DELIM2": 5400,
+      "AXISHEIGHT": 1000
+    }
+  },
+  "cmsy7": {
+    "size": 7,
+    "sha256": "b15d9ab464d3d68fbc8c64ca0c5d4b87885a74780d8fb281bad426240371c4df",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4683,
+      "EXTRASPACE": 0,
+      "NUM1": 2929,
+      "NUM2": 1536,
+      "NUM3": 1885,
+      "DENOM1": 3009,
+      "DENOM2": 1377,
+      "SUP1": 2010,
+      "SUP2": 1724,
+      "SUP3": 1143,
+      "SUB1": 571,
+      "SUB2": 1143,
+      "SUPDROP": 1413,
+      "SUBDROP": 286,
+      "DELIM1": 6800,
+      "DELIM2": 4629,
+      "AXISHEIGHT": 1000
+    }
+  },
+  "cmsy8": {
+    "size": 8,
+    "sha256": "b555fea158a80d0506441e039f6157cd24c3b33b6c2930c660384e9104413021",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4250,
+      "EXTRASPACE": 0,
+      "NUM1": 2785,
+      "NUM2": 1635,
+      "NUM3": 1830,
+      "DENOM1": 2996,
+      "DENOM2": 1569,
+      "SUP1": 1662,
+      "SUP2": 1412,
+      "SUP3": 1139,
+      "SUB1": 500,
+      "SUB2": 1000,
+      "SUPDROP": 1583,
+      "SUBDROP": 250,
+      "DELIM1": 5950,
+      "DELIM2": 4550,
+      "AXISHEIGHT": 1000
+    }
+  },
+  "cmsy9": {
+    "size": 9,
+    "sha256": "951858cbcb19f851db560164e437dad1eabd179207f7d60d2099e206a52f50f8",
+    "slots": 128,
+    "dimensions": {
+      "SLANT": 1000,
+      "SPACE": 0,
+      "STRETCH": 0,
+      "SHRINK": 0,
+      "XHEIGHT": 1722,
+      "QUAD": 4111,
+      "EXTRASPACE": 0,
+      "NUM1": 2587,
+      "NUM2": 1639,
+      "NUM3": 1799,
+      "DENOM1": 2713,
+      "DENOM2": 1357,
+      "SUP1": 1921,
+      "SUP2": 1699,
+      "SUP3": 1148,
+      "SUB1": 444,
+      "SUB2": 704,
+      "SUPDROP": 1407,
+      "SUBDROP": 222,
+      "DELIM1": 10622,
+      "DELIM2": 4044,
+      "AXISHEIGHT": 1000
+    }
+  }
+}
