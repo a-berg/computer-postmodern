@@ -21,4 +21,11 @@ for(const style of ['normal','italic']) {
     }
   }
 }
+Promise.all(['normal','italic'].map(style => document.fonts.load(style+' 400 28px CPM')))
+  .then(groups => {
+    if (groups.some(group => !group.length)) throw Error('Missing CPM')
+    return document.fonts.ready
+  })
+  .then(() => {document.title='CPM fonts loaded'})
+  .catch(() => {document.title='CPM font error'})
 </script>

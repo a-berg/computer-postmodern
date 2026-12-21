@@ -27,17 +27,22 @@ def check():
             timeout=90,
             check=True,
         )
+    inspect_pixels(target)
+
+
+def inspect_pixels(target):
     pixels = np.array(Image.open(target).convert("RGB"))
-    assert pixels.shape == (864, 1100, 3)
+    scale = pixels.shape[1] // 1100
+    assert scale >= 1 and pixels.shape == (864 * scale, 1100 * scale, 3)
     widths = []
     images = []
     for group in np.split(pixels, 6):
         edges = []
         coverage = []
         for row in np.split(group, 3):
-            markers = np.flatnonzero(np.all(row[24] == [255, 0, 0], axis=1))
-            assert len(markers) == 4, markers
-            edges.append(int(markers[0]))
+            markers = np.flatnonzero(np.all(row[24 * scale] == [255, 0, 0], axis=1))
+            assert len(markers) == 4 * scale, markers
+            edges.append(int(markers[0]) / scale)
             coverage.append(int((255 - row[:, :, 0]).sum()))
         print(edges, coverage)
         assert len(set(edges)) == 1 and coverage[0] < coverage[1] < coverage[2]

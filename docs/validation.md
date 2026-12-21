@@ -77,3 +77,9 @@ python3 scripts/check_review.py "dist/ComputerPostmodern-development-$(git rev-p
 ```
 
 See [the reviewer guide](../REVIEW.md) for examples and outstanding decisions.
+
+## WebKitGTK on Linux
+
+With a working GTK display, PyGObject 3.56.3 and the GTK 3 WebKit2 4.1 introspection bindings, run `python3 scripts/check_webkit.py` after the rendering phase. This optional test uses an ephemeral offscreen view, waits for both WOFF2 faces and checks the same 18 rows as Firefox. It requires the system bindings in the active Python environment. The raster check infers integer device scale from the snapshot dimensions.
+
+[WebKitGTK 2.54.0 at 2×](../experiments/validation/webkit.png) placed the markers at 704.5, 756.5, 809, 701.5, 758 and 814 CSS pixels. Positions differed from [Firefox at 1×](../experiments/validation/firefox.png) by at most half a CSS pixel. All three grades in each group ended at the same coordinate, and ink increased at every step. Safari and Edge still require their own platform runs.
