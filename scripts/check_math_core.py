@@ -130,12 +130,21 @@ def audit():
                         >= variants.MinConnectorOverlap
                     )
     assert assemblies >= 10
-    for g in (0, 25, 70, 100, 140, 160, 175):
+    for g in range(176):
         f.set_variations({"GRAD": g})
         widths = [f.get_glyph_h_advance(i) for i in range(f.face.glyph_count)]
+        vertical = [
+            (box.y_bearing, box.height)
+            for i in range(f.face.glyph_count)
+            if (box := f.get_glyph_extents(i))
+        ]
         if g == 0:
+            control = vertical
             base = widths
+        assert vertical == control, g
         assert widths == base
+        if g not in (0, 25, 70, 100, 140, 160, 175):
+            continue
         paths = outlines(f)
         chars = DS + FR + BF
         run = shape(f, " ".join(a + b for a in chars for b in chars), {})

@@ -1,0 +1,41 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=150mm,paperheight=215mm,margin=16mm]{geometry}
+\ifdefined\mathfile
+  \usepackage{unicode-math}
+  \setmainfont{ComputerPostmodernTest}[Path=./,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+  \setmathfont{\mathfile}[Path=./,Extension=.ttf]
+\else
+  \usepackage{amsmath}
+\fi
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\measure}[2]{\setbox0=\hbox{$#2$}\typeout{PROBE #1 \the\wd0,\the\ht0,\the\dp0}}
+\begin{document}
+\measure{equals}{=}
+\ifdefined\mathfile
+  \typeout{LAYOUT \the\Umathaxis\textstyle,\the\Umathfractionrule\textstyle}
+\else
+  \typeout{LAYOUT \the\fontdimen22\textfont2,\the\fontdimen8\textfont3}
+\fi
+\measure{script}{x_i^2}\measure{plus}{a+b}\measure{frac}{\displaystyle\frac{a}{b}}
+\measure{integral}{\displaystyle\int_0^1}\measure{sum}{\displaystyle\sum_{k=1}^n}
+\measure{radical}{\sqrt{x^2+y^2}}
+{\Large\textbf{Series y estabilidad}}\par\medskip
+\textit{Una nota sobre los promedios}\par\bigskip
+Para cada entero $n\ge 1$, la media de los primeros $n$ cuadrados se obtiene al dividir su suma entre $n$. El resultado depende del orden de crecimiento de la serie.
+\[
+  \frac{1}{n}\sum_{k=1}^{n}k^2=\frac{(n+1)(2n+1)}{6}
+\]
+\textbf{Un ejemplo.} Si $x_i$ mide el error de una observaci\'on, los errores de signo opuesto pueden compensarse. La \textit{media cuadr\'atica} evita esa cancelaci\'on.
+\[
+ r_n=\sqrt{\frac{1}{n}\sum_{i=1}^{n}x_i^2}
+ \qquad \left(\frac{x_1+x_2}{2}\right)^2\leq\frac{x_1^2+x_2^2}{2}
+\]
+\textbf{\textit{A short check.}} With $x_1=-1$ and $x_2=1$, the mean vanishes while the root mean square is one.
+\par\medskip
+\textit{En fran\c cais.} La moyenne des carr\'es vaut $1$, m\^eme si la somme est nulle.
+\par\medskip
+\textit{Auf Deutsch.} F\"ur $n=2$ ergibt sich ein einfacher Vergleich.
+\par\medskip
+\textit{En galego.} A ra\'iz cadrada da media dos cadrados vale $1$.
+\end{document}

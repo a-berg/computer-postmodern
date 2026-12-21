@@ -57,7 +57,7 @@ def clone(m, base, code):
     component(glyph, base)
 
 
-def master(g):
+def drawings(g):
     m = Font.open(ROOT / f"build/latin/Regular/Roman-10-400-G{g}.ufo")
     bold = Font.open(ROOT / f"build/latin/Regular/Roman-10-700-G{g}.ufo")
     m.kerning.clear()
@@ -181,6 +181,31 @@ feature dtls { sub i by dotlessi; sub mi105 by mi123; sub mi106 by mi124; } dtls
         len(gl.unicodes) for gl in m
     )
     m.info.familyName = "CPM Math"
+    return m
+
+
+def master(g):
+    m = drawings(g)
+    if g:
+        # Keep the ink box used for TeX script and delimiter selection.
+        # Spacing and the MATH table alone do not control that decision.
+        default = drawings(0)
+        for glyph in m:
+            if not len(glyph):
+                continue
+            base = default[glyph.name].getControlBounds(default)
+            ink = glyph.getControlBounds(m)
+            if ink.yMax <= ink.yMin:
+                continue
+            scale = (base.yMax - base.yMin) / (ink.yMax - ink.yMin)
+            for contour, original in zip(glyph, default[glyph.name], strict=True):
+                for point, ref in zip(contour.points, original.points, strict=True):
+                    # Keep the same extremum witness throughout interpolation.
+                    point.y = (
+                        ref.y
+                        if ref.y in (base.yMin, base.yMax)
+                        else base.yMin + scale * (point.y - ink.yMin)
+                    )
     return compile_master(m)
 
 
