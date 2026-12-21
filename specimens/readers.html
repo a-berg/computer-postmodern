@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; connect-src 'none'; form-action 'none'">
+<title>Computer Postmodern · Reader study</title>
+<style>
+*{box-sizing:border-box}body{max-width:850px;margin:3rem auto;padding:0 20px;font:16px/1.5 system-ui;color:#203238;background:#faf9f5}
+header,small{font-size:.82rem;letter-spacing:.07em;color:#116651}
+h1{font:normal 2.4rem Georgia,serif;margin:.4em 0}label{display:block;font-size:.88rem}
+.controls{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0}
+input,select,textarea,button{display:block;font:inherit;color:inherit;background:white;padding:.6em;border:1px solid #879a98;border-radius:.3em}
+textarea{width:100%}button{background:#116651;color:white;cursor:pointer}button:disabled{opacity:.5}
+article{border-top:1px solid #b7c3bb;padding:1rem 0;break-inside:avoid}
+.sample{font-synthesis:none;font-optical-sizing:none;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}#notice{font-size:.93rem}details{margin-top:2rem}
+@media print{body{margin:0;color:black;background:white}form,details,.controls,#notice{display:none}}
+</style>
+<header>COMPUTER POSTMODERN &nbsp; / &nbsp; READER STUDY</header>
+<h1 id="language"></h1>
+<p id="prompt"></p>
+<div class="controls">
+<label>Style<select id="style"><option>Regular</option><option>Italic</option></select></label>
+<label>Weight<select id="weight"><option>400</option><option>700</option></select></label>
+<label>Optical design · TeX pt<select id="optical"><option>5</option><option>7</option><option selected>10</option><option>12</option><option>17.28</option></select></label>
+<label>View at · pt<select id="size"><option>10</option><option selected>16</option><option>24</option><option>36</option></select></label>
+<label id="capsLabel">Small caps<select id="caps"><option>normal</option><option>small-caps</option><option>all-small-caps</option></select></label>
+</div>
+<p id="notice" role="status">Loading fonts…</p>
+<main id="proof"></main>
+<form id="review">
+<h2>Record an observation</h2>
+<p>Keep names and personal information out of your notes. Saving downloads a local JSON file. Nothing is sent. Check the file before sharing it with the designer.</p>
+<div class="controls">
+<label>Regional variety<input id="region" required></label>
+<label>Anonymous reader ID<input id="reader" required></label>
+<label>Browser and OS<input id="app" required></label>
+<label>Grade observed<select id="grade"><option>0</option><option>140</option><option>175</option></select></label>
+<label>Medium<select id="medium"><option>Screen</option><option>Print</option></select></label>
+</div>
+<label>Word or line<input id="word" required></label>
+<label>What did you read? Note any unclear shapes, uneven spacing or unusual forms.<textarea id="notes" rows="4" required></textarea></label>
+<div class="controls"><button id="save" disabled>Save observation</button><button type="button" id="print">Print comparison</button></div>
+</form>
+<details><summary>Font licenses and source notices</summary><pre>@@LICENSE@@</pre></details>
+<script>
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+const value=id=>el(id).value;
+const grades=[0,140,175];
+const cache=new Map();
+let serial=0, shown=null;
+el('language').textContent=data.language+(data.pilot?' · letter study':' · text study');
+el('prompt').textContent=(data.pilot?'Pilot at 10 TeX pt. Read the words before enlarging the sample. ':'')+data.review;
+el('optical').disabled=data.pilot;
+el('capsLabel').hidden=data.pilot;
+if(data.pilot)el('capsLabel').style.display='none';
+function record(grade){
+ const style=value('style'),weight=+value('weight');
+ const key=data.pilot?[style,weight,grade].join('-'):style+'-400-0';
+ const {sha256,file}=data.fonts[key];
+ return {language:data.tag,style,weight,grade,designTeXpt:+value('optical'),opsz:data.pilot?null:+value('optical')*72/72.27,viewPt:+value('size'),caps:value('caps'),sha256,file,key,sample:data.texts};
+}
+async function load(key){
+ if(!cache.has(key)){
+  const face=new FontFace('CPM'+key,'url(data:font/ttf;base64,'+data.fonts[key].bytes+')');
+  cache.set(key,face.load().then(f=>{document.fonts.add(f);return f.family}));
+ }
+ return cache.get(key);
+}
+async function render(){
+ const token=++serial;
+ shown=null;el('save').disabled=true;el('print').disabled=true;
+ el('proof').replaceChildren();el('notice').textContent='Loading fonts…';
+ const rows=grades.map(record);
+ try{
+  const names=await Promise.all(rows.map(row=>load(row.key)));
+  if(token!==serial)return;
+  rows.forEach((row,i)=>{
+   const article=document.createElement('article');
+   const label=document.createElement('small');
+   label.textContent='GRAD '+row.grade+'   /   '+row.style+' '+row.weight+'   /   '+row.designTeXpt+' TeX pt   /   '+row.viewPt+' pt   /   '+row.caps+'   /   '+row.sha256.slice(0,10);
+   const p=document.createElement('div');p.className='sample';p.lang=data.tag;p.textContent=data.texts.join('\n');
+   p.style.fontFamily=names[i];p.style.fontSize=row.viewPt+'pt';p.style.fontVariantCaps=row.caps;
+   if(!data.pilot)p.style.fontVariationSettings='"opsz" '+row.opsz+', "wght" '+row.weight+', "GRAD" '+row.grade;
+   article.append(label,p);el('proof').append(article);
+  });
+  shown=rows;el('notice').textContent='Three grades loaded. Compare the same words at each density.';
+  el('save').disabled=false;el('print').disabled=false;
+ }catch(error){el('notice').textContent='Could not load the local study fonts. Please try another browser.'}
+}
+document.querySelectorAll('.controls select').forEach(input=>{if(!input.closest('form'))input.onchange=render});
+el('print').onclick=()=>window.print();
+el('review').onsubmit=event=>{
+ event.preventDefault();
+ if(!shown)return;
+ const row=shown.find(r=>r.grade===+value('grade'));
+ const entry={...row,compared:shown.map(({grade,sha256})=>({grade,sha256})),date:new Date().toISOString(),region:value('region'),anonymousID:value('reader'),application:value('app'),medium:value('medium'),word:value('word'),feedback:value('notes'),changes:null,retest:null};
+ const link=document.createElement('a');
+ link.href=URL.createObjectURL(new Blob([JSON.stringify(entry,null,2)],{type:'application/json'}));
+ link.download='CPM-'+data.tag+'-'+row.grade+'-'+Date.now()+'.json';
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+};
+render();
+</script>
+</html>

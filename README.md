@@ -16,6 +16,8 @@ The font defaults to grade 0. The usual range extends to +140, close to the dark
 
 ## Explore the project
 
+- [Offline reader studies and feedback instructions](docs/languages.md#offline-studies)
+
 - [Clean build and application checks](docs/validation.md) · [Screen and print comparisons](experiments/hint/README.md)
 
 - [0.6 development · Math companion, double-struck and Fraktur](experiments/math-core/README.md)

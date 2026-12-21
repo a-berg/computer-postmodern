@@ -29,3 +29,20 @@ For each language, seek a fluent native reader before claiming support. Start wi
 ## Baseline
 
 After the [family build](../experiments/family/README.md), run `python3 scripts/languages.py` from the project root. It regenerates the manifest and reports missing scalars separately for the two variable faces. Both 0.4 faces lack U+2010, even for the English and Spanish targets. This stricter check includes dedicated typographic punctuation.
+
+## Offline studies
+
+Run the rendering and pilots phases of [validation](validation.md) first. Then generate a local study for each target language and exercise the controls in a disposable Firefox profile.
+
+```sh
+python3 scripts/reader_study.py
+python3 scripts/check_readers.py
+```
+
+Open `build/readers/index.html`. Each language page works independently and contains its own fonts and notices. The optional local ComputerPostmodern-readers.zip contains only those 12 pages and the index. It excludes observations. Keep the studies private until distribution is approved.
+
+Read the middle size first, then compare the same passage in Regular, Bold, Italic and Bold Italic. The three rows vary only grade. Latin pages use the hinted variable builds and let you change optical design independently of display size. Greek, Russian and Ukrainian pages use the original unhinted static reader pilots at 10 TeX pt. Enlarging those samples does not change their design. Their repertoire is deliberately limited.
+
+Record one observation per downloaded JSON file. Enter an anonymous reader ID, language variety, browser and OS, the observed grade, screen or paper, the word and what you read. Print comparison hides the form. The page has no submission server or automatic storage. Share feedback only with consent. A reviewer can identify the exact font from the recorded SHA-256 and compare all three hashes to the page. Store reader records outside the repository. Record subsequent changes and retest outcomes separately.
+
+The automated test verifies the embedded file hashes and runs 144 synthetic observations across 12 languages, two styles, two weights and three grades. It intercepts the serialized record before the browser download and checks its contents. This does not test the OS download dialog or establish native reader acceptance.
