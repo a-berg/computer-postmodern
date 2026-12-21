@@ -1,0 +1,98 @@
+{
+  "testedLocations": {
+    "hint/Regular-natural.ttf": 630,
+    "hint/Regular.woff2": 630,
+    "hint/Italic-natural.ttf": 630,
+    "hint/Italic.woff2": 630,
+    "hint/G0/ComputerPostmodernTest-Regular.ttf": 1,
+    "hint/G0/ComputerPostmodernTest-Italic.ttf": 1,
+    "hint/G0/ComputerPostmodernTest-Bold.ttf": 1,
+    "hint/G0/ComputerPostmodernTest-BoldItalic.ttf": 1,
+    "hint/G140/ComputerPostmodernTest-Regular.ttf": 1,
+    "hint/G140/ComputerPostmodernTest-Italic.ttf": 1,
+    "hint/G140/ComputerPostmodernTest-Bold.ttf": 1,
+    "hint/G140/ComputerPostmodernTest-BoldItalic.ttf": 1,
+    "math/core/CPMMathStatic.ttf": 1,
+    "math/core/CPMMathBook.ttf": 1,
+    "math/core/CPMMathAxis.ttf": 176
+  },
+  "coverage": {
+    "en": [
+      86,
+      86
+    ],
+    "es": [
+      105,
+      105
+    ],
+    "gl": [
+      105,
+      105
+    ],
+    "ca": [
+      111,
+      111
+    ],
+    "eu": [
+      94,
+      94
+    ],
+    "pt": [
+      122,
+      122
+    ],
+    "fr": [
+      124,
+      124
+    ],
+    "it": [
+      109,
+      109
+    ],
+    "de": [
+      97,
+      97
+    ],
+    "el": [
+      37,
+      108
+    ],
+    "ru": [
+      36,
+      104
+    ],
+    "uk": [
+      36,
+      105
+    ]
+  },
+  "opticalPoints": [
+    4.98132,
+    5,
+    5.01,
+    5.47945,
+    5.97758,
+    6.47572,
+    6.97385,
+    7.47198,
+    7.97011,
+    8.46824,
+    8.96638,
+    9.46451,
+    9.96264,
+    10.9589,
+    11.95517,
+    13.58904,
+    14.58531,
+    17.21544
+  ],
+  "grades": [
+    0,
+    25,
+    70,
+    105,
+    140,
+    157.5,
+    175
+  ]
+}

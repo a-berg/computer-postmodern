@@ -4,6 +4,8 @@
 
 ## Start here
 
+Check the [format, feature and language matrix](experiments/validation/README.md) against the intended use before testing.
+
 1. Compare the same [Typst page at grade 0](experiments/mixed/typst-0.pdf) and [grade 140](experiments/mixed/typst-140.pdf). Check the title, italic, fraction rules, scripts and parentheses.
 2. Open the [web sample](specimens/validation.html) after extracting the archive. Within each group, the red rule should stand still as ink increases. Weight should move the rule across groups.
 3. Review [Latin text](experiments/latin/latin.pdf), [the three script studies](experiments/scripts/README.md) and [math alphabets](experiments/math-core/alphabets.pdf). Record page, word, style, grade and any reading difficulty in the [reader log format](docs/languages.md#review-record).

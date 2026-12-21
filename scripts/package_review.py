@@ -78,6 +78,8 @@ def verify(path):
 
 
 def main():
+    from check_matrix import main as check_matrix
+
     sources()
     if git("status", "--porcelain", "--untracked-files=no"):
         raise RuntimeError("Commit tracked edits before assembling a review archive")
@@ -85,6 +87,10 @@ def main():
     folder = ROOT / "dist"
     folder.mkdir(exist_ok=True)
     target = folder / f"ComputerPostmodern-development-{revision[:12]}.zip"
+    check_matrix()
+    assert (BUILD / "matrix.json").read_bytes() == git(
+        "show", revision + ":experiments/validation/matrix.json"
+    )
     files = contents(revision)
     with TemporaryDirectory(dir=folder) as temp:
         path = Path(temp) / target.name
