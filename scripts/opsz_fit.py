@@ -52,7 +52,8 @@ def match(rings, align=None):
     )
     tangent = unit(np.roll(rings, -6, axis=1) - np.roll(rings, 6, axis=1))
     ft = np.fft.rfft(np.concatenate((xy, tangent * 0.16), axis=2), axis=1)
-    shifts = np.fft.irfft((ft * ft[5].conj()).sum(axis=2), axis=1).argmax(axis=1)
+    reference = 5 if len(rings) > 5 else 0
+    shifts = np.fft.irfft((ft * ft[reference].conj()).sum(axis=2), axis=1).argmax(axis=1)
     p = np.array([np.roll(r, -s, axis=0) for r, s in zip(rings, shifts)])
     if align is not None:
         return align(p)
@@ -68,13 +69,13 @@ def match(rings, align=None):
     )
     count = min(peaks.sum(axis=1))
     if not count:
-        first = np.full(len(p), p[5, :, 1].argmax())
+        first = np.full(len(p), p[reference, :, 1].argmax())
         return p, [first, first + N]
     corners = []
     for mask, strength in zip(peaks, turn):
         candidates = np.flatnonzero(mask)
         corners.append(np.sort(candidates[np.argsort(strength[candidates])[-count:]]))
-    ref = corners[5]
+    ref = corners[reference]
     aligned = []
     for i, indices in enumerate(corners):
 
@@ -82,8 +83,8 @@ def match(rings, align=None):
             phase = ((idx - ref + N // 2) % N - N // 2) / N
             return np.sum(
                 100 * phase**2
-                + norm(incoming[i, idx] - incoming[5, ref]) ** 2
-                + norm(outgoing[i, idx] - outgoing[5, ref]) ** 2
+                + norm(incoming[i, idx] - incoming[reference, ref]) ** 2
+                + norm(outgoing[i, idx] - outgoing[reference, ref]) ** 2
             )
 
         best = min((np.roll(indices, j) for j in range(count)), key=cost)
