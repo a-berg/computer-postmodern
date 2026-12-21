@@ -1,0 +1,66 @@
+{
+  "Regular": {
+    "lines": 432,
+    "visibleGlyphChecks": 4833,
+    "inkAt13ppem": {
+      "raw": [
+        423.46,
+        502.11,
+        580.2,
+        619.13
+      ],
+      "default": [
+        466.16,
+        535.76,
+        601.31,
+        634.99
+      ],
+      "natural": [
+        437.46,
+        511.73,
+        582.53,
+        618.98
+      ]
+    }
+  },
+  "Italic": {
+    "lines": 432,
+    "visibleGlyphChecks": 4833,
+    "inkAt13ppem": {
+      "raw": [
+        392.73,
+        472.6,
+        552.92,
+        593.0
+      ],
+      "default": [
+        403.65,
+        482.85,
+        560.62,
+        598.99
+      ],
+      "natural": [
+        404.25,
+        483.55,
+        561.07,
+        599.1
+      ]
+    }
+  },
+  "print": {
+    "0": {
+      "pages": 1,
+      "words": 163,
+      "max_dx": 0.0,
+      "max_dy": 0.0,
+      "changedPixels": 25
+    },
+    "140": {
+      "pages": 1,
+      "words": 163,
+      "max_dx": 0.0,
+      "max_dy": 0.0,
+      "changedPixels": 17
+    }
+  }
+}
