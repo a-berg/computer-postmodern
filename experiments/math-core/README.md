@@ -17,6 +17,8 @@ The author requested double-struck and Fraktur for 1.0. All 52 Latin letters and
 
 ## Layout
 
+[Extensible symbol proofs](../assemblies/README.md) verify all 19 assemblies, including fixed bases for both forms of the vertical bar.
+
 * The companion uses the [pilot constants](../math/README.md) with 37 vertical and two horizontal constructions. Nineteen have assemblies. TeX chains supply the order of variants. Braces repeat the extender on both sides of the middle. Integrals include their upper overhang in the OpenType advance.
 * The ssty alternates use the original 7 and 5 pt designs for math italic Latin letters and upright digits. The engine controls script scaling. The dtls substitutions remove dots below accents. CM skew kerning contributes to top accent placement. Bottom-right math kerning is an experimental correction for italic overhang.
 * The grade axis keeps advances fixed across 0–175. Rules and extension parts are fixed. Symbol coverage and corrections are deliberately bounded by the linked map. Wider accents stop at the largest CM variant. The math Greek shapes are independent of ongoing native review of Greek text. Bold math symbols encode meaning independently of the text weight axis.

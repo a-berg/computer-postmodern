@@ -61,17 +61,17 @@
   },
   "math/core/CPMMathStatic.ttf": {
     "postscript": "CPMMathStatic-Regular",
-    "sha256": "bb5e2513cbeb651fbb56dcde189fb927026b8773d15962bab56e61bfe0bcfa43",
+    "sha256": "85c34659fb8c87f815bed688908302ce006eb369f332e4cf6a2d7dbe35797ab0",
     "characters": 939
   },
   "math/core/CPMMathBook.ttf": {
     "postscript": "CPMMathBook-Regular",
-    "sha256": "8438c30c313c99d2961a29df66c058efe995df9549ace0b5ef54bfea5920ca6d",
+    "sha256": "ef28b952879cd658938ba9adc16080391583d358b550184fdd70ffbd5708d599",
     "characters": 939
   },
   "math/core/CPMMathAxis.ttf": {
     "postscript": "CPMMathAxis-Regular",
-    "sha256": "92f6ac59b59a1d45447c750dbf8feec98721a56b62242459e3de8150ab16d1b0",
+    "sha256": "a0252887f904967754feb4d47e6a335a48a6eafb34c032d57a6dcd48bf50bfcf",
     "characters": 939
   }
 }

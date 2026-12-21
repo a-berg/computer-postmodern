@@ -124,12 +124,13 @@ def audit():
                 assemblies += 1
                 parts = row.GlyphAssembly.PartRecords
                 assert any(p.PartFlags == 1 for p in parts)
+                assert any(p.PartFlags == 0 for p in parts)
                 for a, b in pairwise(parts):
                     assert (
                         min(a.EndConnectorLength, b.StartConnectorLength)
                         >= variants.MinConnectorOverlap
                     )
-    assert assemblies >= 10
+    assert assemblies == 19
     for g in range(176):
         f.set_variations({"GRAD": g})
         widths = [f.get_glyph_h_advance(i) for i in range(f.face.glyph_count)]

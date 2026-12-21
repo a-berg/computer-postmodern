@@ -245,6 +245,11 @@ def math_table(vf):
                             height(part),
                         )
                     )
+                # CM's single and double bars consist entirely of repeaters.
+                # LuaTeX needs a fixed piece even when every outline is identical.
+                if len(seq) == 1 and seq[0][1]:
+                    glyph, _, _, end, advance = seq[0]
+                    seq.insert(0, (glyph, 0, 0, end, advance))
                 assemblies[name] = (seq, 0)
                 break
             nxt = f"ex{slot}"

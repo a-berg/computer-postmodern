@@ -10,6 +10,8 @@ These milestones describe design work. The project has no approved 1.0 release c
 
 ## 0.6 · Mathematics
 
+- Fix LuaLaTeX assembly of very tall single and double bars. Verify all 19 extensible symbols in both engines.
+
 - Build the CM math companion with an experimental grade axis and separate static Regular and Book fonts.
 - Add double-struck letters and digits, regular and bold Fraktur and CM script capitals.
 - Stabilize delimiter selection across grades and test equations in mixed paragraphs with LuaLaTeX and Typst.
