@@ -52,3 +52,14 @@ The test family names and separate pilot fonts are temporary. Static grades cove
 The [15 binary hashes](../experiments/validation/candidate.json) matched across a fresh rebuild and the working build after propagating the source modification date through ttfautohint. Both passed [2,304 shaping comparisons](../experiments/validation/delivery.json) across NFC and NFD, four small-cap modes and the available static, variable and web formats. The report lists each missing Greek and Cyrillic character in the combined text fonts. Separate pilots remain outside this set.
 
 [Firefox 157 screenshot](../experiments/validation/firefox.png) shows Regular through Bold above Italic through Bold Italic. At 28 CSS pixels the six right-edge positions were 704, 757, 809, 702, 758 and 814 pixels. Within each group the three grade settings 0, 140 and 175 had identical positions and increasing ink. Fontconfig selected the expected files for all 21 queries. See [the print trial](../experiments/hint/README.md) for the corresponding PDF checks.
+
+## Local packaging rehearsal
+
+After validation, compare build/candidate.json with [the pinned review manifest](../experiments/validation/candidate.json). Investigate differences before updating any reference. From a committed checkout with matching fonts, run these commands to create and test a private archive. The test extracts to a temporary directory, verifies each checksum and runs the web and document examples. The archive is local. No tag or release is created.
+
+```sh
+python3 scripts/package_review.py
+python3 scripts/check_review.py "dist/ComputerPostmodern-development-$(git rev-parse --short=12 HEAD).zip"
+```
+
+See [the reviewer guide](../REVIEW.md) for examples and outstanding decisions.

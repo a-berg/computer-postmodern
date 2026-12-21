@@ -1,0 +1,29 @@
+# Development history
+
+These milestones describe design work. The project has no approved 1.0 release candidate.
+
+## Current review build
+
+- Compare natural and default TrueType instructions at low and high resolutions. Preserve the source date in text TTF and WOFF2 exports.
+- Check browser rendering, local font matching, static styles, web fonts and math from a clean rebuild.
+- Keep the extended Latin family separate from the Greek and Cyrillic studies pending reader feedback.
+
+## 0.6 · Mathematics
+
+- Build the CM math companion with an experimental grade axis and separate static Regular and Book fonts.
+- Add double-struck letters and digits, regular and bold Fraktur and CM script capitals.
+- Stabilize delimiter selection across grades and test equations in mixed paragraphs with LuaLaTeX and Typst.
+
+## 0.5 · Text languages
+
+- Extend both variable styles to 182 Unicode characters. Cover the nine Latin language targets in the manifest, including decomposed accents and small capitals.
+- Prepare separate Modern Greek, Russian and Ukrainian reader studies at 10 TeX pt.
+
+## 0.3–0.4 · Editorial typography
+
+- Draw true small caps, add figure styles and fractions, build a true italic and link the four static styles.
+
+## 0.1–0.2.1 · Roman
+
+- Derive optical masters from CM. Separate spacing changes under weight from constant-advance grade changes.
+- Extend grade to 175. Use bold extended designs at weight 700, refine accented pairs and tune small-size ligatures.
