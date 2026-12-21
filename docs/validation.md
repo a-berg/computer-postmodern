@@ -83,3 +83,14 @@ See [the reviewer guide](../REVIEW.md) for examples and outstanding decisions.
 With a working GTK display, PyGObject 3.56.3 and the GTK 3 WebKit2 4.1 introspection bindings, run `python3 scripts/check_webkit.py` after the rendering phase. This optional test uses an ephemeral offscreen view, waits for both WOFF2 faces and checks the same 18 rows as Firefox. It requires the system bindings in the active Python environment. The raster check infers integer device scale from the snapshot dimensions.
 
 [WebKitGTK 2.54.0 at 2×](../experiments/validation/webkit.png) placed the markers at 704.5, 756.5, 809, 701.5, 758 and 814 CSS pixels. Positions differed from [Firefox at 1×](../experiments/validation/firefox.png) by at most half a CSS pixel. All three grades in each group ended at the same coordinate, and ink increased at every step. Safari and Edge still require their own platform runs.
+
+## Chromium via Qt WebEngine on Linux
+
+With PySide6 and Qt WebEngine 6.11.2 installed, run the following optional checks after the rendering phase. The script creates an offscreen widget and an ephemeral browser profile. It loads only the repository fixture. Set an integer scale and inspect the generated build/hint/qt.png after each run.
+
+```sh
+QT_SCALE_FACTOR=1 python3 scripts/check_qt.py
+QT_SCALE_FACTOR=2 python3 scripts/check_qt.py
+```
+
+Chromium 140.0.7339.225 matched the marker coordinates from Firefox at [1×](../experiments/validation/qt-1x.png) and WebKitGTK at [2×](../experiments/validation/qt-2x.png). Within each weight and style the line held its width and gained ink at grades 140 and 175. Compare ink only within a renderer and scale. The observed grayscale coverage differs across engines. This embedded Chromium test leaves the native Windows and macOS application checks open.
