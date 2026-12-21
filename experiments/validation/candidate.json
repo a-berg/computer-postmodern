@@ -41,22 +41,22 @@
   },
   "hint/G140/ComputerPostmodernTest-Regular.ttf": {
     "postscript": "ComputerPostmodernTest-Regular",
-    "sha256": "1a8254e03a67e6bdd7be72f8a4f8486e8d1c2394532bb315fae85a5f10d5377d",
+    "sha256": "16591e46719505f2c3ed66ea79ed550fdc2a89b7c759898a82ac064e6c361649",
     "characters": 182
   },
   "hint/G140/ComputerPostmodernTest-Italic.ttf": {
     "postscript": "ComputerPostmodernTest-Italic",
-    "sha256": "6e9934e1af34e174b4994dc31c501264cb30d05653e2ab47464bb256949e2a47",
+    "sha256": "502d62558045a3b95ae6ba57b40def2cce0e8eb75ff10342e461ecc600831c4b",
     "characters": 182
   },
   "hint/G140/ComputerPostmodernTest-Bold.ttf": {
     "postscript": "ComputerPostmodernTest-Bold",
-    "sha256": "5b427f43c3644cfb1a2a0f5ce17b0984464c230e8015a2d537f14244c27a0081",
+    "sha256": "9d2896102ec0eb8e23863f883e4a9eec49a4883284411ad427ff79185f78031e",
     "characters": 182
   },
   "hint/G140/ComputerPostmodernTest-BoldItalic.ttf": {
     "postscript": "ComputerPostmodernTest-BoldItalic",
-    "sha256": "278dfffaf41f8a4ba22aad03c9d3271b527919dde7b28e5760b9f2c9a83a3de0",
+    "sha256": "77cf004476ac15da74def506b23606eb7e090142ab4f409434a0a6e574061a72",
     "characters": 182
   },
   "math/core/CPMMathStatic.ttf": {

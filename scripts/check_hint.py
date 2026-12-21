@@ -56,7 +56,7 @@ def print_test(g, face):
     dest = OUT / f"G{g}"
     dest.mkdir(exist_ok=True)
     for p in src.glob("ComputerPostmodernTest-*.ttf"):
-        hint(p, dest / p.name, CONFIGS["natural"])
+        hint(p, dest / p.name, [*CONFIGS["natural"], "-R", mixed.OUT / "G0" / p.name])
     math = f"CPMMath{face}.ttf"
     copyfile(src / math, dest / math)
     pdf = dest / "review.pdf"

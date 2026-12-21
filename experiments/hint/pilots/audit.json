@@ -1,0 +1,112 @@
+{
+  "el": {
+    "lines": 1224,
+    "pairs": 2520,
+    "weakest": {
+      "raw": [
+        0.549,
+        "ΰϋ",
+        "Italic",
+        400,
+        0,
+        7
+      ],
+      "natural": [
+        0.549,
+        "ΐϊ",
+        "Italic",
+        400,
+        0,
+        7
+      ],
+      "shared": [
+        0.549,
+        "ΐϊ",
+        "Italic",
+        400,
+        0,
+        7
+      ]
+    },
+    "reversals": []
+  },
+  "ru": {
+    "lines": 1224,
+    "pairs": 1008,
+    "weakest": {
+      "raw": [
+        0.569,
+        "йи",
+        "Italic",
+        400,
+        0,
+        7
+      ],
+      "natural": [
+        0.545,
+        "ЙИ",
+        "Regular",
+        400,
+        0,
+        7
+      ],
+      "shared": [
+        0.545,
+        "ЙИ",
+        "Regular",
+        400,
+        0,
+        7
+      ]
+    },
+    "reversals": []
+  },
+  "uk": {
+    "lines": 1224,
+    "pairs": 1260,
+    "weakest": {
+      "raw": [
+        0.137,
+        "ҐГ",
+        "Italic",
+        400,
+        0,
+        7
+      ],
+      "natural": [
+        0.192,
+        "ҐГ",
+        "Italic",
+        400,
+        0,
+        7
+      ],
+      "shared": [
+        0.192,
+        "ҐГ",
+        "Italic",
+        400,
+        0,
+        7
+      ]
+    },
+    "reversals": [
+      [
+        "Regular",
+        700,
+        "uk",
+        "natural",
+        23,
+        175
+      ],
+      [
+        "Regular",
+        700,
+        "uk",
+        "natural",
+        24,
+        175
+      ]
+    ]
+  }
+}

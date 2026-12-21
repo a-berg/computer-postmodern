@@ -73,7 +73,11 @@ class Raster:
     def __init__(self, path, mode):
         self.ft = ft.Face(str(path))
         self.hb = hb.Font(hb.Face(path.read_bytes()))
-        self.axes = [a.tag for a in self.ft.get_variation_info().axes]
+        self.axes = (
+            [a.tag for a in self.ft.get_variation_info().axes]
+            if self.ft.has_multiple_masters
+            else []
+        )
         self.flags = ft.FT_LOAD_RENDER | ft.FT_LOAD_NO_AUTOHINT
         if mode == "raw":
             self.flags |= ft.FT_LOAD_NO_HINTING
@@ -81,7 +85,8 @@ class Raster:
     def set(self, s, w, g, ppem):
         loc = {"opsz": coordinate(s), "wght": w, "GRAD": g}
         self.hb.set_variations(loc)
-        self.ft.set_var_design_coords([loc[t] for t in self.axes])
+        if self.axes:
+            self.ft.set_var_design_coords([loc[t] for t in self.axes])
         self.ft.set_pixel_sizes(0, ppem)
         self.ppem = ppem
 
