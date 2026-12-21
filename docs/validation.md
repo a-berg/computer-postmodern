@@ -17,7 +17,7 @@ sh scripts/validate.sh > validation.log 2>&1
 
 Use Python 3.14.7 and the [pinned packages](../requirements-validation.txt). For a machine with pycairo 1.28.0 packaged by the OS, create the environment with `--system-site-packages` and check its version with `python -c 'import cairo; print(cairo.version)'`. Otherwise install the Cairo development files, pkg-config and a C compiler before compiling pycairo. The preflight rejects unexpected package versions and optimized Python.
 
-The reference build needs TeX Live 2026 with METAFONT, MetaPost, LuaTeX, pdfLaTeX, LuaLaTeX and unicode-math, Potrace 1.16, Cairo 1.18.4, Fontconfig, Poppler command-line utilities, Ghostscript 10.06.0, Typst 0.15.0 and Firefox 157.0. Use a standard 1× display scale for the headless screenshot. The bundled ttfautohint binary is platform-specific. See the [rendering trial](../experiments/hint/README.md).
+The reference build needs TeX Live 2026 with METAFONT, MetaPost, LuaTeX, pdfLaTeX, LuaLaTeX and unicode-math, Potrace 1.16, Cairo 1.18.4, Fontconfig, Poppler command-line utilities, qpdf 12.3.2, Ghostscript 10.06.0, Typst 0.15.0 and Firefox 157.0. Use a standard 1× display scale for the headless screenshot. The bundled ttfautohint binary is platform-specific. See the [rendering trial](../experiments/hint/README.md).
 
 ## Long builds and interruptions
 

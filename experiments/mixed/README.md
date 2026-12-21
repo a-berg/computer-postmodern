@@ -34,3 +34,17 @@ After the [core build](../math-core/README.md#reproduction), run `python3 script
 Use either `build/mixed/G0` or `build/mixed/G140` as a project-local font directory. The two sets share text family names. Keep them separate. The script generates the four static faces of Computer Postmodern Test at 10 TeX pt and pairs them with CPM Math Static or CPM Math Book. In Typst pass the selected directory with `--font-path` and explicitly style math.equation as in [review.typ](review.typ). For LuaLaTeX use the local paths and filenames in [review.tex](review.tex) with mathfile set to CPMMathStatic or CPMMathBook. These are development builds. A separate complete math family may still be necessary for symbols outside the coverage map.
 
 The project accepts these self-contained examples for regression testing. They contain no private documents. Native Greek and Cyrillic review and broader platform testing remain pending.
+
+## Optional grade-stable LuaLaTeX example
+
+[Grade 0](stable-0.pdf) · [Grade 140](stable-140.pdf) · [Page content comparison](stable.json)
+
+Ordinary prose and mixed documents exercise different spacing decisions. In the 10 pt example the italic phrase “media cuadrática” advances 73.72754 TeX pt at either grade. At its right edge the automatic italic correction adds 0.30 pt at grade 0 and 0.33 pt at grade 140. The title height and the depth of the last line before a display can also influence the next baseline.
+
+The optional mode in [review.tex](review.tex) uses a zero-width title rule, struts next to the displays and a fixed 0.03 em correction after this phrase. That value is specific to the ending and size in this proof. Avoid applying it indiscriminately to other italic endings. Use the same files and local directories as above and define stablegrade before loading the sample.
+
+```sh
+lualatex -halt-on-error -jobname=stable '\def\stablegrade{1}\def\mathfile{CPMMathBook}\input{review.tex}'
+```
+
+Run `python3 scripts/check_grade_layout.py` after the hinting trial with qpdf installed. All 165 words remain in reading order. Both pages have the same decoded content stream, including all 80 text matrices and the drawing commands for rules. Embedded font programs still differ. Poppler reports up to 0.086077 PDF points of vertical difference in its word boxes despite identical positioning commands. Bounding boxes alone cannot establish baseline movement. The default example remains unchanged for comparison.

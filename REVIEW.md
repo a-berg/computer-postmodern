@@ -32,6 +32,8 @@ For LuaLaTeX, copy the four selected text TTFs, the matching static math TTF and
 lualatex -halt-on-error -jobname=book '\def\mathfile{CPMMathBook}\input{review.tex}'
 ```
 
+For an optional LuaLaTeX comparison with identical page positioning instructions across both grades, see the [grade-stable example](experiments/mixed/README.md#optional-grade-stable-lualatex-example).
+
 For the web, serve the two WOFF2 files from the same origin. Use the actual URLs relative to the stylesheet.
 
 ```css

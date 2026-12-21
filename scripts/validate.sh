@@ -37,7 +37,7 @@ for phase in $phases; do
         pairs) run_stages check_latin_pairs ;;
         math) run_stages math_sources build_math math_repertoire math_alphabets \
                 math_core check_math_core check_assemblies review_mixed ;;
-        rendering) run_stages check_hint check_static_hint proof_hint check_browser \
+        rendering) run_stages check_hint check_grade_layout check_static_hint proof_hint check_browser \
                 check_install check_candidate check_delivery ;;
         pilots) run_stages pilot_scripts pilot_cyrillic check_script_hint ;;
     esac
