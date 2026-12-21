@@ -10,6 +10,8 @@
 
 The public regression document combines Spanish, English, French, German and Galician. It uses four text styles, inline variables, fractions, root signs, a summation and stretchy parentheses. The CM reference uses pdfLaTeX with the default CM family. Compare the same TeX source under LuaLaTeX. The Typst document uses its own paragraph layout and the same mathematical examples. Final script acceptance and reader review remain open under #17.
 
+[Multilingual proofs](../multilingual/README.md) extend the comparison to all nine Latin passages and the separate Greek and Cyrillic studies.
+
 ## Baselines and spacing
 
 The table gives 10 pt box measurements from the two TeX engines. In the JSON each triple records width, height above baseline and depth below baseline, in TeX points.

@@ -1,0 +1,41 @@
+{
+  "Latin-typst": {
+    "pages": 1,
+    "words": 520,
+    "max_dx": 0.0,
+    "max_dy": 0.0
+  },
+  "Latin-lua": {
+    "pages": 1,
+    "words": 526,
+    "max_dx": 0.0,
+    "max_dy": 0.077,
+    "identicalPageCommands": true
+  },
+  "Greek-typst": {
+    "pages": 1,
+    "words": 208,
+    "max_dx": 0.0,
+    "max_dy": 0.0
+  },
+  "Greek-lua": {
+    "pages": 1,
+    "words": 166,
+    "max_dx": 0.0,
+    "max_dy": 0.077,
+    "identicalPageCommands": true
+  },
+  "Cyrillic-typst": {
+    "pages": 1,
+    "words": 306,
+    "max_dx": 0.0,
+    "max_dy": 0.0
+  },
+  "Cyrillic-lua": {
+    "pages": 1,
+    "words": 307,
+    "max_dx": 0.0,
+    "max_dy": 0.077,
+    "identicalPageCommands": true
+  }
+}

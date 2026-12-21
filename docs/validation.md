@@ -31,7 +31,7 @@ do
 done
 ```
 
-Each phase verifies the pinned environment and upstream inputs. Resume at the first phase without a successful exit. Repeat downstream phases after changing inputs. Only the complete sequence qualifies as a clean validation. The rendering phase needs both Latin and math outputs. The pilot phase generates research files separately from the 15 delivery binaries.
+Each phase verifies the pinned environment and upstream inputs. Resume at the first phase without a successful exit. Repeat downstream phases after changing inputs. Only the complete sequence qualifies as a clean validation. The rendering phase needs both Latin and math outputs. The pilot phase generates research files separately from the 15 delivery binaries and checks the [multilingual math samples](../experiments/multilingual/README.md) with both engines.
 
 ## Pipeline
 
