@@ -4,6 +4,8 @@ The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](h
 
 ## Multilingual text · 0.5
 
+[Greek, Russian and Ukrainian pilot proofs](experiments/scripts/README.md) await native review before alphabet expansion.
+
 [Language targets and review criteria](docs/languages.md) cover nine Latin languages, Modern Greek, Russian and Ukrainian.
 
 ## Italic and family integration · 0.4

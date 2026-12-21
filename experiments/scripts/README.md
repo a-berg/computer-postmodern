@@ -18,3 +18,23 @@ python3 scripts/proof_greek.py
 ```
 
 All test fonts are local under `build/scripts/`. Keep the script studies separate from installed fonts.
+
+## Cyrillic · [#28](https://github.com/a-berg/computer-postmodern/issues/28)
+
+[Russian study](ru.pdf) · [Ukrainian study](uk.pdf)
+
+The static studies test 40 Cyrillic letters and two apostrophes at 10 TeX pt. The same 1,764 ordered pairs are shaped with Russian and Ukrainian language tags in each of 12 samples. Tests cover NFC, NFD, forced mark positioning, line bounds, contacts and constant shaping across grades. Compare the enlarged words with the smaller last line.
+
+CM supplies common text shapes and the breve. The pilot adapts small capitals at x-height, tests a reflected diagonal for И and a provisional mirrored R construction for я, and uses original drawings for the legs of л and д, the soft sign, and the Г and Ґ terminals. The Ukrainian є and Є add a crossbar to the corresponding open bowl. Italic д, и, п and т use cursive constructions. These are review proposals. The static samples retain overlapping components in some drawings and require another contour pass before interpolation.
+
+* Russian readers should check the distinctive rhythm of дом, мир and текст in italic, the shape of г, the breve over й and the dots over ё.
+* Ukrainian readers should check ґрати versus грати, the spacing between the two pairs of dots in її, and пʼять and сім’я with each apostrophe. Record feedback separately from the Russian study.
+
+Run after the Latin build, independently of the Greek proof.
+
+```sh
+python3 scripts/pilot_cyrillic.py
+python3 scripts/proof_cyrillic.py
+```
+
+Native reviews for both languages are pending. Full alphabet and axis work follows the initial review.

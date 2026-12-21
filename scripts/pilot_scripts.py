@@ -1,15 +1,11 @@
-from io import BytesIO
-
-import pathops
-import uharfbuzz as hb
-from check_latin import shape_lang
-from check_text import contacts, outlines
-from space_latin import adjustments
-
 """Small script studies at 10 TeX pt for reader review."""
+
+from io import BytesIO
 from itertools import product
 from unicodedata import normalize
 
+import pathops
+import uharfbuzz as hb
 from build_family import label
 from build_latin import OUT as LATIN
 from build_latin import (
@@ -24,7 +20,10 @@ from build_latin import (
     trace,
 )
 from build_opsz import compile_master
+from check_latin import shape_lang
+from check_text import contacts, outlines
 from fontTools.pens.transformPen import TransformPen
+from space_latin import adjustments
 
 OUT = ROOT / "build/scripts"
 GREEK = {
