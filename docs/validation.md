@@ -19,6 +19,20 @@ Use Python 3.14.7 and the [pinned packages](../requirements-validation.txt). For
 
 The reference build needs TeX Live 2026 with METAFONT, MetaPost, LuaTeX, pdfLaTeX, LuaLaTeX and unicode-math, Potrace 1.16, Cairo 1.18.4, Fontconfig, Poppler command-line utilities, Ghostscript 10.06.0, Typst 0.15.0 and Firefox 157.0. Use a standard 1× display scale for the headless screenshot. The bundled ttfautohint binary is platform-specific. See the [rendering trial](../experiments/hint/README.md).
 
+## Long builds and interruptions
+
+For a runner with a short execution window, run individual phases from the same directory in this order.
+
+```sh
+set -eu
+for phase in roman editorial italic family latin pairs math rendering pilots
+do
+    sh scripts/validate.sh --only "$phase" > "$phase.log" 2>&1
+done
+```
+
+Each phase verifies the pinned environment and upstream inputs. Resume at the first phase without a successful exit. Repeat downstream phases after changing inputs. Only the complete sequence qualifies as a clean validation. The rendering phase needs both Latin and math outputs. The pilot phase generates research files separately from the 15 delivery binaries.
+
 ## Pipeline
 
 1. Verify Python requirements, notices and upstream checksums. Rebuild Roman with extended bold, then check its text corpus. To resume after this stage alone, use `sh scripts/validate.sh --after-roman` with that exact build present.
