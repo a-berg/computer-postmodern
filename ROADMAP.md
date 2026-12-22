@@ -1,15 +1,25 @@
 # Computer Postmodern roadmap
 
-The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 supports multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
+[Version 1.0](https://github.com/a-berg/computer-postmodern/releases/tag/v1.0) is the private stable baseline. The author accepted RC1 on 22 December 2026. Native-reader feedback, Windows and macOS checks and physical print review carry over into 1.1.
 
-## After 1.0
+## Next milestones
 
-The author accepted RC1 on 22 December 2026 for a private GitHub release. This decision supersedes earlier candidate gates. Keep the following checks open for follow-up.
+Start with everyday use of 1.0. Record observations in [#29](https://github.com/a-berg/computer-postmodern/issues/29) as they arise. Include the application, font settings and a short example that can be shared. Keep personal documents local. There are no fixed deadlines.
 
-- [ ] Collect native-reader feedback for each of the nine languages and retest reported problems.
-- [ ] Check installation, shaping and grade stability on Windows and macOS.
-- [ ] Compare G0 and G140 on physical paper at actual size.
-- [ ] Revisit Greek and Cyrillic prose separately (#17, #27, #28).
+| Milestone | Work in order |
+| --- | --- |
+| [1.1 · Field testing and fixes](https://github.com/a-berg/computer-postmodern/milestone/9) | [Field reports](https://github.com/a-berg/computer-postmodern/issues/29) → [Platform and print checks](https://github.com/a-berg/computer-postmodern/issues/30) → [Fixes and regression tests](https://github.com/a-berg/computer-postmodern/issues/31) |
+| [1.2 · Text and math repertoire](https://github.com/a-berg/computer-postmodern/milestone/10) | [Coverage inventory](https://github.com/a-berg/computer-postmodern/issues/32) → [Latin typography](https://github.com/a-berg/computer-postmodern/issues/33) → [Math symbols](https://github.com/a-berg/computer-postmodern/issues/34) |
+| [1.3 · Variable mathematics](https://github.com/a-berg/computer-postmodern/milestone/11) | [Optical sizes and scripts](https://github.com/a-berg/computer-postmodern/issues/35) → [Weight](https://github.com/a-berg/computer-postmodern/issues/36) → [Axis interactions](https://github.com/a-berg/computer-postmodern/issues/37) |
+| [2.0 · Experimental text and math integration](https://github.com/a-berg/computer-postmodern/milestone/12) | [Unified prototype](https://github.com/a-berg/computer-postmodern/issues/38) → [Engine comparison](https://github.com/a-berg/computer-postmodern/issues/39) → [Packaging decision](https://github.com/a-berg/computer-postmodern/issues/40) |
+
+For 1.3, compare optical designs with original CM and test script styles separately from scaling. Weight can change advances. Grade must preserve them at fixed weight and optical size.
+
+For 2.0, test whether one family can serve both text and equations in Typst and LuaLaTeX while preserving distinct text and mathematical italics. Keep separate builds available regardless of the outcome.
+
+## Release history
+
+The author accepted the [Roman prototype](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). The sections below preserve the original development plan and review record.
 
 ## Version 1.0 scope
 
@@ -92,8 +102,8 @@ The first milestone tests how optical size, weight and grade work individually a
 - Editable sources, build instructions and specimens support independent reproduction and review.
 - Document attribution and applicable terms before distribution.
 
-## After 1.0
+## Unscheduled design work
 
 The [Greek and Cyrillic studies](experiments/scripts/README.md) are deferred under #17, #27 and #28. Preserve the existing drawings for later design review. The author found the Russian forms weaker than New Computer Modern and the Greek forms more convincing. Reassess Russian first when work resumes. NCM remains a visual reference only.
 
-Revisit a width axis (`wdth`) and the compact `cmb10` bold reference. Keep the three existing axes through 1.0.
+Revisit a width axis (`wdth`) and the compact `cmb10` bold reference. No release target has been set for width.
