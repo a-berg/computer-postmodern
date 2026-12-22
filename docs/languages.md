@@ -1,12 +1,12 @@
 # Language review plan · 0.5 to 1.0
 
-The author selected nine Latin languages, monotonic Modern Greek, Russian and Ukrainian for 1.0. The [manifest](data/languages.json) specifies a minimum editorial repertoire for each, with explicit Unicode scalars, canonical decompositions, original test passages and reader prompts. Every entry starts pending. An entry here records a target. A language claim requires the reader and technical checks below.
+Version 1.0 covers nine Latin languages. [Deferred text studies](data/deferred-languages.json) remain separate. Greek symbols in the math companion stay in scope. The [manifest](data/languages.json) specifies a minimum editorial repertoire for each, with explicit Unicode scalars, canonical decompositions, original test passages and reader prompts. Every entry starts pending. An entry here records a target. A language claim requires the reader and technical checks below.
 
 | Phase | Languages | Focus |
 | --- | --- | --- |
 | #16 · Extended Latin | English, Spanish, Galician, Catalan, Basque, Portuguese, French, Italian, German | Reuse the CM alphabet and mark model. Add independent letters, punctuation and localized spacing. |
-| #17 · Greek | Modern Greek | Develop a continuous text alphabet including both sigmas, upright and cursive forms, accents and two-mark stacks. The uppercase math repertoire alone cannot typeset Greek prose. Polytonic text is outside this target. |
-| #17 · Cyrillic | Russian, Ukrainian | Review conventional italic shapes and the shared alphabet. Give Ukrainian its own review including Ґ Є І Ї and apostrophes. Other Cyrillic conventions require separate review. |
+| After 1.0 · Greek | Modern Greek | Develop a continuous text alphabet including both sigmas, upright and cursive forms, accents and two-mark stacks. The uppercase math repertoire alone cannot typeset Greek prose. Polytonic text is outside this target. |
+| After 1.0 · Cyrillic | Russian, Ukrainian | Review conventional italic shapes and the shared alphabet. Give Ukrainian its own review including Ґ Є І Ї and apostrophes. Other Cyrillic conventions require separate review. |
 
 ## Reference and scope
 
@@ -18,8 +18,8 @@ Use the archived CM programs and the project's derived masters for proportions a
 
 - Test each passage with its BCP 47 tag and default language, in NFC and NFD, including uppercase, lowercase, small caps and mixed styles. Retain U+2010 alongside ASCII hyphen. Test nonbreaking spaces in line layout.
 - For Catalan test l·l, L·L and their small caps. Prefer contextual spacing that also works with untagged text. Preserve an isolated middle dot. For French preserve œ, æ and a narrow no-break space. For German test both explicit ẞ and SS. Keep casing decisions with the client.
-- For Greek check ΐ and ΰ as full decompositions and as a base with dialytika followed by tonos. Check language-aware capital conversion in the client. Never turn medial sigma into final sigma through kerning or glyph substitution.
-- For Ukrainian test U+02BC and U+2019. Compare Russian and Ukrainian italics with their own readers. Introduce a language-specific [locl](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko#tag-locl) rule only for a documented shape difference. No unconditional language-specific substitutions have been approved.
+- After 1.0, for Greek check ΐ and ΰ as full decompositions and as a base with dialytika followed by tonos. Check language-aware capital conversion in the client. Never turn medial sigma into final sigma through kerning or glyph substitution.
+- After 1.0, for Ukrainian test U+02BC and U+2019. Compare Russian and Ukrainian italics with their own readers. Introduce a language-specific [locl](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko#tag-locl) rule only for a documented shape difference. No unconditional language-specific substitutions have been approved.
 - Require zero missing glyphs, mark clearance, stable advances across grade, consistent shapes under canonical equivalence and unclipped lines. Exercise the family grid, punctuation, figures, ligatures and all four linked styles.
 
 ## Review record
@@ -28,21 +28,21 @@ For each language, seek a fluent native reader before claiming support. Start wi
 
 ## Baseline
 
-After the [family build](../experiments/family/README.md), run `python3 scripts/languages.py` from the project root. It regenerates the manifest and reports missing scalars separately for the two variable faces. Both 0.4 faces lack U+2010, even for the English and Spanish targets. This stricter check includes dedicated typographic punctuation.
+After the [Latin build](../experiments/latin/README.md), run `python3 scripts/languages.py` from the project root. It regenerates the manifest and reports missing scalars separately for the two variable faces. Both Latin faces include U+2010. This stricter check includes dedicated typographic punctuation.
 
 ## Offline studies
 
-Run the rendering and pilots phases of [validation](validation.md) first. Then generate a local study for each target language and exercise the controls in a disposable Firefox profile.
+Run the rendering phase of [validation](validation.md) first. Then generate a local study for each target language and exercise the controls in a disposable Firefox profile.
 
 ```sh
 python3 scripts/reader_study.py
 python3 scripts/check_readers.py
 ```
 
-Open `build/readers/index.html`. Each language page works independently and contains its own fonts and notices. The optional local ComputerPostmodern-readers.zip contains only those 12 pages and the index. It excludes observations. Keep the studies private until distribution is approved.
+Open `build/readers-1.0/index.html`. Each language page works independently and contains its own fonts and notices. The optional local ComputerPostmodern-readers.zip contains only those nine pages and the index. It excludes observations. Keep the studies private until distribution is approved.
 
-Read the middle size first, then compare the same passage in Regular, Bold, Italic and Bold Italic. The three rows vary only grade. Latin pages use the hinted variable builds and let you change optical design independently of display size. Greek, Russian and Ukrainian pages use the original unhinted static reader pilots at 10 TeX pt. Enlarging those samples does not change their design. Their repertoire is deliberately limited.
+Read the middle size first, then compare the same passage in Regular, Bold, Italic and Bold Italic. The three rows vary only grade. Latin pages use the hinted variable builds and let you change optical design independently of display size.
 
 Record one observation per downloaded JSON file. Enter an anonymous reader ID, language variety, browser and OS, the observed grade, screen or paper, the word and what you read. Print comparison hides the form. The page has no submission server or automatic storage. Share feedback only with consent. A reviewer can identify the exact font from the recorded SHA-256 and compare all three hashes to the page. Store reader records outside the repository. Record subsequent changes and retest outcomes separately.
 
-The automated test verifies the embedded file hashes and runs 144 synthetic observations across 12 languages, two styles, two weights and three grades. It intercepts the serialized record before the browser download and checks its contents. This does not test the OS download dialog or establish native reader acceptance.
+The automated test verifies the embedded file hashes and runs 108 synthetic observations across nine languages, two styles, two weights and three grades. It intercepts the serialized record before the browser download and checks its contents. This does not test the OS download dialog or establish native reader acceptance.

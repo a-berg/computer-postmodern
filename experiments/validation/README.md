@@ -2,7 +2,7 @@
 
 [Checksums and names](candidate.json) · [Test grid](matrix.json) · [Character gaps](delivery.json) · [Rebuild guide](../../docs/validation.md)
 
-The 15 binaries are development samples. The checks verify behavior in these files. The project still needs feedback on language conventions, the full Greek and Cyrillic designs and release approval.
+The 15 binaries are development samples. The checks verify behavior in these files. The project still needs feedback on language conventions and release approval.
 
 ## Formats and functions
 
@@ -20,7 +20,7 @@ The math inventory matches the [939-character map](../math-core/coverage.json). 
 
 ## Language status
 
-The counts include common punctuation, spaces, digits and combining marks. A positive count for a pilot language in the combined text fonts does not imply alphabet coverage. All twelve reader reviews are pending.
+The counts include common punctuation, spaces, digits and combining marks. All nine Latin reader reviews are pending. Greek and Cyrillic text are deferred beyond 1.0.
 
 | Language | In every text file | Current scope |
 | --- | ---: | --- |
@@ -33,8 +33,5 @@ The counts include common punctuation, spaces, digits and combining marks. A pos
 | French | 124/124 | Latin |
 | Italian | 109/109 | Latin |
 | German | 97/97 | Latin |
-| Modern Greek | 37/108 | Separate pilot |
-| Russian | 36/104 | Separate pilot |
-| Ukrainian | 36/105 | Separate pilot |
 
 Use the [offline reader studies](../../docs/languages.md#offline-studies) to record observations. Do not mark the language complete from the character counts alone. Native Windows and macOS checks and physical print remain pending. The [Linux browser trial](firefox.png) covers Firefox.

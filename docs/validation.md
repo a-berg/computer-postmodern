@@ -25,20 +25,20 @@ For a runner with a short execution window, run individual phases from the same 
 
 ```sh
 set -eu
-for phase in roman editorial italic family latin pairs math rendering pilots
+for phase in roman editorial italic family latin pairs math rendering
 do
     sh scripts/validate.sh --only "$phase" > "$phase.log" 2>&1
 done
 ```
 
-Each phase verifies the pinned environment and upstream inputs. Resume at the first phase without a successful exit. Repeat downstream phases after changing inputs. Only the complete sequence qualifies as a clean validation. The rendering phase needs both Latin and math outputs. The pilot phase generates research files separately from the 15 delivery binaries and checks the [multilingual math samples](../experiments/multilingual/README.md) with both engines.
+Each phase verifies the pinned environment and upstream inputs. Resume at the first phase without a successful exit. Repeat downstream phases after changing inputs. Only the complete sequence qualifies as a clean validation. The rendering phase needs both Latin and math outputs. The rendering phase checks the [nine Latin math samples](../experiments/multilingual/README.md) with both engines.
 
 ## Pipeline
 
 1. Verify Python requirements, notices and upstream checksums. Rebuild Roman with extended bold, then check its text corpus. To resume after this stage alone, use `sh scripts/validate.sh --after-roman` with that exact build present.
 2. Build small caps, figures, true italic, style linking and the Latin extension. Check intermediate and final fonts for interpolation, feature behavior, kerning, contacts, accents and grade invariance. The Latin pair audit is intentionally exhaustive and can take several minutes.
 3. Build the math core and run the [engine corpus](../experiments/math-core/README.md) and [mixed review](../experiments/mixed/README.md). Compare embedded names and positions in PDFs.
-4. Fit text to the screen grid. Test FreeType grayscale, WOFF2 decompression and 600 dpi PDF rendering. Test browser layout and installation. Check 15 binaries for metadata, license entries, checksums, tables, axes and style selection. Compare normalized text runs in every delivery format with the approved Latin masters. Exercise Greek and Cyrillic separately as pilot builds.
+4. Fit text to the screen grid. Test FreeType grayscale, WOFF2 decompression and 600 dpi PDF rendering. Test browser layout and installation. Check 15 binaries for metadata, license entries, checksums, tables, axes and style selection. Compare normalized text runs in every delivery format with the approved Latin masters.
 
 Outputs under build include candidate.json with filenames and hashes, delivery.json with missing codepoints per language, hint/audit.json with ink measurements and hint/firefox.png with the six weight and style combinations. Run scripts/check_candidate.py and scripts/check_delivery.py independently on a populated build for quick checks. Generated hashes identify a build. They do not guarantee identical bytes across toolchains.
 
@@ -57,13 +57,13 @@ Install **one text set at a time**. The two variable TTFs under hint, the four s
 
 ## Release gates
 
-Missing agreed letters, unreviewed scripts, changed layout across grades, fallback, clipping, failed regressions, missing notices and unresolved native-platform tests block a release recommendation. Native reader feedback remains outstanding. The current Linux tests cannot certify Windows, macOS or physical print.
+Missing agreed letters, unreviewed Latin language targets, changed layout across grades, fallback, clipping, failed regressions, missing notices and unresolved native-platform tests block a release recommendation. Native reader feedback remains outstanding. The current Linux tests cannot certify Windows, macOS or physical print.
 
 The test family names and separate pilot fonts are temporary. Static grades cover applications without axis controls. Numeric math grade selection is experimental. Use the static math files for repeatable proofs. PDF extraction of unencoded math pieces requires separate accessibility review. No test result authorizes tagging or publication.
 
 ## Linux development run
 
-The [15 binary hashes](../experiments/validation/candidate.json) matched across a fresh rebuild and the working build after propagating the source modification date through ttfautohint. Both passed [2,304 shaping comparisons](../experiments/validation/delivery.json) across NFC and NFD, four small-cap modes and the available static, variable and web formats. The report lists each missing Greek and Cyrillic character in the combined text fonts. Separate pilots remain outside this set.
+The [15 binary hashes](../experiments/validation/candidate.json) matched across a fresh rebuild and the working build after propagating the source modification date through ttfautohint. Both passed [2,304 shaping comparisons](../experiments/validation/delivery.json) across NFC and NFD, four small-cap modes and the available static, variable and web formats. All nine Latin target repertoires are complete.
 
 [Firefox 157 screenshot](../experiments/validation/firefox.png) shows Regular through Bold above Italic through Bold Italic. At 28 CSS pixels the six right-edge positions were 704, 757, 809, 702, 758 and 814 pixels. Within each group the three grade settings 0, 140 and 175 had identical positions and increasing ink. Fontconfig selected the expected files for all 21 queries. See [the print trial](../experiments/hint/README.md) for the corresponding PDF checks.
 

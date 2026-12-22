@@ -11,7 +11,7 @@ import pilot_scripts as greek
 from check_candidate import BUILD, HINT, ROOT
 from fontTools.ttLib import TTFont
 
-OUT = BUILD / "readers"
+OUT = BUILD / "readers-1.0"
 GRADES = (0, 140, 175)
 
 

@@ -1,6 +1,6 @@
 # Computer Postmodern · private development review
 
-**Status** · Unapproved development build. Keep separate from installed test revisions. The text files cover the Latin test repertoire. The Greek and Cyrillic PDFs are pilot studies. Their shapes are absent from the combined text fonts. See [release gates](docs/validation.md#release-gates) and [development history](CHANGELOG.md).
+**Status** · Unapproved development build. Keep separate from installed test revisions. The text files cover the Latin test repertoire. Greek and Cyrillic text studies are deferred beyond 1.0. Mathematical Greek remains in scope. See [release gates](docs/validation.md#release-gates) and [development history](CHANGELOG.md).
 
 ## Start here
 
@@ -8,7 +8,7 @@ Check the [format, feature and language matrix](experiments/validation/README.md
 
 1. Compare the same [Typst page at grade 0](experiments/mixed/typst-0.pdf) and [grade 140](experiments/mixed/typst-140.pdf). Check the title, italic, fraction rules, scripts and parentheses.
 2. Open the [web sample](specimens/validation.html) after extracting the archive. Within each group, the red rule should stand still as ink increases. Weight should move the rule across groups. Check the paragraph status below the rows for the result of 1,620 wrapping comparisons.
-3. Review [Latin text](experiments/latin/latin.pdf), [the three script studies](experiments/scripts/README.md) and [math alphabets](experiments/math-core/alphabets.pdf). Record page, word, style, grade and any reading difficulty in the [reader log format](docs/languages.md#review-record).
+3. Review [Latin text](experiments/latin/latin.pdf) and [math alphabets](experiments/math-core/alphabets.pdf). Record page, word, style, grade and any reading difficulty in the [reader log format](docs/languages.md#review-record).
 
 ## Files in the review archive
 
@@ -68,4 +68,4 @@ Adrián Berges designed the original contributions under the [SIL OFL 1.1](OFL.t
 
 ## Decisions still needed
 
-Record native reader findings, rerun the mixed corpus and rendering checks after completing the scripts, check Windows, macOS and physical print, then request author review against the exact artifact hashes. No approval or publication is implied by this archive.
+Record native reader findings, rerun the mixed corpus and rendering checks on the final Latin builds, check Windows, macOS and physical print, then request author review against the exact artifact hashes. No approval or publication is implied by this archive.

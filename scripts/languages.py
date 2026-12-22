@@ -100,10 +100,12 @@ def codes(s):
     return " ".join(f"U+{ord(c):04X}" for c in s)
 
 
-def manifest():
+def manifest(*, deferred=False):
     rows = {}
     for tag, (name, extra, punct, text, review) in CASES.items():
         script = {"el": "Grek", "ru": "Cyrl", "uk": "Cyrl"}.get(tag, "Latn")
+        if deferred != (script != "Latn"):
+            continue
         letters = (ascii_lowercase if script == "Latn" else "") + extra
         chars = set(letters + letters.upper() + COMMON + punct)
         decomposed = {
@@ -153,4 +155,7 @@ def coverage(directory):
 if __name__ == "__main__":
     OUT.write_text(json.dumps(manifest(), ensure_ascii=False, indent=2) + "\n")
 
-    coverage(ROOT / "build/family/variable")
+    OUT.with_name("deferred-languages.json").write_text(
+        json.dumps(manifest(deferred=True), ensure_ascii=False, indent=2) + "\n"
+    )
+    coverage(ROOT / "build/latin")

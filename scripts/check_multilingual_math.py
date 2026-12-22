@@ -140,12 +140,16 @@ def check(folder, face, engine, count):
 
 
 def main():
+    import sys
+
     data = json.loads((ROOT / "docs/data/languages.json").read_text())
     studies = {
         "Latin": [(k, v["passage"]) for k, v in data.items() if v["script"] == "Latn"],
         "Greek": [("el", s) for s in greek.WORDS],
         "Cyrillic": [(k, s) for k, lines in cyrillic.WORDS.items() for s in lines],
     }
+    if "--pilots" not in sys.argv:
+        studies = {"Latin": studies["Latin"]}
     report = {}
     for script, lines in studies.items():
         pages = {"typst": [], "lua": []}

@@ -8,7 +8,7 @@
 | LuaLaTeX | | [Regular](lua-0.pdf) | [Book](lua-140.pdf) |
 | Typst | | [Regular](typst-0.pdf) | [Book](typst-140.pdf) |
 
-The public regression document combines Spanish, English, French, German and Galician. It uses four text styles, inline variables, fractions, root signs, a summation and stretchy parentheses. The CM reference uses pdfLaTeX with the default CM family. Compare the same TeX source under LuaLaTeX. The Typst document uses its own paragraph layout and the same mathematical examples. Final script acceptance and reader review remain open under #17.
+The public regression document combines Spanish, English, French, German and Galician. It uses four text styles, inline variables, fractions, root signs, a summation and stretchy parentheses. The CM reference uses pdfLaTeX with the default CM family. Compare the same TeX source under LuaLaTeX. The Typst document uses its own paragraph layout and the same mathematical examples. The 1.0 scope covers nine Latin languages.
 
 [Multilingual proofs](../multilingual/README.md) extend the comparison to all nine Latin passages and the separate Greek and Cyrillic studies.
 
@@ -35,7 +35,7 @@ After the [core build](../math-core/README.md#reproduction), run `python3 script
 
 Use either `build/mixed/G0` or `build/mixed/G140` as a project-local font directory. The two sets share text family names. Keep them separate. The script generates the four static faces of Computer Postmodern Test at 10 TeX pt and pairs them with CPM Math Static or CPM Math Book. In Typst pass the selected directory with `--font-path` and explicitly style math.equation as in [review.typ](review.typ). For LuaLaTeX use the local paths and filenames in [review.tex](review.tex) with mathfile set to CPMMathStatic or CPMMathBook. These are development builds. A separate complete math family may still be necessary for symbols outside the coverage map.
 
-The project accepts these self-contained examples for regression testing. They contain no private documents. Native Greek and Cyrillic review and broader platform testing remain pending.
+The project accepts these self-contained examples for regression testing. They contain no private documents. Broader platform testing remains pending.
 
 ## Optional grade-stable LuaLaTeX example
 

@@ -1,5 +1,7 @@
 # Script studies at 10 TeX pt
 
+These studies are deferred beyond 1.0. See the [archived targets](../../docs/data/deferred-languages.json). The Russian drawings need a fresh comparison with NCM when work resumes. No changes were made to the pilot outlines.
+
 ## Modern Greek · [#27](https://github.com/a-berg/computer-postmodern/issues/27)
 
 [Four-page reader proof](greek.pdf) · [Language plan](../../docs/languages.md)

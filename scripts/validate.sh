@@ -8,7 +8,7 @@ python3 scripts/check_candidate.py --sources
 for dir in sources/upstream/*; do
     (cd "$dir" && sha256sum --quiet -c SHA256SUMS)
 done
-phases='roman editorial italic family latin pairs math rendering pilots'
+phases='roman editorial italic family latin pairs math rendering'
 case "$#:${1-}" in
     0:) ;;
     1:--after-roman) phases=${phases#roman } ;;
@@ -38,8 +38,7 @@ for phase in $phases; do
         math) run_stages math_sources build_math math_repertoire math_alphabets \
                 math_core check_math_core check_assemblies review_mixed ;;
         rendering) run_stages check_hint check_grade_layout check_static_hint proof_hint check_browser \
-                check_install check_candidate check_delivery ;;
-        pilots) run_stages pilot_scripts pilot_cyrillic check_script_hint check_multilingual_math ;;
+                check_install check_candidate check_delivery check_multilingual_math ;;
     esac
     echo "Passed $phase"
 done

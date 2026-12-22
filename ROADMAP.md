@@ -2,19 +2,21 @@
 
 The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 aims to support multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
 
+## Version 1.0 scope
+
+Roman and Italic retain optical size, weight and constant-advance grade. Deliver true small caps, ligatures, editorial figures, kerning, hinting and the separate OpenType math companion including Greek symbols, double-struck and Fraktur. The text repertoire covers English, Spanish, Galician, Catalan, Basque, Portuguese, French, Italian and German.
+
 ## Math companion · 0.6
 
-[Mixed document checks](experiments/mixed/README.md) compare classic CM, LuaLaTeX and Typst. International review remains open.
+[Mixed document checks](experiments/mixed/README.md) compare classic CM, LuaLaTeX and Typst. The nine Latin passages pass in both engines.
 
 [CM math core and alphabet sheets](experiments/math-core/README.md) include double-struck capitals, small letters and digits plus regular and bold Fraktur.
 
 [CM source inventory and engine proofs](experiments/math/README.md) compare static and variable delivery in LuaLaTeX and Typst.
 
-## Multilingual text · 0.5
+## Extended Latin text · 0.5
 
-[Greek, Russian and Ukrainian pilot proofs](experiments/scripts/README.md) await native review before alphabet expansion.
-
-[Language targets and review criteria](docs/languages.md) cover nine Latin languages, Modern Greek, Russian and Ukrainian.
+[Language targets and review criteria](docs/languages.md) cover the nine Latin languages.
 
 ## Italic and family integration · 0.4
 
@@ -40,13 +42,13 @@ The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](h
 | [0.2.1 · Roman bold](https://github.com/a-berg/computer-postmodern/milestone/8) | [Compare CM bold designs](experiments/bold/README.md), prototype Bold Extended at weight 700 and verify grade-independent layout. | [#24](https://github.com/a-berg/computer-postmodern/issues/24) · [#25](https://github.com/a-berg/computer-postmodern/issues/25) · [#26](https://github.com/a-berg/computer-postmodern/issues/26) |
 | [0.3 · True small caps and text features](https://github.com/a-berg/computer-postmodern/milestone/3) | Draw dedicated small caps, extend figure and punctuation features and review mixed-case typography. | [#11](https://github.com/a-berg/computer-postmodern/issues/11) · [#12](https://github.com/a-berg/computer-postmodern/issues/12) |
 | [0.4 · Italic and family integration](https://github.com/a-berg/computer-postmodern/milestone/4) | Build a true italic, evaluate a separate oblique and verify matching text features across styles. | [#13](https://github.com/a-berg/computer-postmodern/issues/13) · [#14](https://github.com/a-berg/computer-postmodern/issues/14) |
-| [0.5 · Multilingual text](https://github.com/a-berg/computer-postmodern/milestone/5) | Define supported languages and scripts, extend the family and verify shaping with native readers. | [#15](https://github.com/a-berg/computer-postmodern/issues/15) · [#16](https://github.com/a-berg/computer-postmodern/issues/16) · [#17](https://github.com/a-berg/computer-postmodern/issues/17) |
+| [0.5 · Extended Latin text](https://github.com/a-berg/computer-postmodern/milestone/5) | Verify the extended Latin family across styles and axes with native readers. | [#15](https://github.com/a-berg/computer-postmodern/issues/15) · [#16](https://github.com/a-berg/computer-postmodern/issues/16) |
 | [0.6 · OpenType mathematics](https://github.com/a-berg/computer-postmodern/milestone/6) | Deliver a companion math font and validate mathematical layout alongside the text family. Start feasibility work during 0.2. | [#18](https://github.com/a-berg/computer-postmodern/issues/18) · [#19](https://github.com/a-berg/computer-postmodern/issues/19) · [#20](https://github.com/a-berg/computer-postmodern/issues/20) |
 | [1.0 · Rendering and release](https://github.com/a-berg/computer-postmodern/milestone/7) | Validate hinting, portability, text and mathematics, prepare documentation and review release candidates before publication. | [#21](https://github.com/a-berg/computer-postmodern/issues/21) · [#22](https://github.com/a-berg/computer-postmodern/issues/22) · [#23](https://github.com/a-berg/computer-postmodern/issues/23) |
 
 ## Work that can start early
 
-- During 0.2, define the language matrix in [#15](https://github.com/a-berg/computer-postmodern/issues/15) once the first accents work. The author selected extended Latin, Greek and Cyrillic. Obtain native review before claiming support. Greek math symbols alone do not establish Greek text support.
+- During 0.2, define the language matrix in [#15](https://github.com/a-berg/computer-postmodern/issues/15) once the first accents work. The 1.0 text target is extended Latin. Obtain native review before claiming support. Greek math symbols alone do not establish Greek text support.
 - Run the small math experiment in [#18](https://github.com/a-berg/computer-postmodern/issues/18) alongside Roman development. Decide on font packaging, supported engines, symbol scope and axis behavior from working formulas. The full math build can proceed independently of italic and multilingual text until joint review.
 - After the first Roman text build, trial hinting and automate regression checks in [#21](https://github.com/a-berg/computer-postmodern/issues/21) and [#22](https://github.com/a-berg/computer-postmodern/issues/22). Repeat on the finished family. The 1.0 milestone owns final verification.
 - True italic is in scope. Decide whether an additional oblique adds value in [#13](https://github.com/a-berg/computer-postmodern/issues/13). Sans serif and monospaced families remain outside the 1.0 plan.
@@ -82,5 +84,7 @@ The first milestone tests how optical size, weight and grade work individually a
 - Document attribution and applicable terms before distribution.
 
 ## After 1.0
+
+The [Greek and Cyrillic studies](experiments/scripts/README.md) are deferred under #17, #27 and #28. Preserve the existing drawings for later design review. The author found the Russian forms weaker than New Computer Modern and the Greek forms more convincing. Reassess Russian first when work resumes. NCM remains a visual reference only.
 
 Revisit a width axis (`wdth`) and the compact `cmb10` bold reference. Keep the three existing axes through 1.0.

@@ -21,7 +21,7 @@ The font defaults to grade 0. The usual range extends to +140, close to the dark
 - [Clean build and application checks](docs/validation.md) · [Screen and print comparisons](experiments/hint/README.md)
 
 - [0.6 development · Math companion, double-struck and Fraktur](experiments/math-core/README.md)
-- [Greek, Russian and Ukrainian reader studies](experiments/scripts/README.md)
+- [After 1.0 · Greek, Russian and Ukrainian studies](experiments/scripts/README.md)
 
 - [0.5 development · Nine Latin language proofs](experiments/latin/README.md) · [Language targets](docs/languages.md)
 

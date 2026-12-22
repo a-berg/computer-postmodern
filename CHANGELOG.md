@@ -6,7 +6,7 @@ These milestones describe design work. The project has no approved 1.0 release c
 
 - Compare natural and default TrueType instructions at low and high resolutions. Preserve the source date in text TTF and WOFF2 exports.
 - Check browser rendering, local font matching, static styles, web fonts and math from a clean rebuild.
-- Keep the extended Latin family separate from the Greek and Cyrillic studies pending reader feedback.
+- Focus 1.0 on the nine Latin languages and the math companion. Defer Greek and Cyrillic prose until after 1.0.
 
 ## 0.6 · Mathematics
 
