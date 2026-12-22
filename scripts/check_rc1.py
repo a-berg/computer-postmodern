@@ -11,22 +11,22 @@ from xml.sax.saxutils import escape
 from check_browser import inspect_pixels
 from check_grade_layout import operators
 from fontTools.ttLib import TTFont
-from rc1 import FAMILY, FONTS, MATH_FAMILY, OUT, ROOT
+from rc1 import FAMILY, MATH_FAMILY, OUT, ROOT
 from review_mixed import GRADES, embedded, positions
 
 
-def installation(rows):
-    with TemporaryDirectory(dir=OUT) as tmp:
+def installation(rows, output=OUT):
+    with TemporaryDirectory(dir=output) as tmp:
         cfg = Path(tmp) / "fonts.conf"
         dirs = "".join(
-            f"<dir>{escape(str(FONTS / d))}</dir>"
+            f"<dir>{escape(str(output / 'Fonts' / d))}</dir>"
             for d in ("Variable", "Math", "G0", "G140")
         )
         cfg.write_text(
             f"<fontconfig>{dirs}<cachedir>{escape(tmp)}/cache</cachedir></fontconfig>"
         )
         for name, row in rows.items():
-            path = OUT / name
+            path = output / name
             assert sha256(path.read_bytes()).hexdigest() == row["sha256"]
             if path.suffix == ".woff2":
                 continue
@@ -40,16 +40,16 @@ def installation(rows):
     print("13 installed faces passed", flush=True)
 
 
-def web():
+def web(output=OUT, prefix="ComputerPostmodernRC1"):
     html = (ROOT / "specimens/validation.html").read_text()
     for tag in ("Regular", "Italic"):
         html = html.replace(
-            f"../build/hint/{tag}.woff2", f"Fonts/Web/ComputerPostmodernRC1-{tag}.woff2"
+            f"../build/hint/{tag}.woff2", f"Fonts/Web/{prefix}-{tag}.woff2"
         )
-    page = OUT / "Web.html"
+    page = output / "Web.html"
     page.write_text(html)
-    target = OUT / "Web.png"
-    with TemporaryDirectory(dir=OUT) as tmp:
+    target = output / "Web.png"
+    with TemporaryDirectory(dir=output) as tmp:
         run(
             [
                 "firefox",
@@ -69,14 +69,14 @@ def web():
     inspect_pixels(target)
 
 
-def mixed():
+def mixed(output=OUT, family_name=FAMILY, math_name=MATH_FAMILY):
     source = ROOT / "experiments/mixed"
     commands = []
     for g, face in GRADES.items():
-        folder = OUT / "Examples" / f"G{g}"
+        folder = output / "Examples" / f"G{g}"
         folder.mkdir(parents=True, exist_ok=True)
-        family = FAMILY + f" G{g}"
-        math = MATH_FAMILY + " " + face
+        family = family_name + f" G{g}"
+        math = math_name + " " + face
         tex = (
             (source / "review.tex")
             .read_text()
@@ -133,7 +133,7 @@ def mixed():
             assert positions(page) == positions(source / f"{ref}-{g}.pdf"), (g, engine)
         commands.append(operators(folder / "lua.pdf"))
     assert commands[0] == commands[1]
-    print("Four RC1 pages match the audited positions")
+    print("Four pages match the audited positions")
 
 
 if __name__ == "__main__":

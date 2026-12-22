@@ -1,6 +1,15 @@
 # Computer Postmodern roadmap
 
-The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 aims to support multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
+The project author accepted [Roman prototype 0.110](docs/prototype.md) in [#6](https://github.com/a-berg/computer-postmodern/issues/6). Version 1.0 supports multilingual text and mathematics, with true small caps, a true italic, ligatures, hinting and standard editorial features. Version numbers below are planning targets. GitHub milestones track the work without fixed deadlines.
+
+## After 1.0
+
+The author accepted RC1 on 22 December 2026 for a private GitHub release. This decision supersedes earlier candidate gates. Keep the following checks open for follow-up.
+
+- [ ] Collect native-reader feedback for each of the nine languages and retest reported problems.
+- [ ] Check installation, shaping and grade stability on Windows and macOS.
+- [ ] Compare G0 and G140 on physical paper at actual size.
+- [ ] Revisit Greek and Cyrillic prose separately (#17, #27, #28).
 
 ## Version 1.0 scope
 

@@ -19,13 +19,13 @@ FILES = {
 }
 
 
-def proof():
+def proof(files=FILES, path=OUT / "Latin-RC1.pdf", version="1.0 RC1"):
     pdfmetrics.registerFont(
         TTFont("Vera", str(Path(reportlab.__file__).parent / "fonts/Vera.ttf"))
     )
-    fonts = {tag: hb.Font(hb.Face(path.read_bytes())) for tag, path in FILES.items()}
-    pdf = Canvas(str(OUT / "Latin-RC1.pdf"), pagesize=A4, invariant=1)
-    pdf.setTitle("Computer Postmodern 1.0 RC1 | Latin review")
+    fonts = {tag: hb.Font(hb.Face(path.read_bytes())) for tag, path in files.items()}
+    pdf = Canvas(str(path), pagesize=A4, invariant=1)
+    pdf.setTitle(f"Computer Postmodern {version} | Latin review")
     pdf.setAuthor("Computer Postmodern")
 
     def label(x, y, text, size=9):
@@ -52,12 +52,15 @@ def proof():
 
     for page, (lang, row) in enumerate(LATIN.items(), 1):
         label(
-            40, 796, "COMPUTER POSTMODERN     /     1.0 RC1     /     LATIN REVIEW", 10
+            40,
+            796,
+            f"COMPUTER POSTMODERN     /     {version}     /     LATIN REVIEW",
+            10,
         )
         label(510, 796, f"{page:02} / 09")
         label(40, 751, row["language"], 24)
         label(40, 727, row["review"], 8)
-        for block, (tag, w) in enumerate(product(FILES, (400, 700))):
+        for block, (tag, w) in enumerate(product(files, (400, 700))):
             y = 686 - 133 * block
             font = fonts[tag]
             label(

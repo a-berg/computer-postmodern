@@ -1,6 +1,10 @@
 # Development history
 
-These milestones describe design work. The project has no approved 1.0 release candidate.
+## 1.0 · 22 December 2026
+
+- Promote the author-approved RC1 to revision 1.000 with final family names. Preserve outlines, layout, hinting and math tables.
+- Ship variable Roman and Italic, static G0 and G140 sets, web fonts and three math faces.
+- Defer native-reader feedback, Windows and macOS checks and physical print review to follow-up.
 
 ## 1.0 RC1 · private review
 

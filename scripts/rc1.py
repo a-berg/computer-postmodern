@@ -24,17 +24,17 @@ def identify(src, style, variable):
     return family, FONTS / group / (family.replace(" ", "") + "-" + style + src.suffix)
 
 
-def relabel(src, dest, family):
+def relabel(src, dest, family, revision=VERSION, label="; 1.0 RC1"):
     dest.parent.mkdir(parents=True, exist_ok=True)
     f = TTFont(src, recalcTimestamp=False, recalcBBoxes=False)
     names = f["name"]
     style = names.getDebugName(2)
     ps = (family + "-" + style).replace(" ", "")
     post = names.getDebugName(5).partition(";")[2]
-    version = "Version " + VERSION + "; 1.0 RC1" + (";" + post if post else "")
+    version = "Version " + revision + label + (";" + post if post else "")
     for i, value in {
         1: family,
-        3: VERSION + ";" + ps,
+        3: revision + ";" + ps,
         4: family + " " + style,
         5: version,
         6: ps,
@@ -42,12 +42,12 @@ def relabel(src, dest, family):
     }.items():
         names.removeNames(nameID=i)
         names.setName(value, i, 3, 1, 1033)
-    f["head"].fontRevision = float(VERSION)
+    f["head"].fontRevision = float(revision)
     f.save(dest)
     return ps
 
 
-def verify(src, dest, ps):
+def verify(src, dest, ps, revision=VERSION):
     a = TTFont(src, recalcTimestamp=False)
     b = TTFont(dest, recalcTimestamp=False, checkChecksums=2)
     assert a.keys() == b.keys()
@@ -59,7 +59,7 @@ def verify(src, dest, ps):
         a.getTableData("head")[:4] + a.getTableData("head")[12:]
         == b.getTableData("head")[:4] + b.getTableData("head")[12:]
     )
-    assert abs(b["head"].fontRevision - float(VERSION)) < 0.00001
+    assert abs(b["head"].fontRevision - float(revision)) < 0.00001
     assert b["name"].getDebugName(6) == ps
     for i in (0, 2, 13, 14, 17):
         assert a["name"].getDebugName(i) == b["name"].getDebugName(i)
