@@ -76,16 +76,20 @@ def check(path, folder):
     print(path.name, "passed", flush=True)
 
 
-if __name__ == "__main__":
+def validate(folder=OUT):
     files = [
-        OUT / (tag + ".html")
+        folder / (tag + ".html")
         for tag in json.loads((ROOT / "docs/data/languages.json").read_text())
     ]
-    with TemporaryDirectory(dir=OUT) as tmp:
+    with TemporaryDirectory(dir=folder) as tmp:
         for path in files:
             check(path, Path(tmp))
     with ZipFile(
-        OUT / "ComputerPostmodern-readers.zip", "w", compression=ZIP_DEFLATED
+        folder / "ComputerPostmodern-readers.zip", "w", compression=ZIP_DEFLATED
     ) as z:
-        for path in [OUT / "index.html", *files]:
+        for path in [folder / "index.html", *files]:
             z.write(path, path.name)
+
+
+if __name__ == "__main__":
+    validate()

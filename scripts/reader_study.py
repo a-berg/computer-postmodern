@@ -15,7 +15,7 @@ OUT = BUILD / "readers-1.0"
 GRADES = (0, 140, 175)
 
 
-def study(lang, row):
+def study(lang, row, output=OUT, variable=None):
     pilot = row["script"] != "Latn"
     texts = {"el": greek.WORDS, **cyrillic.WORDS}.get(
         lang, [row["passage"], row["letters"], row["letters"].upper()]
@@ -36,7 +36,7 @@ def study(lang, row):
         if pilot:
             path = (greek.OUT if lang == "el" else cyrillic.DIR) / f"{face}-{w}-{g}.ttf"
         else:
-            path = HINT / f"{face}-natural.ttf"
+            path = HINT / f"{face}-natural.ttf" if variable is None else variable[face]
         font = TTFont(path)
         missing = set(map(ord, "".join(texts))) - set(font.getBestCmap())
         assert not missing, (lang, missing)
@@ -59,16 +59,20 @@ def study(lang, row):
     text = template.replace(
         "@@DATA@@", json.dumps(data, ensure_ascii=False).replace("<", r"\u003c")
     ).replace("@@LICENSE@@", escape(notices))
-    (OUT / f"{lang}.html").write_text(text)
+    (output / f"{lang}.html").write_text(text)
     return f'<li><a href="{lang}.html">{escape(row["language"])}</a> · {"10 pt pilot" if pilot else "Latin variable"}</li>'
 
 
-if __name__ == "__main__":
-    OUT.mkdir(exist_ok=True, parents=True)
+def generate(output=OUT, variable=None):
+    output.mkdir(exist_ok=True, parents=True)
     records = json.loads((ROOT / "docs/data/languages.json").read_text())
-    links = "".join(study(lang, row) for lang, row in records.items())
-    (OUT / "index.html").write_text(
+    links = "".join(study(lang, row, output, variable) for lang, row in records.items())
+    (output / "index.html").write_text(
         '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Computer Postmodern · Reader studies</title><style>body{font:18px/1.8 system-ui;max-width:38em;margin:5% auto;padding:1em;color:#23373d;background:#faf9f5}a{color:#006855}</style><h1>Computer Postmodern</h1><p>Choose your language. Each study works offline. Save a separate record for each observation. No data leaves this device automatically.</p><ul>'
         + links
         + "</ul>"
     )
+
+
+if __name__ == "__main__":
+    generate()

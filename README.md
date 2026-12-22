@@ -1,5 +1,7 @@
 # Computer Postmodern
 
+[1.0 RC1 · private review guide and Latin proof](experiments/rc1/README.md)
+
 Computer Postmodern is an experimental variable OpenType family based on Donald E. Knuth’s Computer Modern. The Roman and Italic development builds each cover 182 Unicode characters and combine three axes.
 
 | Axis | Range | What changes |

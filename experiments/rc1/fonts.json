@@ -1,0 +1,107 @@
+{
+  "Fonts/Variable/ComputerPostmodernRC1-Regular.ttf": {
+    "family": "Computer Postmodern RC1",
+    "postscript": "ComputerPostmodernRC1-Regular",
+    "sha256": "105d66b48a24f9f78293ac2bd94709e7fe9c1950dada85bb888fb8a12b2df854",
+    "source": "hint/Regular-natural.ttf",
+    "sourceSHA256": "bfee423126613109ced638b4ae3b40c0c9315fa79721d6a24867c7f44f16e576"
+  },
+  "Fonts/Web/ComputerPostmodernRC1-Regular.woff2": {
+    "family": "Computer Postmodern RC1",
+    "postscript": "ComputerPostmodernRC1-Regular",
+    "sha256": "7e0d886c23ac2988757aec33af8ccecba9eed50ebf81252df5b4229f5f05e1d8",
+    "source": "hint/Regular.woff2",
+    "sourceSHA256": "e35ceca42c42321f2aa7bbcb32ca2b532b547f7aa4481553f2a8c464eeb2f2ad"
+  },
+  "Fonts/Variable/ComputerPostmodernRC1-Italic.ttf": {
+    "family": "Computer Postmodern RC1",
+    "postscript": "ComputerPostmodernRC1-Italic",
+    "sha256": "a83a9ca1bcaaabad193e84347415eb7c5f85f27007bfe9b4ad616dbdc943419c",
+    "source": "hint/Italic-natural.ttf",
+    "sourceSHA256": "51a317ae075c3d6cac022d5f2f957e2b1b6570cf181294bf60d5f3b2964575d7"
+  },
+  "Fonts/Web/ComputerPostmodernRC1-Italic.woff2": {
+    "family": "Computer Postmodern RC1",
+    "postscript": "ComputerPostmodernRC1-Italic",
+    "sha256": "01ac0819dbae884b98ba2786816aa59a36e5437348bb6edcea9c0edb0790fe2f",
+    "source": "hint/Italic.woff2",
+    "sourceSHA256": "76b7530ac70e98a42c497315cb137c7f5572870098eff5e671429c190c4461c6"
+  },
+  "Fonts/G0/ComputerPostmodernRC1G0-Regular.ttf": {
+    "family": "Computer Postmodern RC1 G0",
+    "postscript": "ComputerPostmodernRC1G0-Regular",
+    "sha256": "94c3ca478f1ed1e18de686fcbac715f36a8cb5e12958d2a5a0c7c2fbebb153be",
+    "source": "hint/G0/ComputerPostmodernTest-Regular.ttf",
+    "sourceSHA256": "5d927f25e26e90b7d2d368df39e9f36d161678ac4f407f1889c2f9c3418ed087"
+  },
+  "Fonts/G0/ComputerPostmodernRC1G0-Italic.ttf": {
+    "family": "Computer Postmodern RC1 G0",
+    "postscript": "ComputerPostmodernRC1G0-Italic",
+    "sha256": "f8b07c756eb97478c690162f06eac72588fcc5aa76fcc091689053d62d4694a7",
+    "source": "hint/G0/ComputerPostmodernTest-Italic.ttf",
+    "sourceSHA256": "14e4faaddec4d2271955b3fa2c80e06f52ae34791ddbf8ab1965027c88c6cb1b"
+  },
+  "Fonts/G0/ComputerPostmodernRC1G0-Bold.ttf": {
+    "family": "Computer Postmodern RC1 G0",
+    "postscript": "ComputerPostmodernRC1G0-Bold",
+    "sha256": "60a35facbd248252abbe32bc201fbd773ab7003b14ee544596443e97f00e3235",
+    "source": "hint/G0/ComputerPostmodernTest-Bold.ttf",
+    "sourceSHA256": "5bbbaa1fcab0db4b00c1e5fa7494dd194a6c3eab27c33edd7de1e8bad6c3bd5f"
+  },
+  "Fonts/G0/ComputerPostmodernRC1G0-BoldItalic.ttf": {
+    "family": "Computer Postmodern RC1 G0",
+    "postscript": "ComputerPostmodernRC1G0-BoldItalic",
+    "sha256": "8c37511969f32a3c30973f42e48228215c2a2f68144e3ff20d1b43007011a44d",
+    "source": "hint/G0/ComputerPostmodernTest-BoldItalic.ttf",
+    "sourceSHA256": "14ccc1776e450b99dcf89c5e9e07e947b4bd91d46bd8ccdc2c845faeba4a13a7"
+  },
+  "Fonts/G140/ComputerPostmodernRC1G140-Regular.ttf": {
+    "family": "Computer Postmodern RC1 G140",
+    "postscript": "ComputerPostmodernRC1G140-Regular",
+    "sha256": "9d9539796b9e56e091842eb698c9261a2724f7a77ab9c35e060a1faacdf7a33e",
+    "source": "hint/G140/ComputerPostmodernTest-Regular.ttf",
+    "sourceSHA256": "16591e46719505f2c3ed66ea79ed550fdc2a89b7c759898a82ac064e6c361649"
+  },
+  "Fonts/G140/ComputerPostmodernRC1G140-Italic.ttf": {
+    "family": "Computer Postmodern RC1 G140",
+    "postscript": "ComputerPostmodernRC1G140-Italic",
+    "sha256": "c98862ca66f83272de20c873f99e7298e0bfb060ed1c1ec7bd65674972816f88",
+    "source": "hint/G140/ComputerPostmodernTest-Italic.ttf",
+    "sourceSHA256": "502d62558045a3b95ae6ba57b40def2cce0e8eb75ff10342e461ecc600831c4b"
+  },
+  "Fonts/G140/ComputerPostmodernRC1G140-Bold.ttf": {
+    "family": "Computer Postmodern RC1 G140",
+    "postscript": "ComputerPostmodernRC1G140-Bold",
+    "sha256": "69f5a8673d5ee87c09eb844f438f3a9b8c2da98d5bc5f31aa0ae1f831786e43c",
+    "source": "hint/G140/ComputerPostmodernTest-Bold.ttf",
+    "sourceSHA256": "9d2896102ec0eb8e23863f883e4a9eec49a4883284411ad427ff79185f78031e"
+  },
+  "Fonts/G140/ComputerPostmodernRC1G140-BoldItalic.ttf": {
+    "family": "Computer Postmodern RC1 G140",
+    "postscript": "ComputerPostmodernRC1G140-BoldItalic",
+    "sha256": "586b77ac3a034051f47353419d0b042432bb52ebf6d6f6559f131844d17d4adf",
+    "source": "hint/G140/ComputerPostmodernTest-BoldItalic.ttf",
+    "sourceSHA256": "77cf004476ac15da74def506b23606eb7e090142ab4f409434a0a6e574061a72"
+  },
+  "Fonts/Math/CPMMathRC1Static.ttf": {
+    "family": "CPM Math RC1 Static",
+    "postscript": "CPMMathRC1Static-Regular",
+    "sha256": "f4909a1ac83c19ac44149c437fb45e674a7b5feb301770118b519a30e356fc0c",
+    "source": "math/core/CPMMathStatic.ttf",
+    "sourceSHA256": "85c34659fb8c87f815bed688908302ce006eb369f332e4cf6a2d7dbe35797ab0"
+  },
+  "Fonts/Math/CPMMathRC1Book.ttf": {
+    "family": "CPM Math RC1 Book",
+    "postscript": "CPMMathRC1Book-Regular",
+    "sha256": "b6abfd680001a8fa439141f650ac13125b031d3db7d4e4691ab3deaf3be59c7a",
+    "source": "math/core/CPMMathBook.ttf",
+    "sourceSHA256": "ef28b952879cd658938ba9adc16080391583d358b550184fdd70ffbd5708d599"
+  },
+  "Fonts/Math/CPMMathRC1Axis.ttf": {
+    "family": "CPM Math RC1 Axis",
+    "postscript": "CPMMathRC1Axis-Regular",
+    "sha256": "01f8127ae5e6b6b91f32bd61562ce2f973fdf47500af0fc7e0d7ca89fbdecd27",
+    "source": "math/core/CPMMathAxis.ttf",
+    "sourceSHA256": "a0252887f904967754feb4d47e6a335a48a6eafb34c032d57a6dcd48bf50bfcf"
+  }
+}

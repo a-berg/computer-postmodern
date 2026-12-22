@@ -2,7 +2,13 @@
 
 These milestones describe design work. The project has no approved 1.0 release candidate.
 
-## Current review build
+## 1.0 RC1 · private review
+
+- Assign separate family names to the variable text fonts, both static grade sets and the math companion.
+- Supply a nine-page Latin comparison, browser and document tests and an offline reader pack tied to the candidate hashes.
+- Keep native reading, final platform and physical print checks and author approval open.
+
+## Development builds
 
 - Compare natural and default TrueType instructions at low and high resolutions. Preserve the source date in text TTF and WOFF2 exports.
 - Check browser rendering, local font matching, static styles, web fonts and math from a clean rebuild.
