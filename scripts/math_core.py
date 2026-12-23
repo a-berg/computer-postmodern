@@ -15,6 +15,17 @@ from build_roman import glyphname
 from math_alphabets import BF, DS, FR, extend, license_metadata
 from math_repertoire import DIR, GREEK, LARGE, LATIN, OTHER, ROOT, SHARED, Font
 
+# A horizontal rule cannot gain thickness inside its original vertical box.
+RULES = {
+    "sy0",
+    "mark22",
+    "underscore",
+    "emdash",
+    "endash",
+    "emdash.case",
+    "endash.case",
+}
+
 FENCES = {
     "(": 0,
     ")": 1,
@@ -70,14 +81,7 @@ feature dtls { sub i by dotlessi; sub mi105 by mi123; sub mi106 by mi124; } dtls
     for group in (*SOURCES, "cmr10", "cmbx10", "supplements"):
         extra = Font.open(DIR / (group + ".ufo"))
         if g:
-            names = [
-                a.name
-                for a in extra
-                if group not in ("sy", "ex")
-                or a.name in {f"ex{i}" for i in range(70, 98)}
-                or a.name.startswith("sy")
-                and 65 <= int(a.name[2:]) <= 90
-            ]
+            names = list(extra.keys())
             # Preserve the hairline separations in calligraphic B and K.
             protected = []
             for n in names:
@@ -197,9 +201,21 @@ def master(g):
             ink = glyph.getControlBounds(m)
             if ink.yMax <= ink.yMin:
                 continue
+            if glyph.name in RULES:
+                center = (base.yMax + base.yMin) / 2
+                factor = 1 + 0.003 * g
+                for contour, original in zip(glyph, default[glyph.name], strict=True):
+                    for point, ref in zip(contour.points, original.points, strict=True):
+                        point.x = ref.x
+                        point.y = center + (ref.y - center) * factor
+                continue
             scale = (base.yMax - base.yMin) / (ink.yMax - ink.yMin)
             for contour, original in zip(glyph, default[glyph.name], strict=True):
                 for point, ref in zip(contour.points, original.points, strict=True):
+                    # The two tips of the CM double dagger are only four units apart.
+                    if glyph.name == "sy122" and abs(ref.y - 1000) < 200:
+                        point.y = ref.y
+                        continue
                     # Keep the same extremum witness throughout interpolation.
                     point.y = (
                         ref.y

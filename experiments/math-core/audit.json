@@ -1,4 +1,5 @@
 {
+  "graded_outlines": 1333,
   "codepoints": 939,
   "glyphs": 1337,
   "vertical": 37,
@@ -29,14 +30,14 @@
       "ink": 7410445
     },
     "Book": {
-      "raster": "095b85b76ac73b151f50e70b34f0650841eed15f6586f5cd717e630aaf4120d5",
+      "raster": "2f3ace7b152f25efc8c6039094a564b80b0f3abcf01cd15f679343ed0a1769c7",
       "bounds": [
         85,
         85,
         838,
         1277
       ],
-      "ink": 8908961
+      "ink": 9461359
     }
   },
   "typst": {
@@ -61,14 +62,14 @@
       "ink": 7685725
     },
     "Book": {
-      "raster": "4d2408ac5447e4b7019363b1d51ff035c3259b6576a46356fd8090424f4eb962",
+      "raster": "6496281d1738d9ed9dfd36e0bfff2aa6cf4b1cbab9456f518d1b953a462ca655",
       "bounds": [
         85,
         75,
         839,
         1479
       ],
-      "ink": 9230722
+      "ink": 9820389
     }
   }
 }

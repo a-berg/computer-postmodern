@@ -21,7 +21,7 @@ The author requested double-struck and Fraktur for 1.0. All 52 Latin letters and
 
 * The companion uses the [pilot constants](../math/README.md) with 37 vertical and two horizontal constructions. Nineteen have assemblies. TeX chains supply the order of variants. Braces repeat the extender on both sides of the middle. Integrals include their upper overhang in the OpenType advance.
 * The ssty alternates use the original 7 and 5 pt designs for math italic Latin letters and upright digits. The engine controls script scaling. The dtls substitutions remove dots below accents. CM skew kerning contributes to top accent placement. Bottom-right math kerning is an experimental correction for italic overhang.
-* The grade axis keeps advances fixed across 0–175. Rules and extension parts are fixed. Symbol coverage and corrections are deliberately bounded by the linked map. Wider accents stop at the largest CM variant. The math Greek shapes are independent of ongoing native review of Greek text. Bold math symbols encode meaning independently of the text weight axis.
+* The grade axis keeps advances fixed across 0–175. Extension parts follow grade. Engine-drawn rules retain their original MATH constants. Symbol coverage and corrections are deliberately bounded by the linked map. Wider accents stop at the largest CM variant. The math Greek shapes are independent of ongoing native review of Greek text. Bold math symbols encode meaning independently of the text weight axis.
 
 ## Reproduction and limits
 
@@ -36,3 +36,18 @@ python3 scripts/proof_alphabets.py
 ```
 
 Files are generated in `build/math/core/`. The checker verifies grade-independent advances, script substitutions, contour stability except for deliberate overlaps, 27,556 ordered pairs across the three new alphabets at seven grades, MATH assembly connectors, edge clearance and single-family embedding in both engines. In LuaLaTeX, upright operator words in this proof use symup to prevent automatic text-font substitution. The visual proof and PDF text extraction are distinct checks. Some unencoded extension pieces yield replacement characters in LuaLaTeX extraction. Production accessibility and review in running multilingual text remain open.
+
+## Grade coverage · #41
+
+[Compare the four samples](grade.pdf) in order of appearance. The second row uses the original 1.0 Book face. Rows three and four use the development build at 140 and 175. To regenerate after building the core, pass the extracted 1.0 Book file to the proof script.
+
+```sh
+python3 scripts/proof_math_grade.py path/to/Fonts/Math/ComputerPostmodernMathBook.ttf
+python3 scripts/check_assemblies.py
+python3 scripts/review_mixed.py
+python3 scripts/check_grade_layout.py
+```
+
+The core audit compares absolute signed outline area at grades 0, 25, 70, 100, 140, 160 and 175 for 1,333 inked glyphs including components and variants. Only .notdef and three spaces are blank. All advances are checked at every integer grade. Seven horizontal strokes including the minus and macron grow symmetrically about their centerline. Other vertical bounds stay fixed to preserve script and delimiter selection. The two inner tips of the double dagger retain their original separation.
+
+Fraction bars, radical overbars and other rules drawn by the engine retain the original thickness to preserve formula layout. A thicker radical glyph can therefore meet a thinner rule. The 1.0 release and its reference hashes remain available at tag v1.0.

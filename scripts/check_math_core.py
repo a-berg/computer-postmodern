@@ -12,7 +12,7 @@ import uharfbuzz as hb
 from check_text import contacts, outlines
 from fontTools.ttLib import TTFont
 from math_alphabets import BF, DS, FR
-from math_core import DIR, FENCES, LARGE, LATIN
+from math_core import DIR, FENCES, LARGE, LATIN, RULES
 from math_repertoire import LOWER, SCRIPT, UPPER
 from PIL import Image, ImageOps
 from proof_caps import shape
@@ -131,13 +131,14 @@ def audit():
                         >= variants.MinConnectorOverlap
                     )
     assert assemblies == 19
+    previous = {}
     for g in range(176):
         f.set_variations({"GRAD": g})
         widths = [f.get_glyph_h_advance(i) for i in range(f.face.glyph_count)]
         vertical = [
             (box.y_bearing, box.height)
             for i in range(f.face.glyph_count)
-            if (box := f.get_glyph_extents(i))
+            if f.glyph_to_string(i) not in RULES and (box := f.get_glyph_extents(i))
         ]
         if g == 0:
             control = vertical
@@ -147,6 +148,15 @@ def audit():
         if g not in (0, 25, 70, 100, 140, 160, 175):
             continue
         paths = outlines(f)
+        areas = {gid: abs(p.area) for gid, p in paths.items() if p.area and gid}
+        assert {
+            f.glyph_to_string(i) for i in range(f.face.glyph_count) if i not in areas
+        } == {".notdef", "space", "uni00A0", "uni202F"}
+        if g:
+            assert areas.keys() == previous.keys()
+            failed = [f.glyph_to_string(i) for i in areas if areas[i] <= previous[i]]
+            assert not failed, (g, failed)
+        previous = areas
         chars = DS + FR + BF
         run = shape(f, " ".join(a + b for a in chars for b in chars), {})
         assert not list(contacts(paths, run)), g
@@ -170,6 +180,7 @@ def audit():
                 name,
             )
     report = {
+        "graded_outlines": len(areas),
         "codepoints": len(cmap),
         "glyphs": len(vf.getGlyphOrder()),
         "vertical": variants.VertGlyphCount,
