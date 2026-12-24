@@ -1,4 +1,4 @@
-"""Promote only approved RC1 binaries and package the final, verified family."""
+"""Pin the 1.0.1 patch inputs and package the final, verified family."""
 
 import json
 import os
@@ -8,10 +8,9 @@ from check_rc1 import installation, mixed, web
 from package_review import git, write
 from package_review import verify as verify_archive
 from rc1 import BUILD, ROOT, relabel, verify
-from rc1 import OUT as RC
 from rc1_readers import proof
 
-OUT = BUILD / "release-1.0"
+OUT = BUILD / "release-1.0.1"
 TEXT = "Computer Postmodern"
 MATH = TEXT + " Math"
 
@@ -19,15 +18,24 @@ MATH = TEXT + " Math"
 def stage():
     rows = {}
     approved = json.loads((ROOT / "experiments/rc1/fonts.json").read_text())
+    manifest = json.loads((ROOT / "experiments/validation/1.0.1.json").read_text())
+    changed = {
+        r["source"]
+        for r in approved.values()
+        if manifest[r["source"]]["sha256"] != r["sourceSHA256"]
+    }
+    assert changed == {"math/core/CPMMathBook.ttf", "math/core/CPMMathAxis.ttf"}
     for key, row in approved.items():
         src = BUILD / row["source"]
+        row["sourceSHA256"] = manifest[row["source"]]["sha256"]
+        revision = "1.001" if row["source"] in changed else "1.000"
         assert sha256(src.read_bytes()).hexdigest() == row["sourceSHA256"]
-        assert sha256((RC / key).read_bytes()).hexdigest() == row["sha256"]
+
         family = row["family"].replace(" RC1", "").replace("CPM Math", MATH)
         name = key.replace("RC1", "").replace("CPMMath", "ComputerPostmodernMath")
         dest = OUT / name
-        ps = relabel(src, dest, family, "1.000", "")
-        verify(RC / key, dest, ps, "1.000")
+        ps = relabel(src, dest, family, revision, "")
+        verify(src, dest, ps, revision)
         rows[name] = dict(
             row,
             family=family,
@@ -53,7 +61,7 @@ def main():
             for tag in ("Regular", "Italic")
         },
         OUT / "Latin.pdf",
-        "1.0",
+        "1.0.1",
     )
     names = [*rows, "fonts.json", "Web.html", "Latin.pdf"]
     for grade in ("G0", "G140"):
@@ -63,7 +71,7 @@ def main():
         )
     files = {name: (OUT / name).read_bytes() for name in names}
     files["REVISION"] = git("rev-parse", "HEAD")
-    files["README.md"] = (ROOT / "docs/release-1.0.md").read_bytes()
+    files["README.md"] = (ROOT / "docs/release-1.0.1.md").read_bytes()
     for name in (
         "OFL.txt",
         "CHANGELOG.md",
@@ -76,11 +84,11 @@ def main():
         files[name] = (ROOT / name).read_bytes()
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
-    archive = dist / "ComputerPostmodern-1.0.zip"
+    archive = dist / "ComputerPostmodern-1.0.1.zip"
     write(files, archive)
     assert verify_archive(archive) == len(files)
     digest = sha256(archive.read_bytes()).hexdigest()
-    (dist / "ComputerPostmodern-1.0-SHA256SUMS.txt").write_text(
+    (dist / "ComputerPostmodern-1.0.1-SHA256SUMS.txt").write_text(
         f"{digest}  {archive.name}\n"
     )
     print(digest, archive)

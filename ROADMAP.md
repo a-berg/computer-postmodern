@@ -1,6 +1,6 @@
 # Computer Postmodern roadmap
 
-[Version 1.0](https://github.com/a-berg/computer-postmodern/releases/tag/v1.0) is the private stable baseline. The author accepted RC1 on 22 December 2026. Native-reader feedback, Windows and macOS checks and physical print review carry over into 1.1.
+[Version 1.0](https://github.com/a-berg/computer-postmodern/releases/tag/v1.0) is the original stable baseline. [Patch 1.0.1](https://github.com/a-berg/computer-postmodern/releases/tag/v1.0.1) delivers math grade coverage (#41) ahead of 1.1. The author accepted RC1 on 22 December 2026. Native-reader feedback, Windows and macOS checks and physical print review carry over into 1.1.
 
 ## Next milestones
 

@@ -1,6 +1,6 @@
 # Computer Postmodern
 
-[Download 1.0](https://github.com/a-berg/computer-postmodern/releases/tag/v1.0) · [Installation and limitations](docs/release-1.0.md) · [RC1 review archive](experiments/rc1/README.md)
+[Download 1.0.1](https://github.com/a-berg/computer-postmodern/releases/tag/v1.0.1) · [Installation and limitations](docs/release-1.0.1.md) · [Math grade comparison](experiments/math-core/grade.pdf)
 
 Computer Postmodern is a variable OpenType family based on Donald E. Knuth’s Computer Modern. The Roman and Italic fonts each cover 182 Unicode characters and combine three axes.
 

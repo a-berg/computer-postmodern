@@ -1,5 +1,11 @@
 # Development history
 
+## 1.0.1 · 24 December 2026
+
+Math Book and Math Axis now darken relations, operators, arrows and extensible symbols consistently with the surrounding mathematics. If you have 1.0 installed, replace only these two TTF files and restart your applications. Their internal revision is 1.001. The other 13 files retain revision 1.000 and are byte-identical to 1.0.
+
+All 1,333 inked glyphs gained outline area across seven grade samples. Advances were unchanged at all 176 integer grades. Typst and LuaLaTeX passed the 19 assembly checks. Engine-drawn rules such as fraction bars and radical overbars retain their original thickness.
+
 ## 1.0 · 22 December 2026
 
 - Promote the author-approved RC1 to revision 1.000 with final family names. Preserve outlines, layout, hinting and math tables.
